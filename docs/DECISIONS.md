@@ -16,7 +16,10 @@ Dated decisions and their reasons. Newest at the bottom.
   pattern; the account exposes no public email).
 - **Branch:** `main` (default branch for new repos; GitHub Pages workflow will target it).
 - **Scratch area:** `scratch/` is git-ignored and holds the bjj3d/GrappleMap spike clones.
-- **Repo name:** deferred — ask the owner before `gh repo create` (Phase 1).
+- **Repo name:** `bjjuke`, chosen by the owner 2026-12-26. Public repo created with
+  `gh repo create bjjuke --public --source=. --remote=origin --push`; live URL will be
+  `https://externallyyy.github.io/bjjuke/`; Vite `base` is `/bjjuke/` (overridable via
+  `BASE_PATH`).
 
 ## 2026-12-26 — Phase 0.2: 3D spike results
 

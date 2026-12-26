@@ -38,7 +38,8 @@ verifiable step. Rules and full requirements live in `docs/SPEC.md` (copy of `PR
 
 ## Phase 1 — Design system and first technique page, published
 
-- [ ] Decide repo name with owner; create public repo with `gh repo create`; push
+- [x] Decide repo name with owner (`bjjuke`); create public repo with `gh repo create`; push
+      → https://github.com/externallyyy/bjjuke (live URL https://externallyyy.github.io/bjjuke/)
 - [ ] Scaffold Vite + TypeScript static-site project (`package.json`, `tsconfig`, `vite.config`
       with base path support, folder layout from AGENTS.md)
 - [ ] Add scripts: dev, build, preview, test, test:e2e, check-links, coverage

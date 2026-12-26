@@ -26,8 +26,9 @@ source of truth. Read this file, then the resume procedure at the bottom.
 ## Owner facts
 
 - GitHub account: `externallyyy` (gh CLI authenticated).
-- Site will be served from `https://externallyyy.github.io/REPO/` — every asset and link must
-  respect the Vite `base` path. **Repo name: not chosen yet — ask the owner before creating it.**
+- Site is served from `https://externallyyy.github.io/bjjuke/` — every asset and link must
+  respect the Vite `base` path (`/bjjuke/`, overridable with `BASE_PATH`). Repo name: `bjjuke`
+  (chosen by the owner 2026-12-26); repo: https://github.com/externallyyy/bjjuke.
 - Git identity is repo-local (set in Phase 0 commit), using GitHub's noreply address.
 
 ## Stack
