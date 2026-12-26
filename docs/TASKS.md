@@ -17,19 +17,24 @@ verifiable step. Rules and full requirements live in `docs/SPEC.md` (copy of `PR
 - [x] Initialise git repository and make first commit
 
 ### 0.2 3D spike (SPEC section 4)
-- [ ] Clone `bjj3d` (https://github.com/matheusmota-dev-br/bjj3d) into `scratch/` and inspect its
+- [x] Clone `bjj3d` (https://github.com/matheusmota-dev-br/bjj3d) into `scratch/` and inspect its
       README, license, package layout and data format
-- [ ] Install dependencies and run the bjj3d build
-- [ ] Run bjj3d tests and record what passes/fails
-- [ ] Load and view an armbar; judge whether it reads clearly
-- [ ] Load and view a triangle; judge
-- [ ] Load and view a sweep; judge
-- [ ] Load and view a guard pass; judge
-- [ ] Inspect `GrappleMap` (https://github.com/Eelis/GrappleMap): license, file format, joint
+- [x] Install dependencies and run the bjj3d build (601 positions, 1,485 transitions, 2 reviewed
+      techniques; Vite build OK; needed `pnpm exec playwright install chromium` for tests)
+- [x] Run bjj3d tests and record what passes/fails (238/238 pass, 100% coverage; needed Playwright
+      Chromium)
+- [x] Load and view an armbar; judge whether it reads clearly (`t#458` KOB armbar, `t#92` closed
+      guard armbar setup — clear, ring + hyperextension warning)
+- [x] Load and view a triangle; judge (`t#78` lock, `t#81` perpendicular triangle — clear, neck
+      ring + choke warning)
+- [x] Load and view a sweep; judge (`t#90` pendulum sweep→mount, `t#157` butterfly sweep — clear)
+- [x] Load and view a guard pass; judge (`t#407` knee slice pass, `t#194` over/under pass — clear)
+- [x] Inspect `GrappleMap` (https://github.com/Eelis/GrappleMap): license, file format, joint
       order from source code (not guessed), rough size
-- [ ] Take a screenshot/record evidence of the spike views for the decision record
-- [ ] Write the spike findings (what works, what breaks, chosen path) in `docs/DECISIONS.md`
-- [ ] Commit
+- [x] Take a screenshot/record evidence of the spike views for the decision record
+      (`docs/spike/*.jpg`)
+- [x] Write the spike findings (what works, what breaks, chosen path) in `docs/DECISIONS.md`
+- [x] Commit
 
 ## Phase 1 — Design system and first technique page, published
 
