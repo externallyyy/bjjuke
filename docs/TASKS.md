@@ -1,0 +1,120 @@
+# Phase checklist — BJJ reference site
+
+Tick a box only after the step is done **and verified**. One checkbox = one sitting-sized,
+verifiable step. Rules and full requirements live in `docs/SPEC.md` (copy of `PROMPT.md`).
+
+## Phase 0 — Setup and 3D spike
+
+### 0.1 Setup (SPEC section 3)
+- [x] Check tools: `git`, `node`, `pnpm`, `gh auth status` (node via nvm v26.15.1; pnpm 12.31.0
+      installed; gh logged in as `externallyyy`)
+- [x] Create project folder `bjj-site/` with `PROMPT.md` copied in
+- [x] Write `AGENTS.md` (ground rules, stack, commands, layout, resume procedure)
+- [x] Write `docs/SPEC.md` (copy of `PROMPT.md`)
+- [x] Write `docs/TASKS.md` (this file)
+- [x] Write `docs/HANDOFF.md`
+- [x] Write `docs/DECISIONS.md`
+- [x] Initialise git repository and make first commit
+
+### 0.2 3D spike (SPEC section 4)
+- [ ] Clone `bjj3d` (https://github.com/matheusmota-dev-br/bjj3d) into `scratch/` and inspect its
+      README, license, package layout and data format
+- [ ] Install dependencies and run the bjj3d build
+- [ ] Run bjj3d tests and record what passes/fails
+- [ ] Load and view an armbar; judge whether it reads clearly
+- [ ] Load and view a triangle; judge
+- [ ] Load and view a sweep; judge
+- [ ] Load and view a guard pass; judge
+- [ ] Inspect `GrappleMap` (https://github.com/Eelis/GrappleMap): license, file format, joint
+      order from source code (not guessed), rough size
+- [ ] Take a screenshot/record evidence of the spike views for the decision record
+- [ ] Write the spike findings (what works, what breaks, chosen path) in `docs/DECISIONS.md`
+- [ ] Commit
+
+## Phase 1 — Design system and first technique page, published
+
+- [ ] Decide repo name with owner; create public repo with `gh repo create`; push
+- [ ] Scaffold Vite + TypeScript static-site project (`package.json`, `tsconfig`, `vite.config`
+      with base path support, folder layout from AGENTS.md)
+- [ ] Add scripts: dev, build, preview, test, test:e2e, check-links, coverage
+- [ ] Design tokens: palette (gi indigo `#16234A`, canvas `#F5F7FA`, ink `#11151F`, amber
+      `#F2A900`, cobalt `#2B59C3`, red `#C62828` for stress/safety only), dark theme, spacing,
+      radii, type scale; check contrast WCAG AA
+- [ ] Self-host fonts: Bricolage Grotesque (headings), Instrument Sans (text), with fallbacks
+- [ ] Define data schema for a technique record (slug, title, category, position, gi, level,
+      steps, details, mistakes, defences, related, safety, videos, mapping, reviewed:false)
+- [ ] Write the armbar-from-closed-guard technique record (verified video links only)
+- [ ] Build base layout: header/nav, footer, phone-first, skip link, focus styles, theme toggle
+- [ ] Build reusable 3D viewer component from the Phase 0 spike path: rotate, zoom presets,
+      play/pause/scrub/step/0.25–1.5x/loop/mirror, synced captions, amber/cobalt figures,
+      "where next" links, lazy JSON + lazy three.js, no-WebGL fallback, reduced-motion,
+      dispose on page change
+- [ ] Build `data/mapping.json` with the armbar-from-closed-guard mapping + confidence
+- [ ] Build the one complete technique page (armbar from closed guard) with viewer, numbered
+      steps, key details, mistakes, escapes, related, safety note, verified video(s),
+      "not yet coach-reviewed" note, unique title/description/social preview
+- [ ] Capture screenshots at 390px and 1440px, critique, fix problems
+- [ ] Add sitemap + social preview meta
+- [ ] Add GitHub Actions Pages workflow; first publish; check live URL on phone/desktop
+      (pages, assets, 3D load)
+- [ ] Commit and push
+
+## Phase 2 — 20 fundamentals, introduction, library
+
+- [ ] Verify + write the 20 fundamental technique records (verified videos, safety notes,
+      reviewed:false)
+- [ ] Build the "Start here" introduction covering every topic listed in SPEC section 5 item 2
+      (cite sources for history/rules/belts)
+- [ ] Build the technique library page: filter by category, starting position, gi/no-gi, level,
+      has-3D; small prebuilt search index; client-side search
+- [ ] Screenshots at 390/1440, critique, fix
+- [ ] Tests: schema validation, search unit test, Playwright checks (home, search, technique
+      page with 3D, phone viewport), console-error fail
+- [ ] Publish to GitHub Pages; verify live
+- [ ] Commit and push
+
+## Phase 3 — Full catalog, guards, positions, position map
+
+- [ ] Add catalog techniques in batches of 10 (chokes, arm/shoulder, legs, sweeps, passes,
+      escapes, takedowns, guards — full minimum list in SPEC section 5); verify each batch
+      (schema, links, safety fields, 3D mapping only where confirmed)
+- [ ] `docs/COVERAGE.md` generated from data
+- [ ] Guards pages (what it's for, goals for top/bottom, links to attacks and passes)
+- [ ] Positions pages (same structure)
+- [ ] Position map: explorable graph of positions + "all motion data" explorer for every
+      GrappleMap entry, clearly labelled raw community data
+- [ ] Screenshots at 390/1440, critique, fix
+- [ ] Publish; verify live
+- [ ] Commit and push
+
+## Phase 4 — Exercises, watch/read/listen, glossary, quiz, progress
+
+- [ ] Write 30+ exercises with purpose, skills, steps, sets/duration, easier/harder, common
+      mistakes; sources cited
+- [ ] Three sample plans (beginner, intermediate, competitor) with rest days + medical note
+- [ ] Curated "Watch, read, listen" list with verified links (check-links), sections per SPEC
+      section 8, each entry with what/who/free-or-paid/date checked
+- [ ] Glossary (with Portuguese and Japanese names)
+- [ ] Quiz
+- [ ] My progress (localStorage, export/import)
+- [ ] About page (credits, licenses, disclaimer, how to report an error)
+- [ ] Screenshots at 390/1440, critique, fix
+- [ ] Publish; verify live
+- [ ] Commit and push
+
+## Phase 5 — Polish, accessibility, speed, final publish
+
+- [ ] Accessibility pass: keyboard-only use, visible focus, semantic HTML, captions for 3D-only
+      info, reduced motion, contrast
+- [ ] Performance pass: Lighthouse 90+ for performance/accessibility/best-practices/SEO on text
+      pages; 3D pages show text immediately, viewer loads after
+- [ ] Full link audit (`pnpm check-links`), zero broken links, zero console errors
+- [ ] README: how to run, add a technique, deploy; credits + licenses
+- [ ] Final publish to GitHub Pages; verify phone + desktop
+- [ ] Final report: live URL, repo URL, everything still incomplete (link `docs/TASKS.md` +
+      `docs/COVERAGE.md`)
+
+## Open questions / blocked items log
+
+- [ ] **Repo name** — ask owner before `gh repo create` (required in Phase 1)
+- (add new items here as they come up)
