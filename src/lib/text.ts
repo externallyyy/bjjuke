@@ -13,8 +13,12 @@ export function escapeHtml(value: string): string {
  */
 export function renderText(text: string): string {
   return escapeHtml(text).replace(
-    /\{(you|partner)\}/g,
-    (_, who: "you" | "partner") => `<span class="who who--${who}">${who}</span>`,
+    /\{(you|partner)\}(?:&#39;s|’s)?/g,
+    (match, who: "you" | "partner") => {
+      const chip = `<span class="who who--${who}">${who}</span>`;
+      // A word joiner keeps "partner’s" together when the line wraps.
+      return /s$/.test(match) ? chip + "\u2060’s" : chip;
+    },
   );
 }
 

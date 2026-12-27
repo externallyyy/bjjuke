@@ -78,7 +78,8 @@ export function initPlate(root: HTMLElement): void {
   const nextTitle = q<HTMLElement>("[data-next-title]");
   const nextMeta = q<HTMLElement>("[data-next-meta]");
   const camButtons = Array.from(root.querySelectorAll<HTMLButtonElement>("[data-cam]"));
-  const jumpButtons = Array.from(root.querySelectorAll<HTMLButtonElement>("[data-step-jump]"));
+  // Step buttons live in the reading sheet below, outside the plate root.
+  const jumpButtons = Array.from(document.querySelectorAll<HTMLButtonElement>("[data-step-jump]"));
   const showNextButtons = Array.from(root.querySelectorAll<HTMLButtonElement>("[data-show-next]"));
   const backBtn = q<HTMLButtonElement>("[data-back]");
 
