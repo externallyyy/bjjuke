@@ -20,3 +20,12 @@ playwright-report/
 # test/verification artefacts
 coverage/
 .lighthouse/
+
+# generated pages and data (scripts/build-pages.ts, scripts/build-3d-data.ts)
+/index.html
+/techniques/
+/public/sitemap.xml
+/public/robots.txt
+/public/data/
+.impeccable/review/
+.impeccable/config.local.json

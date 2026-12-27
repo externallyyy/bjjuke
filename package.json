@@ -1,0 +1,41 @@
+{
+  "name": "bjjuke",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Free Brazilian Jiu-Jitsu reference with honest 3D from real GrappleMap motion data.",
+  "packageManager": "pnpm@12.31.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "predev": "node scripts/build-3d-data.ts && node scripts/build-pages.ts",
+    "dev": "vite",
+    "prebuild": "node scripts/build-3d-data.ts && node scripts/build-pages.ts",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "validate:data": "node scripts/validate-data.ts",
+    "test": "node scripts/validate-data.ts && node --test tests/unit/*.test.ts",
+    "test:e2e": "playwright test",
+    "check-links": "node scripts/check-links.ts",
+    "coverage": "node scripts/coverage.ts"
+  },
+  "dependencies": {
+    "@bjj3d/core": "workspace:*",
+    "@bjj3d/grapplemap": "workspace:*",
+    "@bjj3d/metrics": "workspace:*",
+    "@bjj3d/three": "workspace:*",
+    "three": "^0.188.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^6.0.0",
+    "@fontsource-variable/instrument-sans": "^6.0.0",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "@types/three": "^0.188.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}

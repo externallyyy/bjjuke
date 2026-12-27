@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "note": "Links a catalog technique to a real GrappleMap transition. Only entries with confidence 'confirmed' (viewed frame by frame against the technique; see docs/DECISIONS.md) are shown as 3D. Anything unconfirmed stays text + video.",
+  "entries": {
+    "armbar-from-closed-guard": {
+      "grapplemap": {
+        "line": 5658,
+        "transition": "...",
+        "from": "distance closed guard",
+        "to": "arm lock"
+      },
+      "confidence": "confirmed",
+      "coverage": "setup",
+      "checked": "2026-12-26",
+      "viewerNote": "GrappleMap stores 7 poses for this move. The 3D stops at the locked position with the elbow still bent — the finish is in the written steps and the videos below.",
+      "notes": "Unnamed transition in GrappleMap (its name is '...'), tagged [armbar], moved by the bottom player. 7 stored poses (6 gaps) -> 13 solved frames, keyframes 0-6: closed guard with the opponent at a distance -> arm controlled, hips turned, leg over the head -> arm lock position. Stops with the elbow still bent about 50 degrees: it shows the setup and the locked position, not the finish. View 6 of 7 matches the leg-over-head locked position; the release is only in the written steps."
+    }
+  }
+}
