@@ -24,7 +24,7 @@ export function renderText(text: string): string {
 
 /** Index of the last 3D-synced step whose keyframe has been reached at playback time `t`. */
 export function stepIndexAt(steps: readonly { frame: number | null }[], t: number): number {
-  const key = Math.floor(t + 0.02);
+  const key = Math.floor(t + 1e-6);
   let index = -1;
   for (let i = 0; i < steps.length; i++) {
     const f = steps[i].frame;
@@ -35,7 +35,7 @@ export function stepIndexAt(steps: readonly { frame: number | null }[], t: numbe
 
 /** Keyframe shown for playback time `t` (viewer time is measured in keyframes). */
 export function keyframeAt(t: number, last: number): number {
-  return Math.min(last, Math.max(0, Math.floor(t + 0.02)));
+  return Math.min(last, Math.max(0, Math.floor(t + 1e-6)));
 }
 
 /** "https://..." record of the YouTube video id. */

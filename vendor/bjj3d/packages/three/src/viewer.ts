@@ -148,7 +148,8 @@ export class Viewer {
     canvas.addEventListener("pointerdown", this.onPointerDown);
     addEventListener("resize", this.onResize);
     this.resize();
-    this.renderer.setAnimationLoop(() => this.step(Math.min(this.clock.getDelta(), 0.1)));
+    this.controls.addEventListener("change", this.onControlsChange);
+    this.renderer.setAnimationLoop(() => this.tick());
   }
 
   /**
@@ -160,6 +161,7 @@ export class Viewer {
     this.renderer.setAnimationLoop(null);
     this.canvas.removeEventListener("pointerdown", this.onPointerDown);
     removeEventListener("resize", this.onResize);
+    this.controls.removeEventListener("change", this.onControlsChange);
     this.controls.dispose();
     const materials = new Set<THREE.Material>();
     this.scene.traverse((o) => {
@@ -187,6 +189,7 @@ export class Viewer {
       this.scene.add(this.sticks);
     }
     if (this.sticks) this.sticks.visible = on;
+    this.wake = Math.max(this.wake, 2);
   }
 
   /** A fighter's thickness and belt. */
@@ -218,6 +221,7 @@ export class Viewer {
     for (const f of this.fighters) for (const id of Object.keys(f.paints)) if (id !== "solid" && id !== "wood") delete f.paints[id];
     this.setLook(this.look);
     this.frameCamera(true);
+    this.wake = Math.max(this.wake, 2);
   }
 
   setLook(look: Look) {
@@ -229,6 +233,7 @@ export class Viewer {
       f.mannequin.paint((f.paints[look] ??= def.paint(this.colors[i], f.uniforms, this.belts[f.style.belt] ?? this.belts.white, onLight)));
       f.mannequin.shadows = def.shadows ?? true;
     });
+    this.wake = Math.max(this.wake, 2);
   }
 
   /** Shows a clip, continuing from the current pose when it chains. */
@@ -256,6 +261,7 @@ export class Viewer {
     this.lastKey = -1;
     this.directedJump = !r;
     if (!r) this.frameCamera(true);
+    this.wake = Math.max(this.wake, 2);
   }
 
   /** The editor's view: these poses, this keyframe, no camera moves, nothing playing. */
@@ -265,6 +271,7 @@ export class Viewer {
     this.impact = null;
     this.time = Math.min(time, this.last);
     this.playing = false;
+    this.wake = Math.max(this.wake, 2);
   }
 
   /** The poses on screen (after mirroring and chaining), for the editor to start from. */
@@ -324,6 +331,7 @@ export class Viewer {
 
   frameCamera(jump: boolean) {
     if (!this.frames.length || this.studio !== null) return;
+    this.wake = Math.max(this.wake, 2);
     const sphere = this.bounds();
     this.radius = Math.max(sphere.radius, 0.6);
     this.focus.copy(sphere.center);
@@ -344,6 +352,8 @@ export class Viewer {
     this.camera.updateProjectionMatrix();
     if (mode === "free" && from !== "directed") this.frameCamera(true);
     if (mode === "directed") { this.lastKey = -1; this.directedJump = from !== "free"; this.eased.position.copy(this.camera.position); this.eased.target.copy(this.controls.target); }
+    this.camBusy = true;
+    this.wake = Math.max(this.wake, 2);
   }
 
   // --- the directed camera: for each keyframe, the angle that shows the move best
@@ -462,6 +472,7 @@ export class Viewer {
     this.target = saved.target;
     this.camera.aspect = saved.aspect;
     if (this.sticks) this.sticks.visible = saved.sticks;
+    this.wake = Math.max(this.wake, 2);
     return out;
   }
 
@@ -494,6 +505,7 @@ export class Viewer {
   setStudio(i: number | null) {
     this.studio = i;
     this.studioFocusPart = null;
+    this.wake = Math.max(this.wake, 2);
     if (i === null || !this.studioPose) {
       this.studio = null;
       this.camAnim = null;
@@ -544,9 +556,30 @@ export class Viewer {
     this.camera.updateProjectionMatrix();
     this.frameCamera(true);
     this.lastKey = -1;
+    this.wake = Math.max(this.wake, 2);
   }
 
   private lastDt = 0.016;
+
+  // --- on-demand drawing (BJJuke): frames are skipped when nothing moves, so a paused plate
+  // costs nothing and software-GL machines (CI, older phones) are not saturated at 60 fps.
+  /** Frames still to draw after a state change made outside `step`. */
+  private wake = 3;
+  /** True while the camera itself is still moving (glide, damping, drag). */
+  private camBusy = true;
+  private onControlsChange = () => {
+    this.wake = Math.max(this.wake, 1);
+  };
+  private tick = () => {
+    const dt = Math.min(this.clock.getDelta(), 0.1);
+    if (!(this.wake > 0 || this.playing || this.studio !== null || this.impact !== null || this.camBusy)) return;
+    if (this.wake > 0) this.wake--;
+    this.step(dt);
+  };
+  /** Draws at least `frames` more frames after state was changed through public fields. */
+  invalidate(frames = 2) {
+    this.wake = Math.max(this.wake, frames);
+  }
 
   /** Advances the clock by dt seconds and draws a frame (the animation loop calls it). */
   step(dt: number) {
@@ -671,22 +704,35 @@ export class Viewer {
           this.camera.position.lerp(j.clone().add(this.eased.position.clone().sub(j).multiplyScalar(0.5)), impact);
         }
         this.camera.lookAt(this.controls.target);
+        // BJJuke: when the glide has arrived (within 2 mm) and nothing is playing, stop ticking.
+        const settled =
+          this.eased.position.distanceToSquared(this.goal.position) + this.eased.target.distanceToSquared(this.goal.target) < 4e-6;
+        if (settled && !this.playing && !this.impact) {
+          this.eased.position.copy(this.goal.position);
+          this.eased.target.copy(this.goal.target);
+          this.camBusy = false;
+        } else {
+          this.camBusy = true;
+        }
         return;
       }
       case "free":
         // Drift the orbit center along when a chain of transitions wanders across the mat.
         this.controls.target.lerp(this.focus, 0.05);
-        this.controls.update();
+        if (this.controls.target.distanceToSquared(this.focus) < 1e-6) this.controls.target.copy(this.focus);
+        this.camBusy = this.controls.update();
         return;
       case "side": {
         const d = this.fitDistance(this.radius);
         this.camera.position.set(c.x, this.focus.y + 0.15 * d, c.z + d);
         this.camera.lookAt(c.x, this.focus.y, c.z);
+        this.camBusy = false;
         return;
       }
       case "top": {
         this.camera.position.set(c.x, this.fitDistance(this.radius), c.z + 0.01);
         this.camera.lookAt(c.x, 0, c.z);
+        this.camBusy = false;
         return;
       }
       case "eyes0":
@@ -697,6 +743,7 @@ export class Viewer {
         const eye = me.Head.clone().addScaledVector(look.clone().sub(me.Head).normalize(), 0.13);
         this.camera.position.copy(eye);
         this.camera.lookAt(look);
+        this.camBusy = false;
         return;
       }
     }

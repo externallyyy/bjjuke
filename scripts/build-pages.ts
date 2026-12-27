@@ -294,7 +294,7 @@ function techniquePage(t: Technique): string {
     .map((s, i) => {
       const frame = s.frame;
       const action = frame !== null
-        ? `<button class="frame-btn" type="button" data-step-jump data-frame="${frame}" aria-label="Show step ${i + 1} on the 3D plate (keyframe ${frame})">${ICON_WATCH}<span>${frameLabel(frame, data?.last ?? frame)}</span></button>`
+        ? `<button class="frame-btn" type="button" data-step-jump data-frame="${frame}" aria-label="Show step ${i + 1}: ${frameLabel(frame, data?.last ?? frame)} on the plate">${ICON_WATCH}<span>${frameLabel(frame, data?.last ?? frame)}</span></button>`
         : `<span class="frame-static">Not in the 3D data — written step</span>`;
       return `<li class="step${frame === null ? " step--unframed" : ""}" data-step="${i}" data-frame="${frame ?? ""}" id="step-${i + 1}">
         <span class="step__num" aria-hidden="true">${i + 1}</span>
@@ -336,7 +336,8 @@ function techniquePage(t: Technique): string {
   const videos = t.videos
     .map(
       (v) => `<li class="video">
-          <button class="video__facade" type="button" data-youtube="${v.youtubeId}" data-video-title="${escapeHtml(v.title)} — ${escapeHtml(v.channel)}" aria-label="Play video: ${escapeHtml(v.title)} — ${escapeHtml(v.channel)} (loads YouTube)">
+          <button class="video__facade" type="button" data-youtube="${v.youtubeId}" data-video-title="${escapeHtml(v.title)} — ${escapeHtml(v.channel)}">
+            <span class="sr-only">Play video:</span>
             <span class="video__play" aria-hidden="true">${ICON_WATCH}</span>
             <span class="video__text">
               <span class="video__focus">${escapeHtml(v.focus)}</span>
@@ -445,7 +446,7 @@ ${plate}
 </main>`;
 
   return page({
-    title: `${t.title} — BJJuke`,
+    title: `${t.title} — steps, 3D and safety | BJJuke`,
     description: t.summary,
     canonical: url,
     image: og,

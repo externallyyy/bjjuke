@@ -16,7 +16,7 @@
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
     "validate:data": "node scripts/validate-data.ts",
-    "test": "node scripts/validate-data.ts && node --test tests/unit/*.test.ts",
+    "test": "node scripts/build-3d-data.ts && node scripts/validate-data.ts && node --test tests/unit/*.test.ts",
     "test:e2e": "playwright test",
     "check-links": "node scripts/check-links.ts",
     "coverage": "node scripts/coverage.ts"

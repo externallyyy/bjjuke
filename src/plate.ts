@@ -182,7 +182,8 @@ export function initPlate(root: HTMLElement): void {
         if (capNum) capNum.textContent = String(idx + 1);
         if (capTitle) capTitle.textContent = step.title;
         if (capText) capText.innerHTML = renderText(step.text);
-        for (const li of root.querySelectorAll<HTMLElement>("[data-step]")) {
+        // The steps live in the reading sheet below the plate, outside the plate root.
+        for (const li of document.querySelectorAll<HTMLElement>("[data-step]")) {
           const on = Number(li.dataset.step) === idx;
           li.classList.toggle("is-now", on);
           if (on) li.setAttribute("aria-current", "step");
@@ -299,8 +300,11 @@ export function initPlate(root: HTMLElement): void {
       return;
     }
     viewer.playing = false;
-    const k = Math.min(viewer.last, Math.max(0, Math.round(viewer.time) + dir));
+    // Step relative to the keyframe number the counter shows, even mid-frame.
+    const cur = keyframeAt(viewer.time, viewer.last);
+    const k = Math.min(viewer.last, Math.max(0, cur + dir));
     viewer.time = k;
+    viewer.invalidate();
     lastPlaying = null;
     sync(k, true);
   };
@@ -324,6 +328,7 @@ export function initPlate(root: HTMLElement): void {
     }
     viewer.playing = false;
     viewer.time = Number(scrub.value);
+    viewer.invalidate();
     lastPlaying = null;
     sync(viewer.time, false);
   });
@@ -368,6 +373,7 @@ export function initPlate(root: HTMLElement): void {
       }
       viewer.playing = false;
       viewer.time = frame;
+      viewer.invalidate();
       viewer.playing = !reduced.matches && frame < data.last;
       lastPlaying = null;
       sync(frame, true);

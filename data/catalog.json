@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "source": "docs/SPEC.md §5 catalog checklist (minimum core) + owner side note that the site should hold all that is needed in BJJ",
+  "groups": [
+    {
+      "id": "positions",
+      "label": "Positions",
+      "items": [
+        { "slug": "standing", "name": "Standing" },
+        { "slug": "side-control", "name": "Side control" },
+        { "slug": "mount", "name": "Mount" },
+        { "slug": "back-control", "name": "Back control" },
+        { "slug": "knee-on-belly", "name": "Knee on belly" },
+        { "slug": "north-south", "name": "North-south" },
+        { "slug": "turtle", "name": "Turtle" },
+        { "slug": "crucifix", "name": "Crucifix" },
+        { "slug": "headquarters", "name": "Headquarters" }
+      ]
+    },
+    {
+      "id": "guards",
+      "label": "Guards",
+      "items": [
+        { "slug": "closed-guard", "name": "Closed guard" },
+        { "slug": "half-guard", "name": "Half guard" },
+        { "slug": "deep-half-guard", "name": "Deep half guard" },
+        { "slug": "knee-shield-guard", "name": "Knee shield / Z guard" },
+        { "slug": "lockdown", "name": "Lockdown" },
+        { "slug": "butterfly-guard", "name": "Butterfly guard" },
+        { "slug": "seated-guard", "name": "Seated guard" },
+        { "slug": "sit-up-guard", "name": "Sit-up guard" },
+        { "slug": "de-la-riva-guard", "name": "De La Riva guard" },
+        { "slug": "reverse-de-la-riva-guard", "name": "Reverse De La Riva guard" },
+        { "slug": "spider-guard", "name": "Spider guard" },
+        { "slug": "lasso-guard", "name": "Lasso guard" },
+        { "slug": "collar-sleeve-guard", "name": "Collar-sleeve guard" },
+        { "slug": "lapel-and-worm-guard", "name": "Lapel and worm guard" },
+        { "slug": "x-guard", "name": "X guard" },
+        { "slug": "single-leg-x-guard", "name": "Single-leg X guard" },
+        { "slug": "k-guard", "name": "K guard" },
+        { "slug": "fifty-fifty-guard", "name": "50/50 guard" },
+        { "slug": "rubber-guard", "name": "Rubber guard" }
+      ]
+    },
+    {
+      "id": "chokes",
+      "label": "Chokes",
+      "items": [
+        { "slug": "rear-naked-choke", "name": "Rear naked choke" },
+        { "slug": "guillotine-choke", "name": "Guillotine" },
+        { "slug": "arm-in-guillotine", "name": "Arm-in guillotine" },
+        { "slug": "high-elbow-guillotine", "name": "High-elbow guillotine" },
+        { "slug": "triangle-choke", "name": "Triangle" },
+        { "slug": "arm-triangle-choke", "name": "Arm triangle" },
+        { "slug": "darce-choke", "name": "D'Arce" },
+        { "slug": "anaconda-choke", "name": "Anaconda" },
+        { "slug": "north-south-choke", "name": "North-south choke" },
+        { "slug": "ezekiel-choke", "name": "Ezekiel" },
+        { "slug": "cross-collar-choke", "name": "Cross collar choke" },
+        { "slug": "bow-and-arrow-choke", "name": "Bow and arrow" },
+        { "slug": "baseball-bat-choke", "name": "Baseball bat choke" },
+        { "slug": "loop-choke", "name": "Loop choke" },
+        { "slug": "clock-choke", "name": "Clock choke" },
+        { "slug": "paper-cutter-choke", "name": "Paper cutter choke" },
+        { "slug": "von-flue-choke", "name": "Von Flue choke" },
+        { "slug": "gogoplata", "name": "Gogoplata" },
+        { "slug": "peruvian-necktie", "name": "Peruvian necktie" }
+      ]
+    },
+    {
+      "id": "arm-shoulder",
+      "label": "Arm and shoulder locks",
+      "items": [
+        { "slug": "armbar-from-closed-guard", "name": "Armbar from closed guard" },
+        { "slug": "armbar-from-mount", "name": "Armbar from mount" },
+        { "slug": "armbar-from-side-control", "name": "Armbar from side control" },
+        { "slug": "kimura", "name": "Kimura" },
+        { "slug": "americana", "name": "Americana" },
+        { "slug": "omoplata", "name": "Omoplata" },
+        { "slug": "straight-armlock", "name": "Straight armlock" },
+        { "slug": "biceps-slicer", "name": "Biceps slicer" },
+        { "slug": "wrist-lock", "name": "Wrist lock" }
+      ]
+    },
+    {
+      "id": "legs",
+      "label": "Leg locks",
+      "items": [
+        { "slug": "straight-ankle-lock", "name": "Straight ankle lock" },
+        { "slug": "inside-heel-hook", "name": "Inside heel hook" },
+        { "slug": "outside-heel-hook", "name": "Outside heel hook" },
+        { "slug": "kneebar", "name": "Kneebar" },
+        { "slug": "toe-hold", "name": "Toe hold" },
+        { "slug": "calf-slicer", "name": "Calf slicer" },
+        { "slug": "estima-lock", "name": "Estima lock" }
+      ]
+    },
+    {
+      "id": "sweeps",
+      "label": "Sweeps",
+      "items": [
+        { "slug": "scissor-sweep", "name": "Scissor sweep" },
+        { "slug": "hip-bump-sweep", "name": "Hip bump sweep" },
+        { "slug": "pendulum-sweep", "name": "Pendulum sweep" },
+        { "slug": "butterfly-sweep", "name": "Butterfly sweep" },
+        { "slug": "tripod-sweep", "name": "Tripod sweep" },
+        { "slug": "sickle-sweep", "name": "Sickle sweep" },
+        { "slug": "elevator-sweep", "name": "Elevator sweep" },
+        { "slug": "old-school-sweep", "name": "Old school sweep" },
+        { "slug": "waiter-sweep", "name": "Waiter sweep" },
+        { "slug": "berimbolo", "name": "Berimbolo" }
+      ]
+    },
+    {
+      "id": "passes",
+      "label": "Guard passes",
+      "items": [
+        { "slug": "toreando-pass", "name": "Toreando pass" },
+        { "slug": "knee-cut-pass", "name": "Knee cut pass" },
+        { "slug": "over-under-pass", "name": "Over-under pass" },
+        { "slug": "double-under-pass", "name": "Double under pass" },
+        { "slug": "stack-pass", "name": "Stack pass" },
+        { "slug": "leg-drag-pass", "name": "Leg drag pass" },
+        { "slug": "x-pass", "name": "X-pass" },
+        { "slug": "long-step-pass", "name": "Long step pass" },
+        { "slug": "smash-pass", "name": "Smash pass" }
+      ]
+    },
+    {
+      "id": "escapes",
+      "label": "Escapes",
+      "items": [
+        { "slug": "bridge-and-roll-escape", "name": "Mount escape: bridge and roll" },
+        { "slug": "elbow-knee-escape", "name": "Mount escape: elbow and knee" },
+        { "slug": "side-control-escape", "name": "Side control escape" },
+        { "slug": "back-escape", "name": "Back escape" },
+        { "slug": "knee-on-belly-escape", "name": "Knee on belly escape" },
+        { "slug": "turtle-escape", "name": "Turtle escape" },
+        { "slug": "submission-defences", "name": "A defence for each major submission", "note": "Counted from the defences section of every submission technique." }
+      ]
+    },
+    {
+      "id": "takedowns",
+      "label": "Takedowns and guard pulls",
+      "items": [
+        { "slug": "double-leg-takedown", "name": "Double leg" },
+        { "slug": "single-leg-takedown", "name": "Single leg" },
+        { "slug": "ankle-pick", "name": "Ankle pick" },
+        { "slug": "collar-drag", "name": "Collar drag" },
+        { "slug": "arm-drag", "name": "Arm drag" },
+        { "slug": "osoto-gari", "name": "Osoto gari" },
+        { "slug": "seoi-nage", "name": "Seoi nage" },
+        { "slug": "uchi-mata", "name": "Uchi mata" },
+        { "slug": "tomoe-nage", "name": "Tomoe nage" },
+        { "slug": "sprawl", "name": "Sprawl" },
+        { "slug": "safe-guard-pull", "name": "Safe guard pull" }
+      ]
+    }
+  ]
+}
