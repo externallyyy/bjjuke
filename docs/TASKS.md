@@ -40,30 +40,30 @@ verifiable step. Rules and full requirements live in `docs/SPEC.md` (copy of `PR
 
 - [x] Decide repo name with owner (`bjjuke`); create public repo with `gh repo create`; push
       → https://github.com/externallyyy/bjjuke (live URL https://externallyyy.github.io/bjjuke/)
-- [ ] Scaffold Vite + TypeScript static-site project (`package.json`, `tsconfig`, `vite.config`
+- [x] Scaffold Vite + TypeScript static-site project (`package.json`, `tsconfig`, `vite.config`
       with base path support, folder layout from AGENTS.md)
-- [ ] Add scripts: dev, build, preview, test, test:e2e, check-links, coverage
-- [ ] Design tokens: palette (gi indigo `#16234A`, canvas `#F5F7FA`, ink `#11151F`, amber
+- [x] Add scripts: dev, build, preview, test, test:e2e, check-links, coverage
+- [x] Design tokens: palette (gi indigo `#16234A`, canvas `#F5F7FA`, ink `#11151F`, amber
       `#F2A900`, cobalt `#2B59C3`, red `#C62828` for stress/safety only), dark theme, spacing,
       radii, type scale; check contrast WCAG AA
-- [ ] Self-host fonts: Bricolage Grotesque (headings), Instrument Sans (text), with fallbacks
-- [ ] Define data schema for a technique record (slug, title, category, position, gi, level,
+- [x] Self-host fonts: Bricolage Grotesque (headings), Instrument Sans (text), with fallbacks
+- [x] Define data schema for a technique record (slug, title, category, position, gi, level,
       steps, details, mistakes, defences, related, safety, videos, mapping, reviewed:false)
-- [ ] Write the armbar-from-closed-guard technique record (verified video links only)
-- [ ] Build base layout: header/nav, footer, phone-first, skip link, focus styles, theme toggle
-- [ ] Build reusable 3D viewer component from the Phase 0 spike path: rotate, zoom presets,
+- [x] Write the armbar-from-closed-guard technique record (verified video links only)
+- [x] Build base layout: header/nav, footer, phone-first, skip link, focus styles, theme toggle
+- [x] Build reusable 3D viewer component from the Phase 0 spike path: rotate, zoom presets,
       play/pause/scrub/step/0.25–1.5x/loop/mirror, synced captions, amber/cobalt figures,
       "where next" links, lazy JSON + lazy three.js, no-WebGL fallback, reduced-motion,
       dispose on page change
-- [ ] Build `data/mapping.json` with the armbar-from-closed-guard mapping + confidence
-- [ ] Build the one complete technique page (armbar from closed guard) with viewer, numbered
+- [x] Build `data/mapping.json` with the armbar-from-closed-guard mapping + confidence
+- [x] Build the one complete technique page (armbar from closed guard) with viewer, numbered
       steps, key details, mistakes, escapes, related, safety note, verified video(s),
       "not yet coach-reviewed" note, unique title/description/social preview
-- [ ] Capture screenshots at 390px and 1440px, critique, fix problems
-- [ ] Add sitemap + social preview meta
-- [ ] Add GitHub Actions Pages workflow; first publish; check live URL on phone/desktop
-      (pages, assets, 3D load)
-- [ ] Commit and push
+- [x] Capture screenshots at 390px and 1440px, critique, fix problems
+- [x] Add sitemap + social preview meta
+- [x] Add GitHub Actions Pages workflow; first publish; check live URL on phone/desktop
+      (pages, assets, 3D load — verified live 2026-12-29: home/technique/data/og/sitemap all 200)
+- [x] Commit and push
 
 ## Phase 2 — 20 fundamentals, introduction, library
 
@@ -122,5 +122,5 @@ verifiable step. Rules and full requirements live in `docs/SPEC.md` (copy of `PR
 
 ## Open questions / blocked items log
 
-- [ ] **Repo name** — ask owner before `gh repo create` (required in Phase 1)
+- [x] **Repo name** — ask owner before `gh repo create` (owner chose `bjjuke`)
 - (add new items here as they come up)

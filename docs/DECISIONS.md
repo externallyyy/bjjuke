@@ -117,3 +117,17 @@ per technique (plus index/sitemap) instead of bjj3d's single 4.47 MB `graph.json
 - **Videos:** verified through YouTube oEmbed on 2026-12-26 (title + channel compared): `ncWSVEKII9s` (Mauricio Gomes BJJ), `WnhJERWQvcg` (Stephan Kesting), `2QiK3X2d_iE` (Danny Fung). Facades load `youtube-nocookie.com` only on click.
 - **Lighthouse baseline (local preview, mobile preset, software GL):** home 69 / a11y 100 / best-practices 100 / SEO 100; technique page 68 / 100 / 100 / 100. The performance score is dominated by TBT from three.js evaluation and software-WebGL drawing of the live 3D plate in headless SwiftShader; both Phase 1 pages carry a 3D plate by design. Text-only pages in later phases are the ones held to 90+ performance.
 - **Testing environment:** Playwright Chromium 1260 (installed via `pnpm exec playwright install chromium`); e2e runs against `vite preview` on 127.0.0.1:4173 with `/bjjuke/`. Because the 3D page renders in software GL in headless CI, transport tests wait for states instead of fixed sleeps.
+
+## Phase 1 publish verified (2026-12-29)
+
+- GitHub Pages workflow live and green: run 52614347052 on `fd08b34` built and deployed.
+  https://externallyyy.github.io/bjjuke/ returns 200; technique page, 3D JSON, OG image and
+  sitemap all 200. The workflow needed the `gh` CLI token to be refreshed with the `workflow`
+  scope before the file could be pushed.
+- Lighthouse 13.9.1 after on-demand rendering (local preview, mobile preset, software GL):
+  home 71 / a11y 100 / best-practices 100 / SEO 100 (LCP 1.2 s, TBT 2.9 s); technique page
+  71 / 100 / 100 / 100 (LCP 1.2 s, TBT 2.7 s). Remaining performance gap is headless SwiftShader
+  work for three.js; real GPUs do not pay it. Text-only pages in later phases are the ones to
+  hold at 90+.
+- CI e2e on GitHub's software-GL runner needed a 150 s per-test timeout (one transport test hit
+  60 s there while passing locally); local full e2e is 8 passed in ~58 s.
