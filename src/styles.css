@@ -260,8 +260,9 @@ a {
   height: 22px;
   background-color: var(--bg);
   background-image:
-    repeating-linear-gradient(0deg, var(--weave) 0 1px, transparent 1px 5px),
-    repeating-linear-gradient(90deg, var(--weave) 0 2px, transparent 2px 5px);
+    linear-gradient(0deg, var(--weave) 1px, transparent 1px),
+    linear-gradient(90deg, var(--weave) 2px, transparent 2px);
+  background-size: 5px 5px;
 }
 
 /* ---------------------------------------------------------------- top bar */
@@ -1007,6 +1008,7 @@ a {
 }
 .draft p:last-child {
   margin: 0;
+  max-width: 68ch;
   font-size: 0.9375rem;
   line-height: 1.55;
   color: var(--ink-2);
@@ -1464,6 +1466,7 @@ a.related__name {
 }
 .credits p {
   margin: 0;
+  max-width: 68ch;
   font-size: 0.9375rem;
   color: var(--ink-2);
   overflow-wrap: anywhere;

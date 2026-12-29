@@ -2,7 +2,8 @@ import { defineConfig, devices } from "@playwright/test";
 
 export default defineConfig({
   testDir: "tests/e2e",
-  timeout: 60_000,
+  // Software-GL CI runners are several times slower than a local machine.
+  timeout: 150_000,
   fullyParallel: false,
   reporter: [["list"]],
   use: {
