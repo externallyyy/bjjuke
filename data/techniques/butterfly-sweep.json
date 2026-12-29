@@ -1,0 +1,122 @@
+{
+  "slug": "butterfly-sweep",
+  "title": "Butterfly Sweep",
+  "summary": "How to set up and finish the butterfly sweep from butterfly guard: numbered steps, key details, common mistakes, defences and safety notes.",
+  "category": "sweep",
+  "categoryLabel": "Sweep",
+  "startingPosition": { "slug": "butterfly-guard", "name": "Butterfly guard" },
+  "gi": "both",
+  "level": { "belt": "blue", "label": "Core" },
+  "reviewed": false,
+  "updated": "2026-12-29",
+  "safety": {
+    "attacks": "Nothing is locked; the sweep lifts and dumps your partner on their side. The main risks are a bad landing on a shoulder or a knee bump if you lose control mid-sweep.",
+    "canInjure": ["Shoulder from an uncontrolled landing", "Knees from a twisted leg", "Head from a knee bump"],
+    "tap": "If the sweep turns into a scramble with a trapped limb, tap early and reset rather than twisting out.",
+    "release": "Land your partner on their side under your control and come up to the top position gently. Check they are comfortable before resetting."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Sit to butterfly guard with your hooks inside",
+      "text": "{you} sit facing {partner} with one shin hooked inside each thigh, knees bent and feet near their hips. Keep your torso upright and your elbows close."
+    },
+    {
+      "frame": null,
+      "title": "Take the underhook and grip the belt",
+      "text": "Choose one side and get an underhook with your arm, hugging their torso tight to your shoulder. With your other hand grip their belt, far hip or far knee to keep them close."
+    },
+    {
+      "frame": null,
+      "title": "Fall to your shoulder and lift the hook",
+      "text": "Lean back slightly toward the underhook side and fall onto that shoulder, lifting the butterfly hook on the same side up and across toward your opposite shoulder. Their leg rides up over your body."
+    },
+    {
+      "frame": null,
+      "title": "Kick across and come on top",
+      "text": "Kick the hooking leg across and follow with your torso, rolling them over their far shoulder. Keep the underhook tight as you come up on top."
+    },
+    {
+      "frame": null,
+      "title": "Settle on top",
+      "text": "Establish chest-to-chest pressure from the top (side control or mount depending on where they land). Release slowly and check your partner."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Underhook is the steering wheel",
+      "text": "The underhook lifts their far arm off the mat so they cannot post. Without it, they catch their balance with that hand."
+    },
+    {
+      "title": "Lift with the hook as you fall",
+      "text": "The fall to your shoulder and the hook lift happen together. Falling without lifting just lays you down."
+    },
+    {
+      "title": "Grip tight, stay close",
+      "text": "Pull them onto you before you fall. If there is a gap they base out and the sweep fails."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Falling backward flat onto both shoulders.",
+      "fix": "Fall to one shoulder on the sweep side, not flat back. That way you roll across and come up rather than lying down."
+    },
+    {
+      "mistake": "Lifting the hook before you have the underhook.",
+      "fix": "Secure the underhook and belt grip first. The underhook stops the post."
+    },
+    {
+      "mistake": "Trying to sweep with a loose hook that slips toward their knee.",
+      "fix": "Keep the hook high inside the thigh, close to the hip. Re-sit the shin higher before you lift."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Sprawl and flatten the butterfly hooks",
+      "text": "From standing over butterfly guard, keep your hips low and drive your weight forward onto their thighs so the hooks cannot lift you."
+    },
+    {
+      "title": "Post the far arm wide",
+      "text": "If they get an underhook on one side, post your free hand out wide on that side and shift your hips back to stop the roll."
+    },
+    {
+      "title": "Kill the underhook with a whizzer",
+      "text": "If they take the underhook, throw your far arm over their shoulder (whizzer) and drive your weight down to flatten them."
+    }
+  ],
+  "related": [
+    { "name": "Toreando Pass", "slug": "toreando-pass", "note": "When you stand in butterfly guard, they will look to pass around your legs." },
+    { "name": "Scissor Sweep", "slug": "scissor-sweep", "note": "A simpler closed-guard sweep with the same principle of controlling an arm and steering them over." },
+    { "name": "Arm Drag", "slug": "arm-drag", "note": "The arm drag is the usual way to get to the back when the butterfly sweep is blocked." }
+  ],
+  "videos": [
+    {
+      "youtubeId": "97-190SvkNA",
+      "title": "How to do the Butterfly Sweep by Michael Zenga",
+      "channel": "BJJ Fanatics",
+      "focus": "Core technique",
+      "note": "A clear breakdown of the butterfly sweep.",
+      "checked": "2026-12-29"
+    },
+    {
+      "youtubeId": "nYdoNA38q30",
+      "title": "Marcelo Garcia - Butterfly Sweep from Open Guard - BJJ Weekly #069",
+      "channel": "bjjweekly",
+      "focus": "Marcelo Garcia version",
+      "note": "Marcelo Garcia demonstrates the sweep from open guard.",
+      "checked": "2026-12-29"
+    },
+    {
+      "youtubeId": "Xxv9jvajmlE",
+      "title": "No Gi Essential - Double Underhook Butterfly Guard Sweep",
+      "channel": "Adam Wardziński",
+      "focus": "No-gi variation",
+      "note": "A double-underhook variation of the butterfly sweep.",
+      "checked": "2026-12-29"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

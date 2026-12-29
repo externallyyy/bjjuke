@@ -1,0 +1,122 @@
+{
+  "slug": "scissor-sweep",
+  "title": "Scissor Sweep",
+  "summary": "How to set up and finish the scissor sweep from closed guard: numbered steps, key details, common mistakes, defences and safety notes.",
+  "category": "sweep",
+  "categoryLabel": "Sweep",
+  "startingPosition": { "slug": "closed-guard", "name": "Closed guard" },
+  "gi": "gi",
+  "level": { "belt": "white", "label": "Fundamental" },
+  "reviewed": false,
+  "updated": "2026-12-29",
+  "safety": {
+    "attacks": "Nothing is locked in this sweep, but you do put your partner on their side and come up over them. The risks are landing on them awkwardly or bumping heads.",
+    "canInjure": ["Head or face from a knee bump", "Knees if the bottom leg is trapped under the both of you"],
+    "tap": "If a leg gets stuck under your partner while they come across, tap early on their leg or arm. It is better to reset than to hold on.",
+    "release": "Finish under control in mount or on top, then check your partner is comfortable before resetting. Keep your knees and weight off their face."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Open the collar and sleeve grips",
+      "text": "{you} sit up slightly in closed guard and grip {partner}'s sleeve on one side and their collar on the other side or behind the head. Pull them forward a little to break their posture."
+    },
+    {
+      "frame": null,
+      "title": "Place your shins for the scissor",
+      "text": "Open your guard. Place one shin diagonally across their chest (the knee pointing across toward the sleeve side) and put the other shin horizontally behind their knee on the opposite side."
+    },
+    {
+      "frame": null,
+      "title": "Pull the sleeve and push the knee",
+      "text": "Pull the sleeve arm down and across your body while pushing their knee/hip with the shin behind their knee. The diagonal shin acts as a lever across their chest."
+    },
+    {
+      "frame": null,
+      "title": "Cut the hips across and come up",
+      "text": "As they tip onto their side, open your knees wide, drop your hips to the side and come up on top into mount. Keep the shin across their chest so they cannot come back."
+    },
+    {
+      "frame": null,
+      "title": "Settle in mount",
+      "text": "Replace the shin with your knee and settle your weight. Ask your partner to confirm the landing was controlled."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Break posture first",
+      "text": "The sweep works when they are pulled forward and off their knees. If they sit tall, the shin rides up their chest and the sweep stalls."
+    },
+    {
+      "title": "Scissor on the diagonal",
+      "text": "The leg across the chest pushes on their far side; the lower leg pulls near side. They rotate around the shin that crosses the chest."
+    },
+    {
+      "title": "Pull the sleeve to your hip",
+      "text": "Dropping their sleeve hand down near your hip removes the post. Sweep toward the side where you pull the sleeve."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Letting them post their hand on the mat before you sweep.",
+      "fix": "Pull their sleeve arm across toward your hip as you cut your hips. If they post, keep the sleeve tight or switch to the opposite side."
+    },
+    {
+      "mistake": "Leaving the diagonal shin at their belly instead of their chest or shoulder.",
+      "fix": "Slide the shin up so it reaches the far shoulder line, then push. Low on the hips, a bigger partner can just drop their weight on it."
+    },
+    {
+      "mistake": "Stopping half way onto your side.",
+      "fix": "Commit: hips must come off the mat and roll all the way over to mount."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Sit tall and keep your base wide",
+      "text": "From top closed guard, keep your posture upright and your knees wide so the shin cannot cross your chest cleanly."
+    },
+    {
+      "title": "Post the sleeve hand on the mat",
+      "text": "If they start the scissor, post your sleeve hand wide on the mat on that side and drop your knee back to pin their bottom leg."
+    },
+    {
+      "title": "Stand and step back",
+      "text": "Open the guard by standing up with one foot and step back to free your leg before the shin crosses your chest."
+    }
+  ],
+  "related": [
+    { "name": "Hip Bump Sweep", "slug": "hip-bump-sweep", "note": "When they sit tall to defend the scissor, the hip bump becomes available." },
+    { "name": "Pendulum Sweep", "slug": "pendulum-sweep", "note": "The next step up from the scissor sweep using a leg over the back." },
+    { "name": "Armbar from Closed Guard", "slug": "armbar-from-closed-guard", "note": "They post an arm to stop the sweep — that arm is your armbar entry." }
+  ],
+  "videos": [
+    {
+      "youtubeId": "UBf7uF5x8GQ",
+      "title": "Scissor Sweep for BJJ White Belts (Try These Adjustments)",
+      "channel": "Chewjitsu",
+      "focus": "Adjustments",
+      "note": "Common tweaks that make the scissor sweep work against resisting partners.",
+      "checked": "2026-12-29"
+    },
+    {
+      "youtubeId": "y4noQ9WnIcs",
+      "title": "3 ways to Scissor Sweep | Cobrinha Online",
+      "channel": "Cobrinha Online",
+      "focus": "Variations",
+      "note": "Three variations of the scissor sweep.",
+      "checked": "2026-12-29"
+    },
+    {
+      "youtubeId": "S2l8Ug9qU8Q",
+      "title": "GB FUNDAMENTALS: Week 1 - Scissor Sweep",
+      "channel": "Gracie Barra Jiu-jitsu",
+      "focus": "Fundamentals",
+      "note": "Basic scissor sweep from a fundamentals curriculum.",
+      "checked": "2026-12-29"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

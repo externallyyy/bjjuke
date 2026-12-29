@@ -1,0 +1,122 @@
+{
+  "slug": "knee-cut-pass",
+  "title": "Knee Cut Pass",
+  "summary": "How to set up and finish the knee cut guard pass: numbered steps, key details, common mistakes, defences and safety notes.",
+  "category": "pass",
+  "categoryLabel": "Guard pass",
+  "startingPosition": { "slug": "open-guard", "name": "Open guard" },
+  "gi": "both",
+  "level": { "belt": "white", "label": "Fundamental" },
+  "reviewed": false,
+  "updated": "2026-12-29",
+  "safety": {
+    "attacks": "Nothing is locked, but the pass drives a knee across your partner's thigh and can put weight on their knee if it is bent the wrong way.",
+    "canInjure": ["Knees if your knee is pinned or bent sideways", "Face from a shin", "Ankle under pressure"],
+    "tap": "If your knee or leg is being driven in a painful direction, tap early on your partner and reset.",
+    "release": "Finish under control in side control or mount and take your weight off any trapped leg so your partner can straighten it."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Stand or kneel in their open guard with grips",
+      "text": "{you} start standing or kneeling in {partner}'s open guard. Take a collar grip with one hand and a pants grip (knee or ankle) with the other to keep their legs from coming up."
+    },
+    {
+      "frame": null,
+      "title": "Push their knee down and step around",
+      "text": "Push the pants grip down toward the mat and step your foot on that side to the outside, turning your hips so you are side-on to them."
+    },
+    {
+      "frame": null,
+      "title": "Cut the knee across their thigh",
+      "text": "Drive your outside knee diagonally across their same-side thigh, pointing your knee at the mat on the far side. Keep the shin on their thigh tight so they cannot re-insert the leg."
+    },
+    {
+      "frame": null,
+      "title": "Cover the head and free the foot",
+      "text": "With the collar grip, keep their head down and away. Bring your leg free from the half-guard and slide your knee through to the far hip, turning your body to face them."
+    },
+    {
+      "frame": null,
+      "title": "Settle into side control",
+      "text": "Drop your chest onto theirs, block the far hip and settle into side control. Check your partner before resetting."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Knee points across, not up",
+      "text": "The knee-cut knee should cut diagonally across the thigh and point toward the mat on the far side. If it points straight down, it just sits on the thigh."
+    },
+    {
+      "title": "Control the head",
+      "text": "The collar grip (or a hand on the head) stops them sitting up and reaching for your ankle. Head down, pass through."
+    },
+    {
+      "title": "Clear the foot all the way",
+      "text": "The pass is not done until your foot is free past their knee. Halfway leaves you in half guard with a fight on your hands."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Kneeling square with your knees narrow.",
+      "fix": "Widen your base and angle your hips so you can step outside and cut the knee across. A narrow kneeling stance gets swept or pulled into closed guard."
+    },
+    {
+      "mistake": "Trying to cut the knee while your head is in front and your posture is low.",
+      "fix": "Keep your head up or grip the collar and push their head away before you cut in."
+    },
+    {
+      "mistake": "Stopping when the leg is in half guard instead of freeing the foot.",
+      "fix": "Slide your knee all the way through and bring your foot to their far hip before you drop your chest."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Shift your hips and re-insert your knee",
+      "text": "As they push your knee down, turn into them and bring your knee back in front of their chest to recover open guard."
+    },
+    {
+      "title": "Underhook the passing leg into half guard",
+      "text": "If their knee cuts across, underhook their shin, bring your other leg in to form a half guard, and work from there."
+    },
+    {
+      "title": "Fight the collar grip",
+      "text": "Strip or pin the collar hand so they cannot keep your head down, then sit up and square back up with them."
+    }
+  ],
+  "related": [
+    { "name": "Toreando Pass", "slug": "toreando-pass", "note": "When they turn away from the toreando, the knee cut is available." },
+    { "name": "Side Control Escape", "slug": "side-control-escape", "note": "What the person underneath needs once you finish the pass." },
+    { "name": "Elbow Knee Escape", "slug": "elbow-knee-escape", "note": "If the pass ends with them on top, this is the recovery from mount." }
+  ],
+  "videos": [
+    {
+      "youtubeId": "3IqCi1GXmOg",
+      "title": "The Best Knee Cut Pass by Lucas Lepri",
+      "channel": "Bernardo Faria BJJ Fanatics",
+      "focus": "Core technique",
+      "note": "Lucas Lepri's knee cut pass in detail.",
+      "checked": "2026-12-29"
+    },
+    {
+      "youtubeId": "3C2I17zeCU8",
+      "title": "This is how to Knee Cut",
+      "channel": "Absolute MMA St Kilda - Melbourne",
+      "focus": "Technique details",
+      "note": "A step-by-step look at the knee cut.",
+      "checked": "2026-12-29"
+    },
+    {
+      "youtubeId": "jiBiDvrz9iw",
+      "title": "How to Correctly Set Up The Knee Cut Pass",
+      "channel": "JonThomasBJJ",
+      "focus": "Setup",
+      "note": "How to set up the pass before you cut the knee across.",
+      "checked": "2026-12-29"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

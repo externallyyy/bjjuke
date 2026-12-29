@@ -1,0 +1,122 @@
+{
+  "slug": "bridge-and-roll-escape",
+  "title": "Bridge and Roll Escape",
+  "summary": "How to escape mount with the bridge-and-roll (upa) escape: numbered steps, key details, common mistakes, defences and safety notes.",
+  "category": "escape",
+  "categoryLabel": "Escape",
+  "startingPosition": { "slug": "mount", "name": "Mount" },
+  "gi": "both",
+  "level": { "belt": "white", "label": "Fundamental" },
+  "reviewed": false,
+  "updated": "2026-12-29",
+  "safety": {
+    "attacks": "Nothing is locked; you are rolling your partner off you from bottom mount. The risks are a knee to the face as they fall and strain in your lower back or neck if you bridge with your head instead of your hips.",
+    "canInjure": ["Lower back or neck from bridging on your head", "Face from their knee", "Shoulder if your arm is trapped under them"],
+    "tap": "If your arm or neck is pinned awkwardly under your partner, tap early and reset. Do not bridge with a trapped arm.",
+    "release": "Once you roll your partner over and come up, settle your weight gently and make sure their arm and head are free."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Trap the arm and lift your hips",
+      "text": "{you} are under mount. Grab {partner}'s same-side arm (the elbow or sleeve) and hug it tight to your chest. Lift your hips high off the mat with your feet close to your partner, creating space."
+    },
+    {
+      "frame": null,
+      "title": "Trap the foot and turn your head",
+      "text": "Swing your hips and turn your head away from the trapped arm to look over your shoulder. Hook the top of your foot over {partner}'s same-side ankle or leg so they cannot post on that side."
+    },
+    {
+      "frame": null,
+      "title": "Bridge across at an angle",
+      "text": "Drive your hips up and across diagonally toward the trapped side, pushing with your feet. Because the arm and leg are trapped, {partner} rolls over onto their back."
+    },
+    {
+      "frame": null,
+      "title": "Come up into their guard or top position",
+      "text": "Follow them over and come up on top, inside their closed guard or on top of their legs. Keep your arm hugging tight until you are on top."
+    },
+    {
+      "frame": null,
+      "title": "Settle and reset",
+      "text": "Posture up inside guard or settle on top, then check your partner before resetting."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Hips, not head or arms",
+      "text": "The bridge power comes from your feet and hips. Keep your head off the mat and drive your hips up in an arc."
+    },
+    {
+      "title": "Angle the bridge, don't go straight up",
+      "text": "Bridging straight up just lifts them. Turn your hips to one side and bridge diagonally so they roll over their shoulder."
+    },
+    {
+      "title": "Trap the arm and foot on that side",
+      "text": "Their arm and leg are what they post with. Hug the arm and hook the leg on the side you roll toward, or they catch their balance."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Bridging on the back of your head.",
+      "fix": "Push through your feet and lift your hips, keeping your head off the mat. Bridging on your head strains your neck and gives you less power."
+    },
+    {
+      "mistake": "Not trapping the arm or the foot on the rolling side.",
+      "fix": "Hug the arm tight and hook the foot before you bridge. If they can post a hand, the escape fails."
+    },
+    {
+      "mistake": "Bridging straight up and lying back down.",
+      "fix": "Bridge diagonally and turn onto your shoulder as you push, committing to the roll."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Keep your base wide and low",
+      "text": "From top mount, keep your knees wide and your weight low, floating your hips just off the mat rather than sitting heavy on your heels."
+    },
+    {
+      "title": "Pull the trapped arm free",
+      "text": "If they hug your arm, pull your elbow back and free the arm before they hook your leg. Keep your hands on their chest or near their hips."
+    },
+    {
+      "title": "Switch your base as they bridge",
+      "text": "When they bridge, post your free hand out to the side they roll toward. Or go with the roll and come back up on top as they turn."
+    }
+  ],
+  "related": [
+    { "name": "Elbow Knee Escape", "slug": "elbow-knee-escape", "note": "The other main mount escape, often used when the bridge and roll is blocked." },
+    { "name": "Armbar from Mount", "slug": "armbar-from-mount", "note": "What the top player is attacking when you are under mount." },
+    { "name": "Side Control Escape", "slug": "side-control-escape", "note": "Your next escape if the roll puts you straight into side control." }
+  ],
+  "videos": [
+    {
+      "youtubeId": "RiIBK-moBdE",
+      "title": "How To Do The Perfect Jiu Jitsu Upa (Escape From Mount) by Henry Akins",
+      "channel": "Bernardo Faria BJJ Fanatics",
+      "focus": "Core technique",
+      "note": "Henry Akins breaks down the upa escape from mount.",
+      "checked": "2026-12-29"
+    },
+    {
+      "youtubeId": "IgYot9fcBh0",
+      "title": "How to Escape the Mount - Why your UPA fails",
+      "channel": "JeanJacquesMachado",
+      "focus": "Troubleshooting",
+      "note": "Why the bridge and roll fails and how to fix it.",
+      "checked": "2026-12-29"
+    },
+    {
+      "youtubeId": "T-gP-2ClEZM",
+      "title": "BJJ Beginners Tutorial - Mount Escape (Bridge & Roll)",
+      "channel": "Chess Club Jiu-Jitsu",
+      "focus": "For beginners",
+      "note": "A beginner tutorial on the mount bridge-and-roll escape.",
+      "checked": "2026-12-29"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

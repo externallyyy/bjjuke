@@ -1,0 +1,127 @@
+{
+  "slug": "americana",
+  "title": "Americana",
+  "summary": "The americana shoulder lock from mount: isolating the arm, pinning the elbow, the figure-four grip, a controlled finish, mistakes and safety.",
+  "category": "submission",
+  "categoryLabel": "Submission",
+  "startingPosition": { "slug": "mount", "name": "Mount" },
+  "gi": "both",
+  "level": { "belt": "white", "label": "Fundamental" },
+  "reviewed": false,
+  "updated": "2026-12-29",
+  "attack": {
+    "name": "Americana (keylock)",
+    "targets": ["Shoulder joint", "Rotator cuff"],
+    "mechanism": "Shoulder lock: the elbow is pinned to the mat while the forearm is levered toward the head against a figure-four grip"
+  },
+  "safety": {
+    "attacks": "The shoulder of the trapped arm. With the elbow flat on the mat, lifting the wrist toward {partner}'s head levers the shoulder into external rotation, like the kimura in reverse.",
+    "canInjure": ["Rotator cuff tendons", "Shoulder joint capsule", "Shoulder ligaments"],
+    "tap": "Tap early when your elbow is pinned to the mat and your wrist is being lifted toward your head. Do not wait for a sharp pain — shoulder injuries happen fast.",
+    "release": "Release at once on a tap, lower the wrist gently back to the mat and give your partner a moment to move the shoulder."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Hold mount and isolate the wrist",
+      "text": "From mount, keep your weight settled on {partner}'s ribs. Grip their wrist on one side and press it gently to the mat, while your other hand is ready near their elbow."
+    },
+    {
+      "frame": null,
+      "title": "Pin the elbow",
+      "text": "Slide your hand under their forearm and grip your own wrist or their wrist, keeping their elbow glued to the mat as close to their body as you can. If the elbow lifts, stop and re-pin it first."
+    },
+    {
+      "frame": null,
+      "title": "Lock the figure-four",
+      "text": "Your arm on the wrist side goes over the top of their forearm; your other arm comes under and grabs your own wrist. Their elbow stays planted inside the frame you have made, with their hand trapped between your hands."
+    },
+    {
+      "frame": null,
+      "title": "Lift slowly like a windshield wiper",
+      "text": "Keeping their elbow heavy on the mat, lift their wrist toward their head in a smooth arc, like a windshield wiper. Move their forearm a little at a time and let the shoulder turn gradually."
+    },
+    {
+      "frame": null,
+      "title": "Tap ends it; release at once",
+      "text": "The moment {partner} taps, open the grip and lower the wrist back to the mat. If {you} are caught, tap as soon as your wrist starts lifting with your elbow already pinned."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Elbow stays on the mat",
+      "text": "The lock comes from pinning the elbow so it cannot lift. If the elbow comes off the mat, the pressure drops and {partner} can straighten the arm and escape."
+    },
+    {
+      "title": "Keep your own base",
+      "text": "Stay heavy on {partner}'s torso while you work the arm. If you lean too far to one side, they can roll you over and come up on top."
+    },
+    {
+      "title": "Slow, even arc",
+      "text": "Move the wrist toward the head with steady pressure. A sudden crank can injure the shoulder before the partner has time to tap."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Lifting the elbow off the mat while turning the wrist",
+      "fix": "Pin the elbow with your forearm or knee first. If the elbow moves, reset the grip before you apply any pressure."
+    },
+    {
+      "mistake": "Using a grip that lets the hand slip out",
+      "fix": "Lock the figure-four around their wrist, not just around the forearm. Hide their hand between your hand and your body so it cannot slide free."
+    },
+    {
+      "mistake": "Letting your partner's arm get straight",
+      "fix": "Keep their elbow bent and close to their body from the start. If the arm straightens, re-pin the wrist and start the grip again."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Clasp your hands together",
+      "text": "As soon as {partner} grabs your wrist, grip your own hands or your own belt. A straight, clasped arm is much harder to lever into the figure-four."
+    },
+    {
+      "title": "Keep your elbow bent and tight to your ribs",
+      "text": "Do not let {partner} pin your elbow out away from your body. Keep it tucked in and keep turning onto your side away from the arm."
+    },
+    {
+      "title": "Bridge and roll when they lean off balance",
+      "text": "If {partner} leans too far to one side to work the arm, bridge toward that side and roll them over. Keep your trapped arm bent while you bridge."
+    }
+  ],
+  "related": [
+    { "name": "Kimura", "slug": "kimura", "note": "The same figure-four shoulder lock, applied when the elbow can be pushed behind the back." },
+    { "name": "Armbar from Mount", "slug": "armbar-from-mount", "note": "When your partner straightens the arm to escape the americana." },
+    { "name": "Bridge and Roll Escape", "slug": "bridge-and-roll-escape", "note": "What to do from the bottom when mount is being held." }
+  ],
+  "videos": [
+    {
+      "youtubeId": "5M1wkbaOYUM",
+      "title": "Americana Lock From Mount by Andre Galvao",
+      "channel": "BJJ Fanatics",
+      "focus": "Full technique",
+      "note": "A detailed americana from mount by Andre Galvao.",
+      "checked": "2026-12-29"
+    },
+    {
+      "youtubeId": "GSO8-YYOm18",
+      "title": "Americana from Mount",
+      "channel": "Absolute MMA St Kilda - Melbourne",
+      "focus": "Step-by-step",
+      "note": "A concise demonstration of the setup and finish.",
+      "checked": "2026-12-29"
+    },
+    {
+      "youtubeId": "KbOkHMVhnT8",
+      "title": "Renzo Gracie: Americana from the mount | Renzo Gracie Online Academy",
+      "channel": "Gallerr",
+      "focus": "Details from Renzo Gracie",
+      "note": "Renzo Gracie explains the americana from mount.",
+      "checked": "2026-12-29"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

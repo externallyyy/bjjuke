@@ -1,0 +1,127 @@
+{
+  "slug": "armbar-from-mount",
+  "title": "Armbar from Mount",
+  "summary": "How to set up and finish the armbar from mount: numbered steps, key details, common mistakes, defences and a clear tap-out safety note.",
+  "category": "submission",
+  "categoryLabel": "Submission",
+  "startingPosition": { "slug": "mount", "name": "Mount" },
+  "gi": "both",
+  "level": { "belt": "white", "label": "Fundamental" },
+  "reviewed": false,
+  "updated": "2026-12-29",
+  "attack": {
+    "name": "Armbar from mount",
+    "targets": ["Elbow joint", "Forearm bones"],
+    "mechanism": "Straight arm lock: the hips sit under the elbow while your legs clamp the upper arm, and lifting the hips levers the arm into hyperextension"
+  },
+  "safety": {
+    "attacks": "The elbow joint and the forearm. The lock levers the elbow past straight using your hips as a fulcrum.",
+    "canInjure": ["Elbow ligaments and joint capsule", "Forearm bones", "Shoulder if the arm rotates"],
+    "tap": "Tap early, with your other hand or your voice, as soon as your arm is straight and {partner}'s hips start to lift. Elbow damage happens suddenly and can take months to heal, so do not wait for pain.",
+    "release": "Release the instant {partner} taps. Lower their forearm gently first, then open your legs, and let them pull the arm back in slowly."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Isolate one arm from mount",
+      "text": "{you} hold mount and keep your knees high. Pin one of {partner}'s wrists or forearms to the mat, or cup their elbow, and trap the arm against your thigh on that side."
+    },
+    {
+      "frame": null,
+      "title": "Swing your leg over the head",
+      "text": "Put your knee and shin over the back of their head and that shoulder so the trapped arm is pinned between your thighs. Keep your weight forward on their chest while you swing."
+    },
+    {
+      "frame": null,
+      "title": "Sit back with the hip under the elbow",
+      "text": "Lean back and sit your hips down under their elbow, with their upper arm clamped between your knees and your feet on their ribs or hips. The thumb of the trapped arm should point up, not sideways."
+    },
+    {
+      "frame": null,
+      "title": "Clamp the wrist and lift the hips",
+      "text": "Hold their wrist with both hands against your chest, squeeze your knees together and lift your hips gently. Their elbow straightens over your pelvis until they tap."
+    },
+    {
+      "frame": null,
+      "title": "Lower, release, reset",
+      "text": "On the tap, stop the hip lift, lower their forearm back to the mat and open your legs. Let them flex their arm before starting again."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Hips under the elbow, not floating",
+      "text": "Your pelvis is the fulcrum. If the elbow is above your hip line, the lock pulls the arm but does not bend it; slide your hips down and in."
+    },
+    {
+      "title": "Knees tight around the upper arm",
+      "text": "Pinch the trapped arm between your thighs and keep your heels on their body. A loose clamp lets them turn their elbow and sit up."
+    },
+    {
+      "title": "Hips up, not the arms down",
+      "text": "Hold the wrist still against your chest and lift the hips to create the leverage. Pulling down with your arms only strains your back."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Swinging the leg over without controlling the arm first.",
+      "fix": "Pin the wrist or elbow and keep it tight to your body before you step over. Otherwise they pull the arm free."
+    },
+    {
+      "mistake": "Sitting back too far away so their elbow ends up at your belly.",
+      "fix": "Slide your hips down until their elbow rests just below your navel, then lift."
+    },
+    {
+      "mistake": "Leaning back with your head down and losing mount position when it fails.",
+      "fix": "If the armbar is not there, come back up to mount rather than flopping onto your back with no control."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Keep your elbows close and grip your own hands",
+      "text": "From bottom mount, keep your elbows tucked and clasp your hands so they cannot isolate one arm."
+    },
+    {
+      "title": "Turn the elbow toward the thumb and sit up",
+      "text": "If they trap your arm, turn your elbow so the thumb points up and connect your elbow to your knee to stop the flat pin."
+    },
+    {
+      "title": "Stack and scramble",
+      "text": "When they swing a leg over, bridge toward that side and bring your elbow to the inside so you can come up or recover guard. Tap if the arm straightens."
+    }
+  ],
+  "related": [
+    { "name": "Americana", "slug": "americana", "note": "The other classic arm lock from the same mount position." },
+    { "name": "Armbar from Closed Guard", "slug": "armbar-from-closed-guard", "note": "The same lever mechanic from the bottom." },
+    { "name": "Bridge and Roll Escape", "slug": "bridge-and-roll-escape", "note": "What the person under mount uses to escape when you attack." }
+  ],
+  "videos": [
+    {
+      "youtubeId": "QwQRDEydJCM",
+      "title": "Armbar from mount",
+      "channel": "Absolute MMA St Kilda - Melbourne",
+      "focus": "Core technique",
+      "note": "A clear step-by-step armbar from mount.",
+      "checked": "2026-12-29"
+    },
+    {
+      "youtubeId": "b_1U3br_mOM",
+      "title": "Roger Gracie teaches armbar from the mount",
+      "channel": "Gallerr",
+      "focus": "Positioning details",
+      "note": "Roger Gracie's positioning and finish details from mount.",
+      "checked": "2026-12-29"
+    },
+    {
+      "youtubeId": "DrCp_RLXpG8",
+      "title": "Basic Armbar from the Mount for Beginners",
+      "channel": "Cobrinha Online",
+      "focus": "For beginners",
+      "note": "Basic mechanics aimed at newer students.",
+      "checked": "2026-12-29"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

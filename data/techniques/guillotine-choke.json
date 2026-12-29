@@ -1,0 +1,127 @@
+{
+  "slug": "guillotine-choke",
+  "title": "Guillotine Choke",
+  "summary": "How to set up and finish the guillotine from closed guard: numbered steps, key details, common mistakes, defences and a clear tap-out safety note.",
+  "category": "submission",
+  "categoryLabel": "Submission",
+  "startingPosition": { "slug": "closed-guard", "name": "Closed guard" },
+  "gi": "both",
+  "level": { "belt": "white", "label": "Fundamental" },
+  "reviewed": false,
+  "updated": "2026-12-29",
+  "attack": {
+    "name": "Guillotine choke",
+    "targets": ["Carotid arteries", "Windpipe"],
+    "mechanism": "Front headlock choke: your forearm blades close around the neck while the opponent's head is trapped under your arm"
+  },
+  "safety": {
+    "attacks": "Both sides of the neck and the windpipe. A high-elbow or arm-in guillotine squeezes the carotid arteries like a blood choke; a low-elbow version can crush the windpipe.",
+    "canInjure": ["Windpipe and throat", "Carotid arteries", "Neck muscles and vertebrae"],
+    "tap": "Tap early to your partner, or to the mat, as soon as the forearm closes under your chin. Blood chokes can make you light-headed in seconds with little pain warning; throat pressure hurts immediately, so do not wait.",
+    "release": "Release the moment {partner} taps or says tap. Open the choking arm, take your weight off their head and let them breathe before you reset."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Bring their head down and across",
+      "text": "{you} start in closed guard. Pull {partner}'s head down with a collar grip or a hand behind the head so their posture breaks and their forehead drops toward one shoulder."
+    },
+    {
+      "frame": null,
+      "title": "Shoot the choking arm under the chin",
+      "text": "Slide your forearm from the outside in, under their chin and across the front of their throat. Cup your hands together (or grab your own wrist) so the bone of the forearm sits under the chin, not across the mouth."
+    },
+    {
+      "frame": null,
+      "title": "Close the guard and lift the elbow",
+      "text": "Close your legs around them to keep them from backing out. Lift the elbow of the choking arm toward the ceiling (the high-elbow finish) while your other hand holds their head down, aiming your forearm line against the sides of the neck."
+    },
+    {
+      "frame": null,
+      "title": "Finish with the shoulder and a slight crunch",
+      "text": "Pull your hands toward your own chest and curl your shoulders up off the mat. Keep their head pinned low, close your knees, and squeeze steadily until they tap."
+    },
+    {
+      "frame": null,
+      "title": "Release on the tap",
+      "text": "As soon as {partner} taps, open the choke, release the head and let them come up. Reset slowly and check they are okay."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Forearm under the chin, not on the throat bone",
+      "text": "The choke works when the forearm sits under the chin and closes on the neck's sides. Across the middle of the throat it is just a painful windpipe crush, and a good partner will tap because it hurts, not because it is tight."
+    },
+    {
+      "title": "Head low, hips in",
+      "text": "Keep their forehead pulled down below your chest line and your guard closed. If they can lift their head up, the angle opens and the choke becomes a crank."
+    },
+    {
+      "title": "High elbow finishes the blood choke",
+      "text": "Lifting the elbow up and slightly across changes the pressure onto the carotid arteries. A low elbow mostly squeezes the windpipe and the neck muscles."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Shooting the arm from too high, across the mouth or chin.",
+      "fix": "Break their posture first, then slide the forearm under the jaw from the outside. A forearm across the mouth is a jaw crush, not a choke."
+    },
+    {
+      "mistake": "Letting your guard open while you try to finish.",
+      "fix": "Keep your legs closed and their head pulled down. If you lose the closed guard, the guillotine gets loose and they can circle out."
+    },
+    {
+      "mistake": "Squeezing a windpipe choke with all your arm strength.",
+      "fix": "Lift the elbow, angle the forearm onto the sides of the neck and finish with a steady squeeze. Ask your coach if you are ever unsure where the pressure is landing."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Hips in, back straight, head up",
+      "text": "Tuck your chin slightly and drive your posture up before {partner} locks their hands. Keep your hips close so they cannot lift their elbow and create the angle."
+    },
+    {
+      "title": "Turn toward the choking arm and peel the hands",
+      "text": "Look toward the arm around your neck and use both hands to strip their grip. Turn your body toward that arm so the choke opens."
+    },
+    {
+      "title": "Get to the outside, don't back straight out",
+      "text": "If the choke is locked, do not pull straight back or you will tighten it. Move to the side the choke points to, pass around the guard, or tap."
+    }
+  ],
+  "related": [
+    { "name": "Triangle Choke", "slug": "triangle-choke", "note": "When they defend the guillotine by sitting up, the triangle often opens up." },
+    { "name": "Hip Bump Sweep", "slug": "hip-bump-sweep", "note": "Threaten the guillotine to make them posture, then use the space for the sweep." },
+    { "name": "Armbar from Closed Guard", "slug": "armbar-from-closed-guard", "note": "The other first-line attack from the same closed guard position." }
+  ],
+  "videos": [
+    {
+      "youtubeId": "zmoyANCY4To",
+      "title": "Guillotine Choke",
+      "channel": "Absolute MMA St Kilda - Melbourne",
+      "focus": "Core technique",
+      "note": "A clear run through the guillotine position and the finish.",
+      "checked": "2026-12-29"
+    },
+    {
+      "youtubeId": "UbcqJETDUY8",
+      "title": "Guillotine Choke from Full Guard (Every White Belt Should Know This One)",
+      "channel": "Chewjitsu",
+      "focus": "From full guard",
+      "note": "White-belt-level setup and finish from closed guard.",
+      "checked": "2026-12-29"
+    },
+    {
+      "youtubeId": "UuvnQBSDHEg",
+      "title": "Closed Guard Guillotine for Beginners | Cobrinha BJJ",
+      "channel": "Cobrinha Online",
+      "focus": "Beginner details",
+      "note": "Beginner-friendly details for the arm position and grip.",
+      "checked": "2026-12-29"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

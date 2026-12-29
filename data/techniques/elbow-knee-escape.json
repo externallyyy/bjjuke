@@ -1,0 +1,122 @@
+{
+  "slug": "elbow-knee-escape",
+  "title": "Elbow Knee Escape",
+  "summary": "How to escape mount with the elbow-knee escape (shrimp to guard): numbered steps, key details, common mistakes, defences and safety notes.",
+  "category": "escape",
+  "categoryLabel": "Escape",
+  "startingPosition": { "slug": "mount", "name": "Mount" },
+  "gi": "both",
+  "level": { "belt": "white", "label": "Fundamental" },
+  "reviewed": false,
+  "updated": "2026-12-29",
+  "safety": {
+    "attacks": "Nothing is locked; you are shrimping out from under mount. Risks are knees bumping together or a foot catching in the other person's leg.",
+    "canInjure": ["Knees if legs collide", "Ankles from awkward catches", "Neck if your head is pushed hard"],
+    "tap": "If your leg or arm gets trapped under your partner and hurts, tap early and reset.",
+    "release": "Once you recover guard or get away, relax and check your partner. If they had an arm trapped, free it before resetting."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Get on your side and trap the leg",
+      "text": "{you} are under mount. Turn onto your side and hug {partner}'s leg on that side (the knee or shin) tight to your chest. Keep your elbows in and your head off the mat."
+    },
+    {
+      "frame": null,
+      "title": "Plant your foot and shrimp",
+      "text": "Plant your foot on the same side close to your partner's knee, then push off it and swing your hips out to the side — a shrimp — to make space under their mount."
+    },
+    {
+      "frame": null,
+      "title": "Slide your knee in",
+      "text": "Thread the knee of the leg on the other side up and inside {partner}'s thigh so it goes across their belly. Keep hugging their leg on the other side so they cannot re-mount."
+    },
+    {
+      "frame": null,
+      "title": "Recover your guard",
+      "text": "Bring your other leg through and close your guard around their waist, or open and bring both knees between you. Come up on your elbows or sit up when you have space."
+    },
+    {
+      "frame": null,
+      "title": "Settle and reset",
+      "text": "Close your guard, control their posture and check your partner is fine before resetting."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Get on your side first",
+      "text": "From flat on your back, your hips cannot move. Turn onto your side and get your elbows under you before shrimping."
+    },
+    {
+      "title": "Hug the leg",
+      "text": "Hugging their leg on the side you turn toward keeps it from coming around to re-mount and pulls you closer to the gap behind it."
+    },
+    {
+      "title": "Knee up through the gap",
+      "text": "The goal is the knee sliding across their belly inside their thigh, not pushing with your hands. The leg does the work."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Shrimping flat on your back.",
+      "fix": "Turn to your side and push with your planted foot. On your back, you only slide your shoulders and make no gap."
+    },
+    {
+      "mistake": "Lifting your head or turning away from their body.",
+      "fix": "Keep your forehead close to their chest and look at them or the leg you are hugging. Turning your face away gives them your back."
+    },
+    {
+      "mistake": "Bringing the knee up but leaving the other leg flat.",
+      "fix": "Follow the knee with the second leg immediately and close the guard. A half-recovered guard lets them settle straight back into mount."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Keep mount tight and hips low",
+      "text": "From top mount, stay heavy and keep your knees high in their armpits so they cannot turn onto their side or hug your leg."
+    },
+    {
+      "title": "Follow their hips and re-mount",
+      "text": "If they shrimp out, follow with your hips and slide your knee back into place. Do not let them square up."
+    },
+    {
+      "title": "Pin the elbow to stop the side turn",
+      "text": "If they turn to their side, post your hand on their far shoulder or knee to stop them fully turning in."
+    }
+  ],
+  "related": [
+    { "name": "Bridge and Roll Escape", "slug": "bridge-and-roll-escape", "note": "The other main mount escape; often combined with the elbow-knee escape." },
+    { "name": "Side Control Escape", "slug": "side-control-escape", "note": "If they keep the top position, you need the side control escape next." },
+    { "name": "Armbar from Mount", "slug": "armbar-from-mount", "note": "What you are defending while escaping from under mount." }
+  ],
+  "videos": [
+    {
+      "youtubeId": "Ks2yYDhARh8",
+      "title": "Perfect Elbow Escape From Mount by Henry Akins",
+      "channel": "Bernardo Faria BJJ Fanatics",
+      "focus": "Core technique",
+      "note": "Henry Akins details the elbow escape from mount.",
+      "checked": "2026-12-29"
+    },
+    {
+      "youtubeId": "8yo1SIJ8RYY",
+      "title": "The tried and true head-to-knee mount escape",
+      "channel": "JeanJacquesMachado",
+      "focus": "Technique details",
+      "note": "The classic head-to-knee mount escape.",
+      "checked": "2026-12-29"
+    },
+    {
+      "youtubeId": "_D_Sl_OHii4",
+      "title": "BJJ Breakdown: How to do the Elbow Knee Escape from Bottom Mount",
+      "channel": "Ritchie Yip",
+      "focus": "Breakdown",
+      "note": "A step-by-step breakdown of the elbow-knee escape.",
+      "checked": "2026-12-29"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

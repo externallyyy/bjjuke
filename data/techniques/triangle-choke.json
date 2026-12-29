@@ -1,0 +1,127 @@
+{
+  "slug": "triangle-choke",
+  "title": "Triangle Choke",
+  "summary": "How to set up and finish the triangle choke from closed guard: numbered steps, key details, common mistakes, defences and a clear tap-out safety note.",
+  "category": "submission",
+  "categoryLabel": "Submission",
+  "startingPosition": { "slug": "closed-guard", "name": "Closed guard" },
+  "gi": "both",
+  "level": { "belt": "white", "label": "Fundamental" },
+  "reviewed": false,
+  "updated": "2026-12-29",
+  "attack": {
+    "name": "Triangle choke",
+    "targets": ["Carotid arteries", "Neck"],
+    "mechanism": "Blood choke: one thigh and the opponent's own shoulder squeeze both sides of the neck"
+  },
+  "safety": {
+    "attacks": "The sides of the neck, where the carotid arteries run. The choke is a blood choke: {partner}'s own shoulder presses one side while your thigh presses the other.",
+    "canInjure": ["Carotid arteries", "Neck muscles", "Neck vertebrae if the head is cranked"],
+    "tap": "Tap early — with your hand or your voice — the moment the legs lock around your neck and the pressure comes on. A blood choke can make you light-headed or put you to sleep within seconds, without much pain warning.",
+    "release": "Release at once when {partner} taps or says tap. Unlock your ankle, lower your legs slowly and let them sit up before you carry on."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Break posture and isolate one arm",
+      "text": "{you} start in closed guard. Grip {partner}'s sleeve or wrist on one side and their collar or the back of the head with the other hand. Pull them forward so their posture breaks and one arm is drawn across the centre line."
+    },
+    {
+      "frame": null,
+      "title": "Climb the legs and angle off",
+      "text": "Open your guard and put one leg over the top of the isolated arm's shoulder — the back of your knee sits on their shoulder, your shin on one side of their neck. Angle your body about 45 degrees off to the side so the leg closes across the neck."
+    },
+    {
+      "frame": null,
+      "title": "Lock the triangle",
+      "text": "Cross your ankles so the foot of the leg on their shoulder tucks behind the knee of the other leg (the classic figure-four). Squeeze your knees together, pinch the leg across their neck to your own chest, and pull their head down with your hands."
+    },
+    {
+      "frame": null,
+      "title": "Lift the hips to finish",
+      "text": "Once the lock is tight, lift your hips slightly off the mat and angle them toward the trapped arm. That raises the leg across the neck while their own shoulder blocks the other side. Tighten slowly and steadily — not with a jerk."
+    },
+    {
+      "frame": null,
+      "title": "Tap ends it; release at once",
+      "text": "When {partner} taps, open the lock immediately, lower your legs and let them breathe and sit up. If {you} are caught, tap early: the pressure comes on faster than it hurts."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Angle off, don't stay square",
+      "text": "If your body is flat and square under {partner}, the leg sits behind their neck instead of across one side of it. Angling your hips and shoulders to about 45 degrees puts your shin on the artery and their own shoulder on the other."
+    },
+    {
+      "title": "Pull the head, not just the legs",
+      "text": "Squeezing your knees alone is rarely enough. Use your hands to pull {partner}'s head down toward your hip and keep their posture broken so the neck sits deep in the triangle."
+    },
+    {
+      "title": "The ankle goes behind the knee",
+      "text": "Lock the figure-four with your ankle tucked behind the back of your other knee. If your feet are just crossed in front, the lock is loose and {partner} can posture out or slip their shoulder through."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Pulling the head down before the legs are in place",
+      "fix": "Set the leg over the shoulder and lock it first, then pull the head. One grip should control the arm so it cannot pull free while you set up."
+    },
+    {
+      "mistake": "Staying flat on your back under your partner",
+      "fix": "Turn your hips and shoulders to the side once the leg is over the shoulder. Hips raised and angled make the choke tight; hips flat make it easy to stack."
+    },
+    {
+      "mistake": "Squeezing with the arms only",
+      "fix": "The legs and the angle do the work. Keep your hands on the head or the trapped arm to stop the posture, and squeeze knees and lift hips slowly."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Posture up before the lock closes",
+      "text": "Keep your elbows tight and your head up. As soon as a leg comes over your shoulder, drive your posture up and stack forward before the ankles lock behind the knee."
+    },
+    {
+      "title": "Hands together, stack and pass",
+      "text": "If the triangle is locked, clasp your hands and tuck your chin, then stand or walk your feet toward {partner}'s hips to stack them. Keep your trapped arm bent and your elbow inside."
+    },
+    {
+      "title": "Turn the trapped shoulder through",
+      "text": "If you can, turn your body toward the trapped arm and slide your shoulder through the gap between the legs. If the lock is tight, tap rather than fight it."
+    }
+  ],
+  "related": [
+    { "name": "Armbar from Closed Guard", "slug": "armbar-from-closed-guard", "note": "Your first attack when your partner posts an arm to stop the triangle." },
+    { "name": "Omoplata", "slug": "omoplata", "note": "If they pull the trapped arm out and turn away, the omoplata is right there." },
+    { "name": "Hip Bump Sweep", "slug": "hip-bump-sweep", "note": "A threat that makes them post a hand, which opens the triangle." }
+  ],
+  "videos": [
+    {
+      "youtubeId": "yuPpnX9rhlc",
+      "title": "Triangle choke set up from closed guard using belt control",
+      "channel": "Gracie Barra",
+      "focus": "Setup from closed guard",
+      "note": "Setting up the triangle from closed guard with a collar-and-sleeve style grip.",
+      "checked": "2026-12-29"
+    },
+    {
+      "youtubeId": "grwbdB_6_ys",
+      "title": "I did this wrong for so long. Finishing mechanics of the triangle",
+      "channel": "Absolute MMA St Kilda - Melbourne",
+      "focus": "Finishing mechanics",
+      "note": "The angles and squeeze that make the lock tight rather than loose.",
+      "checked": "2026-12-29"
+    },
+    {
+      "youtubeId": "UGp6VzbkReA",
+      "title": "Triangle Choke: The Detail That Changes Everything ( Complete Guide )",
+      "channel": "JonThomasBJJ",
+      "focus": "Complete guide",
+      "note": "A longer breakdown of the triangle and the details that make it work.",
+      "checked": "2026-12-29"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

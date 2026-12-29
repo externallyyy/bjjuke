@@ -1,0 +1,122 @@
+{
+  "slug": "pendulum-sweep",
+  "title": "Pendulum Sweep",
+  "summary": "How to set up and finish the pendulum sweep from closed guard: numbered steps, key details, common mistakes, defences and safety notes.",
+  "category": "sweep",
+  "categoryLabel": "Sweep",
+  "startingPosition": { "slug": "closed-guard", "name": "Closed guard" },
+  "gi": "gi",
+  "level": { "belt": "white", "label": "Fundamental" },
+  "reviewed": false,
+  "updated": "2026-12-29",
+  "safety": {
+    "attacks": "Nothing is locked; the sweep swings a leg up and rolls your partner over. Your partner can be dropped from a height if the sweep is rushed, and knees can bump heads.",
+    "canInjure": ["Head from a knee or leg swing", "Neck or shoulders if the roll is rushed", "Knees if a leg is trapped"],
+    "tap": "If your leg or arm gets trapped as they roll, tap early and reset. Do not fight through a bad landing.",
+    "release": "When you finish in mount, set your weight down gently and keep your legs clear of your partner's head before you reset."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Set the collar-and-sleeve grips",
+      "text": "{you} play closed guard and grip {partner}'s sleeve on one side and their collar (or back of the head) on the other. Break their posture forward and to the sleeve side."
+    },
+    {
+      "frame": null,
+      "title": "Open guard and swing a leg over the back",
+      "text": "Open your guard and swing the leg on the collar-grip side up and over their shoulder, hooking your calf behind their back or neck. Keep their sleeve arm tight to your chest."
+    },
+    {
+      "frame": null,
+      "title": "Clip their elbow and lean to the side",
+      "text": "Bring the opposite leg up to clip the back of their elbow. Now tip your body toward the sleeve side so their arm is pinned and they cannot post on that side."
+    },
+    {
+      "frame": null,
+      "title": "Swing the leg and roll them over",
+      "text": "Swing the leg from behind their back back across to the other side, like a pendulum, while keeping the sleeve arm pinched. Their upper body tips over and lands on their side and back."
+    },
+    {
+      "frame": null,
+      "title": "Come up into mount",
+      "text": "Follow your leg swing, come up on top and settle into mount. Keep the collar grip until you are stable, then release and check your partner."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Their arm is the pin",
+      "text": "This sweep depends on controlling the sleeve arm and trapping it with your chest and knee. If the arm is free, they post and stop the roll."
+    },
+    {
+      "title": "Pendulum from the back",
+      "text": "The sweeping leg starts behind their back, then swings back across. That circular swing is what generates the momentum."
+    },
+    {
+      "title": "Time it as they push in",
+      "text": "When they sit up or drive forward to open your guard, the pendulum gets easiest. Use their forward motion."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Swinging the leg without breaking their posture or pinning the arm.",
+      "fix": "Pull them forward with the collar grip and clamp the sleeve arm to your chest first."
+    },
+    {
+      "mistake": "Leaning back during the sweep.",
+      "fix": "Lean off to the side you are sweeping toward so your hips come off the mat and the roll has momentum."
+    },
+    {
+      "mistake": "Letting the leg over the back slip to their hip instead of their shoulder.",
+      "fix": "Reach the leg over the shoulder so the calf sits behind their back; at the hip it does nothing."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Grip and base as they open the guard",
+      "text": "From top closed guard, keep your elbows in and posture up. When they swing a leg, pin their knee down before it hooks behind you."
+    },
+    {
+      "title": "Look to the other side and drop your hip",
+      "text": "If the leg goes over your back, turn away and drop your trapped-side knee toward the mat to stop the roll."
+    },
+    {
+      "title": "Step over the hooking leg",
+      "text": "If they swing the pendulum leg out, step your near leg over and press their leg down so they cannot complete the swing."
+    }
+  ],
+  "related": [
+    { "name": "Scissor Sweep", "slug": "scissor-sweep", "note": "The simpler sweep that shares the same collar-and-sleeve grip." },
+    { "name": "Armbar from Closed Guard", "slug": "armbar-from-closed-guard", "note": "When they post to stop the pendulum, their arm is exposed." },
+    { "name": "Hip Bump Sweep", "slug": "hip-bump-sweep", "note": "A complementary attack when they sit up to stop your closed-guard sweeps." }
+  ],
+  "videos": [
+    {
+      "youtubeId": "F0Qz-DcqxJw",
+      "title": "Pendulum Sweep from Full Guard (Effective At Any Level in BJJ)",
+      "channel": "Chewjitsu",
+      "focus": "Core technique",
+      "note": "How to hit the pendulum sweep from full guard.",
+      "checked": "2026-12-29"
+    },
+    {
+      "youtubeId": "0xSzT3NAt38",
+      "title": "Most Important Closed Guard Sweep in Jiu Jistu - Pendulum Sweep by Magid Hage",
+      "channel": "BJJ Fanatics",
+      "focus": "Technique breakdown",
+      "note": "Magid Hage's breakdown of the pendulum sweep.",
+      "checked": "2026-12-29"
+    },
+    {
+      "youtubeId": "58ItAArEM4s",
+      "title": "No Gi Pendulum Sweep and Arm Bar from Closed Guard (Lachlan Giles)",
+      "channel": "Absolute MMA St Kilda - Melbourne",
+      "focus": "No-gi connection",
+      "note": "No-gi version and how it links to the armbar.",
+      "checked": "2026-12-29"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

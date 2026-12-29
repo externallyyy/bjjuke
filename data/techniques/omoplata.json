@@ -1,0 +1,127 @@
+{
+  "slug": "omoplata",
+  "title": "Omoplata",
+  "summary": "The omoplata shoulder lock from closed guard: how to set it, sit up and finish it, with key details, common mistakes, defences and safety.",
+  "category": "submission",
+  "categoryLabel": "Submission",
+  "startingPosition": { "slug": "closed-guard", "name": "Closed guard" },
+  "gi": "both",
+  "level": { "belt": "white", "label": "Fundamental" },
+  "reviewed": false,
+  "updated": "2026-12-29",
+  "attack": {
+    "name": "Omoplata",
+    "targets": ["Shoulder joint", "Rotator cuff"],
+    "mechanism": "Shoulder lock: the arm is trapped against your hip and your hips rotate the shoulder past its range"
+  },
+  "safety": {
+    "attacks": "The shoulder of the trapped arm. {partner}'s elbow is pinned across your body while your hips turn their upper arm and shoulder behind their back.",
+    "canInjure": ["Rotator cuff tendons", "Shoulder joint capsule", "Shoulder ligaments"],
+    "tap": "Tap early when you feel your shoulder rotating behind you, even before it hurts. The shoulder gives way suddenly and has little warning pain in this position.",
+    "release": "Release as soon as {partner} taps by rolling forward off their shoulder and releasing the arm. Sit up with them and check the shoulder before continuing."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Isolate the arm and sit up",
+      "text": "From closed guard, grip {partner}'s sleeve or wrist with one hand and their collar with the other. Pull the gripped arm across and sit up, angling your body so their elbow ends up outside your hip line."
+    },
+    {
+      "frame": null,
+      "title": "Leg over the shoulder and turn",
+      "text": "Swing your leg on the same side over {partner}'s shoulder, with your thigh passing across their upper arm. Open your guard and turn your body toward that leg so you end up on your side, hips turned toward their shoulder."
+    },
+    {
+      "frame": null,
+      "title": "Sit up and pin the arm",
+      "text": "Sit your torso up, facing your partner's trapped arm, with their arm clamped between your hip and your ribs. Your leg stays over their shoulder and your knee stays pressed into their back/ribs to stop them rolling out."
+    },
+    {
+      "frame": null,
+      "title": "Lean forward to finish",
+      "text": "With the arm pinned, lean your chest and hips forward toward {partner}'s head and start turning your hips toward the trapped shoulder. Keep their wrist against your hip so the shoulder rotates slowly. Finish with a steady lean, not a jerk."
+    },
+    {
+      "frame": null,
+      "title": "Tap ends it; roll forward to release",
+      "text": "When {partner} taps, release at once by rolling forward off their shoulder and letting the arm go. If {you} are caught, tap early — rolling forward or sitting up is not worth a shoulder injury."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Sit up, don't lie back",
+      "text": "The omoplata finishes from a seated or forward-leaning position. If you stay on your back, {partner} can step over your head or roll out."
+    },
+    {
+      "title": "Keep their elbow outside your hip",
+      "text": "The arm must be clamped between your hip and ribs, with the elbow outside. If the elbow sits inside your hip, the shoulder never turns and {partner} can pull the arm free."
+    },
+    {
+      "title": "Control the far arm or hip",
+      "text": "Use your free hand to hold {partner}'s belt, far leg or far arm so they cannot roll away. Their forward roll is the most common escape — keep your weight on their shoulder."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Rolling onto your back to finish",
+      "fix": "Sit up and lean your chest over your partner's shoulder. The pressure comes from your upper body rolling their shoulder forward, not from arching your back."
+    },
+    {
+      "mistake": "Leaving the trapped elbow inside your hip",
+      "fix": "Angle your hips out and pull the elbow across so it is trapped outside your hip before you turn your leg over the shoulder."
+    },
+    {
+      "mistake": "Finishing too fast",
+      "fix": "Lean and turn slowly so {partner} has time to tap. A sharp crank on the shoulder can tear the rotator cuff before anyone realises it."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Keep your elbow inside and pull it free",
+      "text": "Do not let your elbow get pushed outside {partner}'s hip. Pull your arm back to your centre and keep your elbow glued to your ribs before they can swing a leg over."
+    },
+    {
+      "title": "Roll forward out of it",
+      "text": "Once the leg is over your shoulder, tuck your chin and roll forward over the shoulder toward the mat, coming up on top. Keep your shoulder tight so it does not turn as you roll."
+    },
+    {
+      "title": "Sit up and turn the corner",
+      "text": "If you can, find your base and scramble forward out the back of the position. If the shoulder is already being rotated, tap instead of rolling."
+    }
+  ],
+  "related": [
+    { "name": "Triangle Choke", "slug": "triangle-choke", "note": "When they pull the arm out of the triangle and turn away, the omoplata appears." },
+    { "name": "Armbar from Closed Guard", "slug": "armbar-from-closed-guard", "note": "The other attack when their arm is isolated across your centre." },
+    { "name": "Kimura", "slug": "kimura", "note": "A shoulder lock on the same arm when they keep the elbow bent." }
+  ],
+  "videos": [
+    {
+      "youtubeId": "QqMOkkI2KxU",
+      "title": "Old School Omoplata from Closed Guard by Bernardo Faria",
+      "channel": "Stephan Kesting",
+      "focus": "Full technique",
+      "note": "A step-by-step omoplata from closed guard with the core details.",
+      "checked": "2026-12-29"
+    },
+    {
+      "youtubeId": "AHCYSGbEGHM",
+      "title": "How to Finish an Omoplata (Vs most common defense)",
+      "channel": "JonThomasBJJ",
+      "focus": "Finishing against defence",
+      "note": "How to keep the shoulder trapped when your partner rolls or resists.",
+      "checked": "2026-12-29"
+    },
+    {
+      "youtubeId": "9x-AOYZ4Jug",
+      "title": "Omoplata Finishing Details: Get the Sub Every Time",
+      "channel": "Gold BJJ",
+      "focus": "Finishing details",
+      "note": "Small positioning adjustments that make the shoulder lock tight.",
+      "checked": "2026-12-29"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

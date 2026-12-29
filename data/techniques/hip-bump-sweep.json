@@ -1,0 +1,122 @@
+{
+  "slug": "hip-bump-sweep",
+  "title": "Hip Bump Sweep",
+  "summary": "How to set up and finish the hip bump sweep from closed guard: numbered steps, key details, common mistakes, defences and safety notes.",
+  "category": "sweep",
+  "categoryLabel": "Sweep",
+  "startingPosition": { "slug": "closed-guard", "name": "Closed guard" },
+  "gi": "both",
+  "level": { "belt": "white", "label": "Fundamental" },
+  "reviewed": false,
+  "updated": "2026-12-29",
+  "safety": {
+    "attacks": "Nothing is locked; the sweep bumps your partner off balance and lands you in mount. The risks are a knee in the face or being rolled back hard if your partner keeps their post.",
+    "canInjure": ["Head or face from a bump or knee", "Wrists if you post awkwardly"],
+    "tap": "If the roll goes wrong and you land on a trapped arm or leg, tap early and reset. There is nothing to win in a scramble.",
+    "release": "Settle into mount with controlled weight, keep your knees off their face and check your partner before you reset."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Sit up and post your hand behind you",
+      "text": "{you} sit up in closed guard and base one hand on the mat behind your hip. Be ready to post on the side you are sweeping toward."
+    },
+    {
+      "frame": null,
+      "title": "Grip the sleeve and collar (or back of head)",
+      "text": "Grab {partner}'s sleeve on the same side as the sweeping arm and take a collar grip with your other hand. Pull their posture slightly toward the side you are going to sweep."
+    },
+    {
+      "frame": null,
+      "title": "Bump the hip and throw the knee across",
+      "text": "Open your guard and swing your hips up and forward into their stomach, throwing the leg on the sweep side over their shoulder. Their arm is trapped between your leg and their head so they cannot post on that side."
+    },
+    {
+      "frame": null,
+      "title": "Roll over the top",
+      "text": "Keep pulling their sleeve down toward your hip and drive your shoulder and hips across to their far side. Follow them over with your chest on top until you land in mount."
+    },
+    {
+      "frame": null,
+      "title": "Establish mount",
+      "text": "Settle your knees wide, keep your weight low and check your partner is fine."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Hip bump, not arm pull",
+      "text": "The hips do the work: a sharp bump into their stomach off-balances them forward and sideways. If you only pull with your arms, they stay heavy and you get stuck under them."
+    },
+    {
+      "title": "Trap the posting arm",
+      "text": "The arm on the sweep side must be held by your sleeve grip and trapped against your leg. If it is free they post and you go nowhere."
+    },
+    {
+      "title": "Sweep at an angle, not straight back",
+      "text": "Aim the bump slightly forward and to one side so they tip over their far hip, not straight backward onto their backside."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Trying the sweep while completely flat on your back.",
+      "fix": "Sit up onto one hip first and post behind you. Flat on your back, you cannot bump through them."
+    },
+    {
+      "mistake": "Bumping with the arms instead of the hips.",
+      "fix": "Drive from your legs and hips into their torso. Pull the sleeve only to keep their base arm trapped."
+    },
+    {
+      "mistake": "Dropping back down when they resist.",
+      "fix": "If they lean back hard to stop the sweep, stay sat up and switch to the guillotine or an armbar instead of falling flat."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Keep your posture and base wide",
+      "text": "From top closed guard, sit tall, keep your knees wide and do not let them lift your weight. A flat, narrow base is what the sweep is looking for."
+    },
+    {
+      "title": "Post the free hand wide",
+      "text": "If they start to sit up, post your sleeve hand on the mat well out to the side and side-step so their leg cannot go over your shoulder."
+    },
+    {
+      "title": "Stand up or drive weight forward",
+      "text": "When they bump, drive your chest forward and step up so they slide down under you instead of rolling you over."
+    }
+  ],
+  "related": [
+    { "name": "Scissor Sweep", "slug": "scissor-sweep", "note": "The two sweeps work together: they sit tall to stop the bump, which sets up the scissor." },
+    { "name": "Kimura", "slug": "kimura", "note": "If they post a hand to stop the sweep, the wrist is exposed for a kimura." },
+    { "name": "Guillotine Choke", "slug": "guillotine-choke", "note": "When they lean back to resist the bump, their head comes into guillotine range." }
+  ],
+  "videos": [
+    {
+      "youtubeId": "86eSdQYSjxA",
+      "title": "The BJJ Hip Bump Sweep and How to Connect It to Other Attacks, by Jon Thomas",
+      "channel": "Stephan Kesting",
+      "focus": "Sweep and connections",
+      "note": "The sweep and how it chains into other attacks.",
+      "checked": "2026-12-29"
+    },
+    {
+      "youtubeId": "3Ekj6-XZTu4",
+      "title": "Hip Bump Sweep EVERYONE Should Know by Saulo Ribeiro",
+      "channel": "BJJ Fanatics",
+      "focus": "Core technique",
+      "note": "Saulo Ribeiro's version of the hip bump sweep.",
+      "checked": "2026-12-29"
+    },
+    {
+      "youtubeId": "KXCdU94TRic",
+      "title": "This is a Must-Have Full Guard Sweep for BJJ White Belts (Here's Why)",
+      "channel": "Chewjitsu",
+      "focus": "For white belts",
+      "note": "Why this is a core sweep for newer students and how to hit it.",
+      "checked": "2026-12-29"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

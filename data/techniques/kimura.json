@@ -1,0 +1,127 @@
+{
+  "slug": "kimura",
+  "title": "Kimura",
+  "summary": "The kimura shoulder lock from closed guard: the two-on-one grip, figure-four lock, hip-out finish, common mistakes, defences and safety.",
+  "category": "submission",
+  "categoryLabel": "Submission",
+  "startingPosition": { "slug": "closed-guard", "name": "Closed guard" },
+  "gi": "both",
+  "level": { "belt": "white", "label": "Fundamental" },
+  "reviewed": false,
+  "updated": "2026-12-29",
+  "attack": {
+    "name": "Kimura (double wrist lock)",
+    "targets": ["Shoulder joint", "Rotator cuff"],
+    "mechanism": "Shoulder lock: a figure-four grip on the wrist rotates the arm behind the back while the elbow is pinned"
+  },
+  "safety": {
+    "attacks": "The shoulder of the trapped arm. The grip acts like a long lever on the wrist, twisting the upper arm behind {partner}'s back once the elbow is pinned against your body or the mat.",
+    "canInjure": ["Rotator cuff tendons", "Shoulder joint capsule", "Shoulder ligaments", "Elbow if the grip slips high"],
+    "tap": "Tap early when your hand is being pushed toward your back and your shoulder starts to rotate. Do not wait for sharp pain — shoulders tear suddenly.",
+    "release": "Let go immediately on a tap, lower the arm back to a natural position and give your partner a moment before continuing."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Get a two-on-one grip on one wrist",
+      "text": "From closed guard, grip one of {partner}'s wrists with both hands. Pull it toward your chest and keep your elbows tight so they cannot pull the arm straight back out."
+    },
+    {
+      "frame": null,
+      "title": "Sit up and angle off",
+      "text": "Open your guard and sit up, swinging your hips out to one side. Use your legs to keep {partner} from posturing away while you keep the two-on-one grip tight to your chest."
+    },
+    {
+      "frame": null,
+      "title": "Thread the figure-four",
+      "text": "Reach your arm on the same side over the top of {partner}'s arm and grab your own wrist, locking a figure-four around their wrist and forearm. Their elbow should now be bent at your chest, with your elbow pointing down."
+    },
+    {
+      "frame": null,
+      "title": "Pin the elbow and rotate slowly",
+      "text": "Keep {partner}'s elbow pinned against your chest or the mat and move your hips away as you turn their wrist toward their back. Their shoulder rotates behind them; apply the pressure slowly and steadily."
+    },
+    {
+      "frame": null,
+      "title": "Tap ends it; release at once",
+      "text": "Release immediately when {partner} taps. Lower the arm back down gently. If {you} are caught, tap when your hand is pushed toward your back — before the shoulder is forced."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "The elbow must stay pinned",
+      "text": "If {partner}'s elbow is free to lift or straighten, the kimura becomes a loose arm twist. Pin the elbow against your chest or the mat with your elbow and body weight."
+    },
+    {
+      "title": "Sit up so they can't posture",
+      "text": "Lying flat under {partner} lets them drive their weight forward and pull the arm free. Sit up, angle off and use your legs to keep their posture broken while you set the grip."
+    },
+    {
+      "title": "Rotate the wrist, not the forearm only",
+      "text": "The figure-four grip works as a lever on the wrist. Keep your hands close to their hand and turn your whole upper body with your hips, not just your arms."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Holding the wrist without controlling the elbow",
+      "fix": "Pull the elbow tight to your chest and pin it there. The figure-four grip only works when their elbow cannot move."
+    },
+    {
+      "mistake": "Trying to finish from flat on your back",
+      "fix": "Sit up and angle your hips out to the side first. Your body moves around the arm; the arm does not move around your body."
+    },
+    {
+      "mistake": "Cranking the shoulder fast",
+      "fix": "Apply pressure slowly so {partner} can tap in time. Fast shoulder cranks are how training partners get hurt."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Keep your elbow tight and grip your own lapel or belt",
+      "text": "As soon as {partner} grabs your wrist with two hands, tuck your elbow to your ribs and hold your own gi or belt. They cannot thread the figure-four while your elbow stays pinned."
+    },
+    {
+      "title": "Posture up and pull the arm straight",
+      "text": "Use your weight to sit up and straighten your arm before they can sit up or angle off. Straight arms escape two-on-one grips; bent, loose arms get caught."
+    },
+    {
+      "title": "Turn the trapped arm toward the mat",
+      "text": "If the figure-four is locked, keep your elbow planted and step toward the trapped side to relieve the rotation. If the shoulder is already turning, tap."
+    }
+  ],
+  "related": [
+    { "name": "Armbar from Closed Guard", "slug": "armbar-from-closed-guard", "note": "The straight-arm attack that opens up when they straighten the trapped arm." },
+    { "name": "Americana", "slug": "americana", "note": "The same shoulder lock principle applied from mount." },
+    { "name": "Omoplata", "slug": "omoplata", "note": "Another route to the shoulder when they keep the elbow bent." }
+  ],
+  "videos": [
+    {
+      "youtubeId": "mVkKOPNGvjA",
+      "title": "Kimura From Closed Guard For White Belts (Small Details To Improve Success)",
+      "channel": "Chewjitsu",
+      "focus": "Full technique",
+      "note": "The kimura from closed guard explained for newer students.",
+      "checked": "2026-12-29"
+    },
+    {
+      "youtubeId": "7lQ8eiYh-5w",
+      "title": "Kimura from Closed Guard by Roy Dean",
+      "channel": "BJJ Fanatics",
+      "focus": "Step-by-step",
+      "note": "A clear, compact demonstration of the closed guard kimura.",
+      "checked": "2026-12-29"
+    },
+    {
+      "youtubeId": "qp0zShjuAbo",
+      "title": "Secrets Of The Kimura - The Gripping Sequence Explained!",
+      "channel": "Stephan Kesting",
+      "focus": "Grip details",
+      "note": "How the grip is built and tightened around the wrist.",
+      "checked": "2026-12-29"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "slug": "single-leg-takedown",
+  "title": "Single Leg Takedown",
+  "summary": "How to shoot and finish a single leg takedown: numbered steps, key details, common mistakes, defences and safety notes.",
+  "category": "takedown",
+  "categoryLabel": "Takedown",
+  "startingPosition": { "slug": "standing", "name": "Standing" },
+  "gi": "both",
+  "level": { "belt": "white", "label": "Fundamental" },
+  "reviewed": false,
+  "updated": "2026-12-29",
+  "safety": {
+    "attacks": "Nothing is locked, but a single leg involves grabbing a leg and balancing. Your partner can land on a trapped knee, or heads can bump if you drive in low.",
+    "canInjure": ["Knees if the trapped leg is twisted", "Head or face from a knee bump", "Ankles from stepping on a foot"],
+    "tap": "If your leg is caught in an awkward position or your partner falls onto it, tap early and reset. Do not fight to stay standing on a trapped foot.",
+    "release": "Lower your partner to the mat under control, keep their trapped knee bent naturally and check they are okay before resetting."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Close the distance and change level",
+      "text": "{you} stand in a low stance. Step in toward {partner} and drop your hips by bending your knees, keeping your back straight and head up."
+    },
+    {
+      "frame": null,
+      "title": "Grab the leg and drive your shoulder in",
+      "text": "Catch the back of their knee or thigh with one hand and their ankle or shin with the other. Drive your shoulder into their chest or stomach so they are pushed back onto their far foot."
+    },
+    {
+      "frame": null,
+      "title": "Pull the leg to your chest and run them back",
+      "text": "Tuck their leg tight to your chest and keep their knee bent or straight so they cannot step out. Drive forward with quick steps, steering them back over their far heel."
+    },
+    {
+      "frame": null,
+      "title": "Trip or circle them to the mat",
+      "text": "Once they are hopping on one foot, either sweep their standing leg with your foot or circle around to the back and lower them to the mat into a top position."
+    },
+    {
+      "frame": null,
+      "title": "Settle on top",
+      "text": "Land in side control, half guard or take the back, keep your weight controlled and check your partner before resetting."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Pull the leg tight to your chest",
+      "text": "Holding the leg away from your body lets them pull it away. Hug it tight so their knee is against your ribs."
+    },
+    {
+      "title": "Run through their standing foot",
+      "text": "Push their shoulders back and drive them onto their far heel so they have no base. That is what makes the takedown work."
+    },
+    {
+      "title": "Keep your head up and on the inside",
+      "text": "A low head gives you nothing to drive into. Keep your head up against their chest and drive from your legs."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Bending over with a straight back and your head down.",
+      "fix": "Bend your knees, not your waist. Keep your chest up so you can drive into them."
+    },
+    {
+      "mistake": "Grabbing the leg but not closing the distance.",
+      "fix": "Step in so your chest meets their knee. If you reach from far away, they lift their leg out of your grip."
+    },
+    {
+      "mistake": "Stopping when they hop and try to turn the corner.",
+      "fix": "Keep driving forward with quick steps and follow their hips. If they turn away, take the back."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Sprawl your leg back and down",
+      "text": "The moment they grab your leg, kick it back and drop your hips onto their head or shoulder. Drive your weight down to flatten them."
+    },
+    {
+      "title": "Get your knee to the mat and turn in",
+      "text": "If they hold the leg, turn into them, bring your trapped knee down following your hips and build a base before standing back up."
+    },
+    {
+      "title": "Whizzer and crossface",
+      "text": "Underhook their neck with your same-side arm (whizzer) and drive their head down while you free your leg or lift it out."
+    }
+  ],
+  "related": [
+    { "name": "Double Leg Takedown", "slug": "double-leg-takedown", "note": "The classic partner takedown; a sprawled double leg often becomes a single." },
+    { "name": "Arm Drag", "slug": "arm-drag", "note": "Another standing route to the back or a takedown." },
+    { "name": "Knee Cut Pass", "slug": "knee-cut-pass", "note": "Once on top after the takedown, you may need to pass the guard." }
+  ],
+  "videos": [
+    {
+      "youtubeId": "4HBVdF5AXc0",
+      "title": "The Best Single Leg Takedown For Brazilian Jiu Jitsu by Andre Galvao | Bernardo Faria BJJ Fanatics",
+      "channel": "Bernardo Faria BJJ Fanatics",
+      "focus": "Core technique",
+      "note": "Andre Galvao's single leg takedown for BJJ.",
+      "checked": "2026-12-29"
+    },
+    {
+      "youtubeId": "64z25NDWlQo",
+      "title": "Single Leg Takedown For BJJ W/ Gi (Don't Double Butt Scoot)",
+      "channel": "Chewjitsu",
+      "focus": "Gi specifics",
+      "note": "How the single leg works with the gi and common grip mistakes.",
+      "checked": "2026-12-29"
+    },
+    {
+      "youtubeId": "s3Mm2PcqwpE",
+      "title": "Finishing the Single Leg - All Options and Counters (Talgat Ilyasov)",
+      "channel": "Absolute MMA St Kilda - Melbourne",
+      "focus": "Finishing options",
+      "note": "Ways to finish the single leg and how to counter them.",
+      "checked": "2026-12-29"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

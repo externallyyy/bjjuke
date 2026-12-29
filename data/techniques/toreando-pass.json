@@ -1,0 +1,122 @@
+{
+  "slug": "toreando-pass",
+  "title": "Toreando Pass",
+  "summary": "How to set up and finish the toreando (bullfighter) guard pass: numbered steps, key details, common mistakes, defences and safety notes.",
+  "category": "pass",
+  "categoryLabel": "Guard pass",
+  "startingPosition": { "slug": "open-guard", "name": "Open guard" },
+  "gi": "both",
+  "level": { "belt": "white", "label": "Fundamental" },
+  "reviewed": false,
+  "updated": "2026-12-29",
+  "safety": {
+    "attacks": "Nothing is locked, but a fast pass can bring knees into faces or land you heavily on your partner's thigh or knee.",
+    "canInjure": ["Knees if you push the legs down awkwardly", "Face from a knee", "Groin from a hard leg push"],
+    "tap": "If your leg is pinned in an awkward position and hurts, tap on your partner early and reset.",
+    "release": "Settle into side control or knee-on-belly under control once past, and keep your weight off the head and face."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Stand up in their open guard",
+      "text": "{you} stand up with a wide base, one foot forward, keeping your elbows tight. Your partner is on their back with feet toward you."
+    },
+    {
+      "frame": null,
+      "title": "Take the ankle and pants grips",
+      "text": "Grab both pant legs or ankles near the knees, or one sleeve and the same-side pants. Push their legs down or to one side to close the gap."
+    },
+    {
+      "frame": null,
+      "title": "Step to the side and redirect the legs",
+      "text": "Step your lead foot out to the side (like a matador) and push both legs across to that side, steering your partner's legs past your hip so they turn onto their side."
+    },
+    {
+      "frame": null,
+      "title": "Circle around the legs",
+      "text": "Keep one hand on the legs as you sprint around to the opposite side, head low and hips back. Step over and cut your knee across their thigh so your hip lands on theirs."
+    },
+    {
+      "frame": null,
+      "title": "Settle into side control",
+      "text": "Drop your chest onto their chest, block their far hip, and settle into side control or knee-on-belly. Release the legs once you are stable and check your partner."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Push the legs to one side, not straight down",
+      "text": "The pass works by moving their legs across your body to turn them onto their side. Straight down lets them re-hook your legs."
+    },
+    {
+      "title": "Move your feet, not your hands",
+      "text": "Once the legs are steered, sprint your body around while keeping your grips. If you just push with your arms you will end up flat on their guard."
+    },
+    {
+      "title": "Keep your head low and to the side",
+      "text": "A low head lets you circle under their arms. Upright, you give them collar grips and their legs can come up again."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Bending forward with straight arms and your head in front of them.",
+      "fix": "Keep your base wide and your head off to the side. If your head is low and in front, they grab it and pull you down."
+    },
+    {
+      "mistake": "Pushing the legs straight down and standing square.",
+      "fix": "Push both legs to one side at an angle and step around, so their legs end up pointing away from you."
+    },
+    {
+      "mistake": "Letting go of the legs too early.",
+      "fix": "Keep at least one grip on the pants until your knee is across their thigh and your hip is down."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Keep your elbows and knees connected",
+      "text": "From your back, keep your knees to your chest and elbows inside your knees so they cannot push both legs flat."
+    },
+    {
+      "title": "Hook their leg as they step around",
+      "text": "If they push your legs to one side, sit up and recompose with a hook on that side, or swing your leg inside to regain half guard."
+    },
+    {
+      "title": "Grip the sleeve or collar and pull them down",
+      "text": "If they stand with their head in front, grab the collar or sleeves and pull them off balance before they pass. Stand them back up and re-set your guard."
+    }
+  ],
+  "related": [
+    { "name": "Knee Cut Pass", "slug": "knee-cut-pass", "note": "A complementary pass when they defend the toreando by turning in." },
+    { "name": "Butterfly Sweep", "slug": "butterfly-sweep", "note": "What they will try to hit if you stand up too upright in their open guard." },
+    { "name": "Side Control Escape", "slug": "side-control-escape", "note": "What the person on the bottom needs once the pass is complete." }
+  ],
+  "videos": [
+    {
+      "youtubeId": "i9rA2rDb05k",
+      "title": "How to Toreando Pass Like Gordon Ryan",
+      "channel": "Gordon Ryan",
+      "focus": "Pass details",
+      "note": "A focused breakdown of the toreando pass.",
+      "checked": "2026-12-29"
+    },
+    {
+      "youtubeId": "IhWp0P7jXVg",
+      "title": "Toreando Pass (Lachlan Giles)",
+      "channel": "Absolute MMA St Kilda - Melbourne",
+      "focus": "Core technique",
+      "note": "Lachlan Giles teaches the toreando step by step.",
+      "checked": "2026-12-29"
+    },
+    {
+      "youtubeId": "Cfc6Jo1QDOY",
+      "title": "The 5 Main Toreando Guard Pass Variations",
+      "channel": "Stephan Kesting",
+      "focus": "Variations",
+      "note": "Five variations of the toreando pass.",
+      "checked": "2026-12-29"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "slug": "arm-drag",
+  "title": "Arm Drag",
+  "summary": "How to hit an arm drag from standing to take the back or a takedown: numbered steps, key details, common mistakes, defences and safety notes.",
+  "category": "takedown",
+  "categoryLabel": "Takedown",
+  "startingPosition": { "slug": "standing", "name": "Standing" },
+  "gi": "both",
+  "level": { "belt": "white", "label": "Fundamental" },
+  "reviewed": false,
+  "updated": "2026-12-29",
+  "safety": {
+    "attacks": "Nothing is locked, but pulling your partner off balance can make them fall awkwardly or bang heads with you if you pull too hard or lose control.",
+    "canInjure": ["Head from a collision", "Shoulder if the arm is yanked", "Back or hip from a bad landing"],
+    "tap": "If your arm gets twisted badly during the drag, tap early. Do not resist a sudden drag with a locked arm.",
+    "release": "Guide your partner down or around rather than yanking them to the mat, and check they are fine before resetting."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Take a grip on the sleeve or wrist",
+      "text": "{you} stand in front of {partner} and take a sleeve grip with your right hand, or a wrist/elbow grip in no-gi. Keep your elbow bent and your grip light."
+    },
+    {
+      "frame": null,
+      "title": "Step to the outside and pull the arm across",
+      "text": "Step your outside foot toward the side of the gripped arm and pull that arm sharply across your body and down toward your hip. Turn your whole torso, not just your arm."
+    },
+    {
+      "frame": null,
+      "title": "Slice your other arm behind their back",
+      "text": "As their arm comes across, reach your other arm around their back and grab their far hip or belt (or the far arm). Your chest should connect to their shoulder blade."
+    },
+    {
+      "frame": null,
+      "title": "Move around to the back or take them down",
+      "text": "Keep pulling the gripped arm and circle your feet around behind them. From there, either take the back standing and sit them down, or trip their near leg and settle on top."
+    },
+    {
+      "frame": null,
+      "title": "Settle and reset",
+      "text": "Once behind them, get your hooks or get them to the mat under control. Check your partner is comfortable before resetting."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Pull down and across to your hip",
+      "text": "The drag works by pulling their arm at a downward angle across your body. Pulling straight sideways or up lets them keep their posture."
+    },
+    {
+      "title": "Turn your torso, don't reach with your arm",
+      "text": "Rotate your shoulders and hips as you pull. The strength comes from your body turning, not from your arm."
+    },
+    {
+      "title": "Move your feet after the pull",
+      "text": "The angle only lasts a moment. After the drag, immediately step around behind them or the arm comes back."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Pulling the arm straight out to the side.",
+      "fix": "Pull it down and across toward your hip as you turn your torso. That breaks their base and posture."
+    },
+    {
+      "mistake": "Staying planted in front of them after the drag.",
+      "fix": "Circle your feet and move your chest past their shoulder immediately. Without the angle you are back where you started."
+    },
+    {
+      "mistake": "Telegraphing by reaching for the grip from far away.",
+      "fix": "Close the distance first and keep your hands relaxed. Grab the sleeve when you are already close enough to move behind."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Keep your elbow in and grip back",
+      "text": "Keep your elbow tight to your ribs so the sleeve is hard to pull. When they grab, grip their wrist or sleeve immediately."
+    },
+    {
+      "title": "Clear the arm and square up",
+      "text": "If they pull your arm across, pull it back toward your hip and turn square to them before they get behind. Peel their hand off your hip."
+    },
+    {
+      "title": "Turn into them and grip the gi",
+      "text": "As they circle, turn toward them and take a collar grip or whizzer to stop the back take. Do not turn away and give them your back."
+    }
+  ],
+  "related": [
+    { "name": "Double Leg Takedown", "slug": "double-leg-takedown", "note": "When the arm drag makes them step back, the double leg opens up." },
+    { "name": "Single Leg Takedown", "slug": "single-leg-takedown", "note": "Another standing attack that pairs well with the arm drag." },
+    { "name": "Butterfly Sweep", "slug": "butterfly-sweep", "note": "The same arm-drag motion works from butterfly guard to take the back." }
+  ],
+  "videos": [
+    {
+      "youtubeId": "e_c7G5T_ZR8",
+      "title": "BJJ Techniques: Arm Drag to Back Take by Gordon Ryan",
+      "channel": "BJJ Fanatics",
+      "focus": "Drag to back take",
+      "note": "Gordon Ryan shows the arm drag and how it leads to the back.",
+      "checked": "2026-12-29"
+    },
+    {
+      "youtubeId": "yHcBQXKe_H4",
+      "title": "How to Arm Drag: BJJ basics for beginners",
+      "channel": "William Abreu",
+      "focus": "For beginners",
+      "note": "A beginner-friendly breakdown of the arm drag.",
+      "checked": "2026-12-29"
+    },
+    {
+      "youtubeId": "r5D5FBq0IBA",
+      "title": "5 arm drags for Bjj and wrestling",
+      "channel": "Shintaro Higashi",
+      "focus": "Variations",
+      "note": "Five arm drag variations for BJJ and wrestling.",
+      "checked": "2026-12-29"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "slug": "double-leg-takedown",
+  "title": "Double Leg Takedown",
+  "summary": "How to shoot and finish a double leg takedown: numbered steps, key details, common mistakes, defences and safety notes.",
+  "category": "takedown",
+  "categoryLabel": "Takedown",
+  "startingPosition": { "slug": "standing", "name": "Standing" },
+  "gi": "both",
+  "level": { "belt": "white", "label": "Fundamental" },
+  "reviewed": false,
+  "updated": "2026-12-29",
+  "safety": {
+    "attacks": "Nothing is locked, but takedowns involve speed and impact. Knees and heads can collide, and your partner can hit the mat hard if the landing is not controlled.",
+    "canInjure": ["Knees from a knee drop or bad landing", "Head or neck if heads collide", "Shoulder if you land on an outstretched arm", "Ankles from a tangled leg"],
+    "tap": "If a leg gets tangled or hurts during the shot, stop and reset rather than hopping on a caught leg. Tap early if your partner takes you down onto a trapped limb.",
+    "release": "Land your partner under control, keep your weight stable on top and do not drop them or twist a trapped leg. Check they are fine before resetting."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Take a stance and close distance",
+      "text": "{you} stand with staggered feet, knees slightly bent and hands up. Step in toward {partner} as they step back, keeping your level low and your eyes on their chest or hips."
+    },
+    {
+      "frame": null,
+      "title": "Change level and penetrate",
+      "text": "Drop your hips and step deep between their legs, chest to chest, with your head to one side of their torso (not in front of their hips). Keep your back straight and your head up."
+    },
+    {
+      "frame": null,
+      "title": "Wrap the legs and drive with your legs",
+      "text": "Wrap both arms behind their knees or around their thighs, hands clasped behind their legs. Drive your head and shoulder into their stomach while your legs push you forward."
+    },
+    {
+      "frame": null,
+      "title": "Cut the angle and land on top",
+      "text": "As they fall back, turn your body to the side so you land across them in side control or half guard rather than underneath. Keep your hips low and your legs wide to finish on top."
+    },
+    {
+      "frame": null,
+      "title": "Settle on top",
+      "text": "Establish chest pressure and a wide base. Check your partner is comfortable before resetting."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Head to the side, not in front",
+      "text": "Your head goes beside their hip so your shoulder drives into their stomach. A head in front of their hips gets blocked by their hands or knee."
+    },
+    {
+      "title": "Push with your legs, not your back",
+      "text": "The drive comes from pushing off your back foot and straightening your legs, not from bending your back or leaning over."
+    },
+    {
+      "title": "Change the angle to finish on top",
+      "text": "As they fall, step your foot to the outside and turn your torso so you land across them, not underneath them."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Bending at the waist with your head down before you penetrate.",
+      "fix": "Change level by bending your knees and lowering your hips, keeping your chest up and your head high."
+    },
+    {
+      "mistake": "Shooting from too far away and reaching with your arms.",
+      "fix": "Close the distance first with a small step, then penetrate so your torso is already close to their hips when you wrap the legs."
+    },
+    {
+      "mistake": "Stopping upright when they sprawl.",
+      "fix": "Keep your legs driving and your grips tight, or circle off to a single leg. Do not stick your head up into a sprawl."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Sprawl your hips back and down",
+      "text": "As they shoot, throw your legs back and push your hips down onto their shoulders/back, keeping your chest heavy on the back of their head."
+    },
+    {
+      "title": "Underhook their neck and circle away",
+      "text": "If they get close, underhook their near arm and circle your body off to the side so they fall past you."
+    },
+    {
+      "title": "Push their head down and step back",
+      "text": "Keep your hands on their head or shoulders to push them away and create space to step back, then re-check your base."
+    }
+  ],
+  "related": [
+    { "name": "Single Leg Takedown", "slug": "single-leg-takedown", "note": "If they sprawl on the double leg, follow up by switching to a single leg." },
+    { "name": "Arm Drag", "slug": "arm-drag", "note": "An arm drag creates the angle to get behind them for the shot or back take." },
+    { "name": "Toreando Pass", "slug": "toreando-pass", "note": "The groundwork equivalent: get around the legs to a top position." }
+  ],
+  "videos": [
+    {
+      "youtubeId": "4DHzLvLd-0Y",
+      "title": "Basic Double Leg Takedown",
+      "channel": "Absolute MMA St Kilda - Melbourne",
+      "focus": "Core technique",
+      "note": "A clear basic double leg takedown.",
+      "checked": "2026-12-29"
+    },
+    {
+      "youtubeId": "_tVPUdhD6Bs",
+      "title": "How to SHOOT the PERFECT Double Leg Takedown for Beginners!",
+      "channel": "TeachMeGrappling Coach Brian",
+      "focus": "For beginners",
+      "note": "Step-by-step instructions for newer students.",
+      "checked": "2026-12-29"
+    },
+    {
+      "youtubeId": "iHXffJ_oOaY",
+      "title": "Double Leg Takedown | BJJ Techniques | Gracie Barra Carlton",
+      "channel": "Gracie Barra Carlton",
+      "focus": "BJJ technique",
+      "note": "A BJJ-focused double leg demonstration.",
+      "checked": "2026-12-29"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

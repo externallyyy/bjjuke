@@ -1,0 +1,122 @@
+{
+  "slug": "side-control-escape",
+  "title": "Side Control Escape",
+  "summary": "How to escape side control with the underhook and hip escape: numbered steps, key details, common mistakes, defences and safety notes.",
+  "category": "escape",
+  "categoryLabel": "Escape",
+  "startingPosition": { "slug": "side-control", "name": "Side control" },
+  "gi": "both",
+  "level": { "belt": "white", "label": "Fundamental" },
+  "reviewed": false,
+  "updated": "2026-12-29",
+  "safety": {
+    "attacks": "Nothing is locked, but you are pushing a partner off your chest and they may have a shoulder or arm trapped under you, and elbows can hit faces.",
+    "canInjure": ["Neck if your head is pushed into the mat", "Shoulder if their weight pins your arm", "Face from an elbow", "Ribs from heavy pressure"],
+    "tap": "If your arm or neck is badly pinned and it hurts, tap early and reset. Do not let anyone yank you out of a bad position.",
+    "release": "When you come up into the top position or their guard, settle slowly and make sure no arm is trapped underneath you."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Frame, then get on your side",
+      "text": "{you} are under side control. Keep one forearm and hand framing on {partner}'s neck or jaw (a frame, not a choke) and the other near their hip. Turn onto your side facing them, away from the pressure."
+    },
+    {
+      "frame": null,
+      "title": "Dig for the underhook and come to your knees",
+      "text": "Slide your inside arm under their chest for an underhook, hug their far side, and begin to come up onto your elbow and then your knees. Keep your head close to their chest and your neck protected."
+    },
+    {
+      "frame": null,
+      "title": "Shrimp your hips away",
+      "text": "With the underhook, push off your feet and hip-escape your hips away to make space under their chest. Keep your elbow tight and your hips mobile."
+    },
+    {
+      "frame": null,
+      "title": "Bring your knee in front",
+      "text": "Insert the knee of the leg nearest them between you and their hip, then the other leg, to recover guard. If you have space, come up on top with the underhook instead."
+    },
+    {
+      "frame": null,
+      "title": "Settle and reset",
+      "text": "Close your guard or settle on top, control their posture and check your partner before resetting."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Turn onto your side, don't stay flat",
+      "text": "Flat on your back you cannot shrimp or underhook. Turning toward your partner brings your limbs back into the fight and creates the gap."
+    },
+    {
+      "title": "Underhook or frame, never a straight arm",
+      "text": "A straight arm gets pinned or turned into an arm lock. Keep elbows bent and either frame on the neck or underhook their arm."
+    },
+    {
+      "title": "Move your hips, not your shoulders",
+      "text": "The escape works by getting your hips away and bringing your knees in. If you only push with your arms, you stay trapped."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Pushing with straight arms against the chest.",
+      "fix": "Keep elbows bent and frame or underhook. Straight arms tire fast and expose you to arm locks."
+    },
+    {
+      "mistake": "Turning your face away from your partner.",
+      "fix": "Turn into them so your face looks at their chest or hands. Facing away gives them your back."
+    },
+    {
+      "mistake": "Trying to hip escape before you are on your side with an underhook.",
+      "fix": "Frame, turn on your side, get the underhook, then shrimp. Without the underhook they simply follow your hips."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Keep your weight low and crossface",
+      "text": "From top side control, keep your chest heavy on their chest, head low, and drive your shoulder across their jaw to keep them flat."
+    },
+    {
+      "title": "Block the underhook with your near knee",
+      "text": "Keep your hip close and your near knee on their belt line so their inside arm cannot dig under you."
+    },
+    {
+      "title": "Circle to mount or north-south as they turn in",
+      "text": "If they turn toward you and shrimp away, follow their hips and step over into mount or slide up to north-south. Do not let them recover the knee inside."
+    }
+  ],
+  "related": [
+    { "name": "Bridge and Roll Escape", "slug": "bridge-and-roll-escape", "note": "Another escape from being under a heavier top player." },
+    { "name": "Toreando Pass", "slug": "toreando-pass", "note": "A common way people pass to side control; knowing the pass helps the escape." },
+    { "name": "Elbow Knee Escape", "slug": "elbow-knee-escape", "note": "If they move to mount, switch to this escape." }
+  ],
+  "videos": [
+    {
+      "youtubeId": "59NfnauqwIQ",
+      "title": "Escape side control fundamentals part 2:  Underhook escape (Lachlan Giles)",
+      "channel": "Absolute MMA St Kilda - Melbourne",
+      "focus": "Underhook escape",
+      "note": "Lachlan Giles on the underhook escape from side control.",
+      "checked": "2026-12-29"
+    },
+    {
+      "youtubeId": "9uHXRvD8zmM",
+      "title": "Side Control Escape & Killer Underhook Details from a Champion Wrestler",
+      "channel": "Stephan Kesting",
+      "focus": "Underhook details",
+      "note": "Details on getting the underhook and escaping side control.",
+      "checked": "2026-12-29"
+    },
+    {
+      "youtubeId": "0eKZ3X9Mz-4",
+      "title": "Renzo Gracie BJJ - Side Control Escape",
+      "channel": "The Grapple Club",
+      "focus": "Core technique",
+      "note": "Renzo Gracie demonstrating a side control escape.",
+      "checked": "2026-12-29"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

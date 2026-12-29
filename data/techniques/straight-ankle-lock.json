@@ -1,0 +1,127 @@
+{
+  "slug": "straight-ankle-lock",
+  "title": "Straight Ankle Lock",
+  "summary": "How to set up and finish the straight ankle lock from open guard: numbered steps, key details, common mistakes, defences and a clear tap-out safety note.",
+  "category": "submission",
+  "categoryLabel": "Submission",
+  "startingPosition": { "slug": "open-guard", "name": "Open guard" },
+  "gi": "both",
+  "level": { "belt": "white", "label": "Fundamental" },
+  "reviewed": false,
+  "updated": "2026-12-29",
+  "attack": {
+    "name": "Straight ankle lock",
+    "targets": ["Achilles tendon", "Ankle joint"],
+    "mechanism": "Foot lock: the shin seals over the Achilles while the toes are tucked under the armpit, and the hips push the foot into extension"
+  },
+  "safety": {
+    "attacks": "The Achilles tendon at the back of the heel and the ankle joint. The pressure comes from extending the foot against the shin and hip drive.",
+    "canInjure": ["Achilles tendon", "Ankle ligaments", "Ankle joint and bones", "Knee if the leg rotates while locked"],
+    "tap": "Tap early as soon as you feel tight pressure on the Achilles or the ankle being forced to stretch. Tendon and ligament damage can happen quickly and quietly — there is no need to test the limit in training.",
+    "release": "Release immediately on a tap. Stop the hip drive first, then pull the foot slowly out of the armpit so {partner}'s leg is not twisted as it comes free."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Control one foot from open guard",
+      "text": "{you} sit back with at least one foot on the hip or butterfly hook inside. Let {partner} stand into your open guard, keep your hips light and track one of their feet with both hands."
+    },
+    {
+      "frame": null,
+      "title": "Trap the foot and drop to your hip",
+      "text": "Grip the heel and toes of one foot and pull it toward you as you shift your hips to the side, away from the trapped leg. Plant your outside leg beside their hip so the knee of the trapped leg can be kept straight."
+    },
+    {
+      "frame": null,
+      "title": "Shin across the back of the ankle",
+      "text": "Bring your near leg across so the shin sits over the back of their ankle and the Achilles tendon, with your foot on the outside. Tuck their toes under your armpit on the same side, foot tight to your ribs."
+    },
+    {
+      "frame": null,
+      "title": "Lean back and extend the hips",
+      "text": "Fall slightly to your side, lock your knees together to pinch their leg, and drive your hips forward while leaning back. The shin pushes the back of the ankle as the toes are pulled under your armpit."
+    },
+    {
+      "frame": null,
+      "title": "Finish or release",
+      "text": "Increase the hip drive slowly until {partner} taps, then stop the extension at once and guide their foot out."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Shin on the Achilles, toes in the armpit",
+      "text": "The shin is the fulcrum and the armpit holds the toes. If the foot slips out of the armpit, the lock is gone."
+    },
+    {
+      "title": "Pinch with the knees",
+      "text": "Squeezing your knees together keeps their leg straight and stops them spinning the foot out. A loose lock lets them rotate and escape."
+    },
+    {
+      "title": "Sit up to defend, lean back to finish",
+      "text": "If they try to stand up, you can sit up with the foot to keep the lock; once their leg is pinned, lean back and drive the hips."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Twisting the foot like a heel hook while trying to finish.",
+      "fix": "A straight ankle lock is a straight extension, not a rotation. Keep the toes pointing straight up and drive the hips into the Achilles."
+    },
+    {
+      "mistake": "Letting the trapped knee bend or the shin slide off the ankle.",
+      "fix": "Keep the leg long and re-seat the shin over the Achilles before adding hip drive."
+    },
+    {
+      "mistake": "Staying flat on your back with no hip drive.",
+      "fix": "Turn slightly to your side so you can push your hips into the ankle instead of just pulling with your arms."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Pull the knee out and turn the foot",
+      "text": "Before the shin seals over the ankle, pull your knee back toward your chest and rotate your foot inside to break the armpit grip."
+    },
+    {
+      "title": "Keep your knee bent and step forward",
+      "text": "If they sit back with the lock, walk your trapped foot toward their hips and bend your knee. A bent leg gives the lock nothing to extend against."
+    },
+    {
+      "title": "Grip the collar and sit up",
+      "text": "From the lock, sit up and push their shoulder or grab their collar to stop them leaning back. If the pressure is on, tap."
+    }
+  ],
+  "related": [
+    { "name": "Armbar from Closed Guard", "slug": "armbar-from-closed-guard", "note": "Same big idea: isolate a limb, trap it, and use hip drive to extend." },
+    { "name": "Knee Cut Pass", "slug": "knee-cut-pass", "note": "The pass people use to step around a straight ankle lock attempt." },
+    { "name": "Side Control Escape", "slug": "side-control-escape", "note": "If the ankle lock attempt fails and they pass, you need to escape." }
+  ],
+  "videos": [
+    {
+      "youtubeId": "5ZAqUQpsus8",
+      "title": "Straight Ankle Lock for White Belts (Powerful Details for More Finishes)",
+      "channel": "Chewjitsu",
+      "focus": "For white belts",
+      "note": "The basic mechanics and finishing details for newer students.",
+      "checked": "2026-12-29"
+    },
+    {
+      "youtubeId": "OODhY1jlH3Q",
+      "title": "Straight Ankle Lock Finish by Brian Glick",
+      "channel": "BJJ Fanatics",
+      "focus": "Finishing mechanics",
+      "note": "Where to place the shin and how to finish without cranking.",
+      "checked": "2026-12-29"
+    },
+    {
+      "youtubeId": "eyCmaTr9k2c",
+      "title": "Straight Ankle Lock Mechanics",
+      "channel": "Giancarlo Bodoni",
+      "focus": "Mechanics",
+      "note": "A breakdown of the body mechanics behind the lock.",
+      "checked": "2026-12-29"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}
