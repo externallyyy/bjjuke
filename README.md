@@ -8,21 +8,25 @@ A free Brazilian Jiu-Jitsu reference: real 3D from GrappleMap motion data where 
 
 ## What is built so far
 
-Phase 1 is live: the design system, the home page and the first complete technique page.
+Phases 1 and 2 are live: the design system, home page, 20 fundamental technique sheets, a "Start here" introduction and a searchable technique library.
 
-- **Home** — a live 3D armbar plate you can spin and scrub, plus what the site promises about real data.
-- **Armbar from Closed Guard** (`/techniques/armbar-from-closed-guard/`) — a real GrappleMap transition (line 5658) played through a vendored, restyled copy of [bjj3d](https://github.com/matheusmota-dev-br/bjj3d):
-  - drag to rotate, pinch or scroll to zoom, camera presets (Auto, Drag, Side, Top, your eyes, partner's eyes)
-  - play / pause, step, scrub, speed 0.25–1.5×, loop, mirror
-  - captions and numbered steps synced to the motion; amber is **you**, cobalt is **your partner**, always with the word beside the colour
-  - six written steps, key details, common mistakes, defences, related techniques, verified videos and a tap-out safety block
-- **Honest limits, shown on the page:**
+- **Home** — a live 3D armbar plate you can spin and scrub, a search box that submits to the library, and what the site promises about real data.
+- **Start here** (`/start-here/`) — what BJJ is, a short sourced history, gi vs no-gi, how a round works, positions and rules, belts and stripes, etiquette, hygiene, tapping and safety, first-class kit, choosing a gym and a first-three-months roadmap linking to all 20 sheets.
+- **Technique library** (`/library/`) — all 20 sheets with filters for category, starting position, gi/no-gi, level and "has 3D motion", plus client-side search over a small prebuilt index (`/data/search-index.json`).
+- **20 fundamental techniques** (`/techniques/<slug>/`):
+  - **Armbar from Closed Guard** — the only one with a 3D plate: a real GrappleMap transition (line 5658) played through a vendored, restyled copy of [bjj3d](https://github.com/matheusmota-dev-br/bjj3d):
+    - drag to rotate, pinch or scroll to zoom, camera presets (Auto, Drag, Side, Top, your eyes, partner's eyes)
+    - play / pause, step, scrub, speed 0.25–1.5×, loop, mirror
+    - captions and numbered steps synced to the motion; amber is **you**, cobalt is **your partner**, always with the word beside the colour
+    - six written steps, key details, common mistakes, defences, related techniques, verified videos and a tap-out safety block
+  - **19 text-only sheets** — triangle choke, omoplata, kimura, americana, guillotine choke, straight ankle lock, armbar from mount, scissor sweep, hip bump sweep, pendulum sweep, butterfly sweep, toreando pass, knee cut pass, bridge-and-roll escape, elbow-knee escape, side-control escape, double-leg takedown, single-leg takedown, arm drag. Each has five written steps, key details, common mistakes, defences, related techniques, three verified videos and a safety block. None fakes a 3D plate.
+- **Honest limits, shown on the pages:**
   - The 3D data stops at the locked position with the elbow still bent. The finish is written only; the page says so.
-  - Three YouTube videos are verified against YouTube's oEmbed API (title and channel) and embedded only after a click, from `youtube-nocookie.com`.
-  - `reviewed` is `false` on the record; the page carries a "not yet coach-reviewed" note.
-  - Without WebGL the page shows a real still render of the plate, the steps and the safety block, and hides the 3D controls. With reduced motion the plate loads paused.
+  - All 60 YouTube videos are verified against YouTube's oEmbed API (title and channel) and embedded only after a click, from `youtube-nocookie.com`.
+  - `reviewed` is `false` on every record; every sheet carries a "not yet coach-reviewed" note.
+  - Without WebGL the 3D page shows a real still render of the plate, the steps and the safety block, and hides the 3D controls. With reduced motion the plate loads paused. Text-only sheets never include a viewer.
 
-The planned catalog is 99 core items (positions, guards, chokes, arm and shoulder locks, leg locks, sweeps, passes, escapes, takedowns). Coverage lives in [docs/COVERAGE.md](docs/COVERAGE.md) and the full checklist in [docs/TASKS.md](docs/TASKS.md).
+The planned catalog is 99 core items (positions, guards, chokes, arm and shoulder locks, leg locks, sweeps, passes, escapes, takedowns); 20 are written so far. Coverage lives in [docs/COVERAGE.md](docs/COVERAGE.md) and the full checklist in [docs/TASKS.md](docs/TASKS.md).
 
 ## Run it locally
 
@@ -40,7 +44,7 @@ Checks:
 ```bash
 pnpm typecheck      # tsc --noEmit
 pnpm test           # build 3D data, validate every record, run unit tests
-pnpm test:e2e       # Playwright: desktop, phone, reduced motion, no WebGL (needs Chromium)
+pnpm test:e2e       # Playwright: home, technique, library, start-here, desktop + phone, reduced motion, no WebGL
 pnpm check-links    # internal links, YouTube oEmbed title/channel, external links
 pnpm coverage       # rewrites docs/COVERAGE.md from data/
 ```
@@ -59,7 +63,7 @@ data/
   body/capsules.json        collision capsules for the contact solver (from bjj3d)
 scripts/
   build-3d-data.ts          GrappleMap → small per-technique JSON in public/data/3d/
-  build-pages.ts            technique records → index.html, techniques/<slug>/index.html, sitemap
+  build-pages.ts            records → home, start-here, library, techniques/<slug>/, search index, sitemap
   validate-data.ts          schema + mapping + frame checks
   render-assets.ts          renders still poster + OG cards from the real viewer (needs preview running)
   check-links.ts            link + video audit
@@ -68,14 +72,16 @@ src/
   styles.css                design tokens, light/dark themes, all layout
   plate.ts                  lazy 3D plate controller (viewer, controls, captions, fallback)
   technique.ts, home.ts     page entry points
+  library.ts                library filters, URL state and lazy search-index loading
   main.ts                   theme toggle
   lib/text.ts               colour-word tokens, step sync helpers
+  lib/search.ts             pure normalise/tokenise/filter/search helpers
 vendor/bjj3d/               vendored bjj3d packages (MIT OR Apache-2.0) — see Credits
 public/                     fonts licences, favicon, rendered stills and OG cards
 docs/                       SPEC, TASKS, HANDOFF, DECISIONS, COVERAGE
 ```
 
-Generated and git-ignored: `index.html`, `techniques/`, `public/data/`, `public/sitemap.xml`, `public/robots.txt`, `dist/`.
+Generated and git-ignored: `index.html`, `start-here/`, `library/`, `techniques/`, `public/data/`, `public/sitemap.xml`, `public/robots.txt`, `dist/`.
 
 ## Add or edit a technique
 

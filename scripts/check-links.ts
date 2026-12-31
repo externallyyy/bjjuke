@@ -3,6 +3,7 @@
 // built pages resolves. Run after `pnpm build`:
 //
 //   node scripts/check-links.ts
+import { execFileSync } from "node:child_process";
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { join } from "node:path";
 import { techniqueSchema } from "../data/schema.ts";
@@ -22,12 +23,41 @@ async function fetchWithTimeout(url: string, init: RequestInit = {}, ms = 20000)
   return fetch(url, { ...init, signal: AbortSignal.timeout(ms), headers: { "user-agent": "bjjuke-link-check", ...(init.headers ?? {}) } });
 }
 
+// Some sites (Cloudflare) reject Node's fetch fingerprint with 403/429; curl with a browser UA works.
+function curlStatus(url: string): number | null {
+  try {
+    const out = execFileSync(
+      "curl",
+      [
+        "-sS",
+        "-o",
+        "/dev/null",
+        "-w",
+        "%{http_code}",
+        "-L",
+        "--max-time",
+        "20",
+        "-A",
+        "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+        url,
+      ],
+      { encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] },
+    ).trim();
+    const code = Number(out);
+    return Number.isFinite(code) && code > 0 ? code : null;
+  } catch {
+    return null;
+  }
+}
+
 // ---------- 1. videos via oEmbed
 const techDir = join(root, "data/techniques");
 const checkedVideos = new Set<string>();
+const recordedVideoIds = new Set<string>();
 for (const file of readdirSync(techDir).filter((f) => f.endsWith(".json")).sort()) {
   const t = techniqueSchema.parse(JSON.parse(readFileSync(join(techDir, file), "utf8")));
   for (const v of t.videos) {
+    recordedVideoIds.add(v.youtubeId);
     const key = `${v.youtubeId}|${v.title}|${v.channel}`;
     if (checkedVideos.has(key)) continue;
     checkedVideos.add(key);
@@ -120,6 +150,12 @@ for (const [url, pages] of external) {
     fail(`external link ${url} (on ${pages[0]}) still has a template placeholder`);
     continue;
   }
+  // Watch links point at videos already confirmed via oEmbed above; YouTube rate-limits bulk page fetches.
+  const watch = /^https:\/\/www\.youtube\.com\/watch\?v=([\w-]+)$/.exec(url);
+  if (watch && recordedVideoIds.has(watch[1])) {
+    ok(`external ${url} (video confirmed by oEmbed)`);
+    continue;
+  }
   let res: Response | null = null;
   try {
     for (let attempt = 0; attempt < 2 && !res; attempt++) {
@@ -130,8 +166,11 @@ for (const [url, pages] of external) {
       }
     }
     if (!res) fail(`external link ${url} (on ${pages[0]}): network error`);
-    else if (res.status >= 400) fail(`external link ${url} (on ${pages[0]}): HTTP ${res.status}`);
-    else ok(`external ${url} → ${res.status}`);
+    else if (res.status >= 400) {
+      const curl = res.status === 403 || res.status === 429 ? curlStatus(url) : null;
+      if (curl !== null && curl < 400) ok(`external ${url} → ${curl} (via curl)`);
+      else fail(`external link ${url} (on ${pages[0]}): HTTP ${res.status}`);
+    } else ok(`external ${url} → ${res.status}`);
   } catch (e) {
     fail(`external link ${url}: ${(e as Error).message}`);
   }

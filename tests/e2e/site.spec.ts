@@ -212,6 +212,97 @@ test.describe("desktop", () => {
     expect(errors).toEqual([]);
     await ctx.close();
   });
+
+  test("text-only technique: no fake 3D, safety and steps render in full", async ({ page }) => {
+    const errors = watchErrors(page);
+    await page.goto("techniques/triangle-choke/");
+    await expect(page).toHaveTitle("Triangle Choke — steps, key details and safety | BJJuke");
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Triangle Choke");
+    await expect(page.locator("canvas")).toHaveCount(0);
+    await expect(page.locator("[data-plate]")).toHaveCount(0);
+    await expect(page.locator(".plate--textonly")).toBeVisible();
+    await expect(page.locator(".plate--textonly")).toContainText("Text and video only");
+    await expect(page.locator(".plate--textonly")).not.toContainText("Loading 3D");
+    // safety heading names what it attacks, and token colours keep their word labels
+    await expect(page.locator("#safety-title")).toContainText("Triangle choke attacks");
+    await expect(page.locator(".safety .injury-list li").first()).toBeVisible();
+    await expect(page.locator(".safety .who").first()).toBeVisible();
+    // every step is written, none claims a 3D frame
+    await expect(page.locator("[data-step]")).toHaveCount(5);
+    await expect(page.locator("[data-step-jump]")).toHaveCount(0);
+    await expect(page.locator(".frame-static")).toHaveCount(0);
+    await expect(page.getByText("There is no 3D plate for this technique yet")).toBeVisible();
+    // pictures/videos still load only on demand
+    await expect(page.locator("iframe")).toHaveCount(0);
+    await expect(page.locator("[data-youtube]")).toHaveCount(3);
+    expect(errors).toEqual([]);
+  });
+
+  test("library: search, filters, URL state and direct links", async ({ page }) => {
+    const errors = watchErrors(page);
+    await page.goto("library/");
+    await expect(page).toHaveTitle(/Technique library/);
+    const rows = page.locator("[data-lib-row]");
+    await expect(rows).toHaveCount(20);
+    await expect(page.locator("[data-library-count]")).toHaveText("Showing all 20 sheets");
+
+    // text search on the prebuilt index
+    await page.locator("#lib-q").fill("triangle");
+    await expect(page.locator("[data-library-count]")).toHaveText("Showing 1 of 20 sheets");
+    await expect(page.locator("[data-lib-row]:visible")).toHaveCount(1);
+    await expect(page.locator("[data-lib-row]:visible")).toContainText("Triangle Choke");
+    await expect(page).toHaveURL(/q=triangle/);
+
+    // clear search, filter by category
+    await page.locator("#lib-q").fill("");
+    await expect(page.locator("[data-library-count]")).toHaveText("Showing all 20 sheets");
+    await page.locator('select[name="category"]').selectOption("sweep");
+    await expect(page.locator("[data-library-count]")).toHaveText(/Showing [1-9]\d* of 20 sheets/);
+    const sweepCount = await page.locator("[data-lib-row]:visible").count();
+    expect(sweepCount).toBeLessThan(20);
+    expect(await page.locator("[data-lib-row]:visible .lib-row__meta").allTextContents()).toEqual(
+      Array.from({ length: sweepCount }, () => expect.stringContaining("Sweep")),
+    );
+
+    // combine with gi and 3D filters, then reset
+    await page.locator('select[name="gi"]').selectOption("gi");
+    await page.locator('input[name="threeD"]').check();
+    await expect(page.locator("[data-library-empty]")).toBeVisible();
+    await expect(page.locator("[data-library-count]")).toHaveText(/Showing 0 of 20 sheets/);
+    await page.getByRole("button", { name: /clear filters/i }).click();
+    await expect(page.locator("[data-library-count]")).toHaveText("Showing all 20 sheets");
+    await expect(page.locator('select[name="category"]')).toHaveValue("");
+
+    // direct URL with query pre-fills and filters; 3D-only filter finds the armbar
+    await page.goto("library/?q=kimura");
+    await expect(page.locator("#lib-q")).toHaveValue("kimura");
+    await expect(page.locator("[data-lib-row]:visible")).toHaveCount(1);
+    await expect(page.locator("[data-lib-row]:visible")).toContainText("Kimura");
+    await page.goto("library/?threeD=1");
+    await expect(page.locator('input[name="threeD"]')).toBeChecked();
+    await expect(page.locator("[data-library-count]")).toHaveText("Showing 1 of 20 sheets");
+    await expect(page.locator("[data-lib-row]:visible")).toContainText("Armbar from Closed Guard");
+    expect(errors).toEqual([]);
+  });
+
+  test("start here: intro, safety and working roadmap links", async ({ page }) => {
+    const errors = watchErrors(page);
+    await page.goto("start-here/");
+    await expect(page).toHaveTitle(/Start here/);
+    await expect(page.getByRole("heading", { level: 1 })).toContainText("Start here");
+    await expect(page.locator(".safety")).toBeVisible();
+    await expect(page.locator("#tap-title")).toContainText("tap early");
+    await expect(page.getByRole("link", { name: "Technique library" }).first()).toBeVisible();
+    const roadmapTargets = await page.locator('.doc a[href*="/techniques/"]').evaluateAll((els) => [...new Set(els.map((el) => el.getAttribute("href")))]);
+    expect(roadmapTargets).toHaveLength(20);
+    await page.locator('a[href*="/techniques/triangle-choke/"]').first().click();
+    await expect(page).toHaveURL(/techniques\/triangle-choke\/$/);
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Triangle Choke");
+    // header nav is present and works
+    await page.getByRole("navigation", { name: "Main" }).getByRole("link", { name: "Library" }).click();
+    await expect(page).toHaveURL(/library\/$/);
+    expect(errors).toEqual([]);
+  });
 });
 
 test.describe("phone", () => {
@@ -269,6 +360,56 @@ test.describe("phone", () => {
     const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
     expect(overflow).toBeLessThanOrEqual(0);
     await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+    // header stays on one row with both nav links and the theme toggle reachable
+    const nav = page.getByRole("navigation", { name: "Main" });
+    await expect(nav.getByRole("link", { name: "Start here" })).toBeVisible();
+    await expect(nav.getByRole("link", { name: "Library" })).toBeVisible();
+    const themeBox = await page.locator("[data-theme-toggle]").boundingBox();
+    expect(themeBox!.x + themeBox!.width).toBeLessThanOrEqual(390);
+    expect(themeBox!.height).toBeGreaterThanOrEqual(43.5);
     expect(errors).toEqual([]);
   });
+
+  for (const path of ["library/", "start-here/", "techniques/triangle-choke/"]) {
+    test(`phone: ${path} fits and keeps controls tappable`, async ({ page }) => {
+      const errors = watchErrors(page);
+      await page.goto(path);
+      const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+      expect(overflow).toBeLessThanOrEqual(0);
+      await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+      if (path === "library/") {
+        await expect(page.locator("[data-lib-row]:visible")).toHaveCount(20);
+        await page.locator("#lib-q").fill("sweep");
+        await expect(page.locator("[data-library-count]")).toHaveText(/Showing [1-9]\d* of 20 sheets/);
+        const small = await page.evaluate(() => {
+          const bad: string[] = [];
+          for (const el of document.querySelectorAll<HTMLElement>(".libfilters select, .libfilters label.filt--check, .libfilters button, .searchform input, .searchform button")) {
+            const r = el.getBoundingClientRect();
+            if (r.width === 0 || r.height === 0) continue;
+            if (r.height < 43.5) bad.push(`${el.tagName}.${el.className}: ${Math.round(r.height)}`);
+          }
+          return bad;
+        });
+        expect(small).toEqual([]);
+      }
+      if (path === "techniques/triangle-choke/") {
+        await expect(page.locator(".plate--textonly")).toBeVisible();
+        await expect(page.locator(".safety")).toBeVisible();
+        const small = await page.evaluate(() => {
+          const bad: string[] = [];
+          for (const el of document.querySelectorAll<HTMLElement>(".plate button, .plate a, .video__facade")) {
+            const r = el.getBoundingClientRect();
+            if (r.width === 0 || r.height === 0) continue;
+            if (r.height < 43.5) bad.push(`${el.tagName}.${el.className}: ${Math.round(r.height)}`);
+          }
+          return bad;
+        });
+        expect(small).toEqual([]);
+      }
+      if (path === "start-here/") {
+        await expect(page.locator(".safety")).toBeVisible();
+      }
+      expect(errors).toEqual([]);
+    });
+  }
 });

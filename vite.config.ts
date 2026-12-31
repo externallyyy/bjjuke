@@ -10,6 +10,10 @@ const root = import.meta.dirname;
 const input: Record<string, string> = {};
 const home = resolve(root, "index.html");
 if (existsSync(home)) input.home = home;
+for (const name of ["start-here", "library"]) {
+  const file = resolve(root, name, "index.html");
+  if (existsSync(file)) input[name] = file;
+}
 const techniquesDir = resolve(root, "techniques");
 if (existsSync(techniquesDir)) {
   for (const slug of readdirSync(techniquesDir)) {

@@ -4,13 +4,14 @@
 //   index.html, techniques/<slug>/index.html, public/sitemap.xml, public/robots.txt
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { techniqueSchema, type Technique } from "../data/schema.ts";
+import { BELTS, CATEGORIES, techniqueSchema, type Technique } from "../data/schema.ts";
 import { escapeHtml, renderText, youtubeWatchUrl } from "../src/lib/text.ts";
+import { searchTextFor, type SearchItem } from "../src/lib/search.ts";
 
 const root = new URL("..", import.meta.url).pathname;
 const base = (process.env.BASE_PATH ?? "/bjjuke/").replace(/\/?$/, "/");
 const SITE = "https://externallyyy.github.io/bjjuke/";
-const updated = "2026-12-26";
+const updated = "2026-12-29";
 
 interface Frame3d {
   id: string;
@@ -97,7 +98,11 @@ function header(): string {
       <span class="brand__name">BJJuke</span>
       <span class="brand__tag">Free BJJ reference</span>
     </a>
-    <button class="themebtn" type="button" data-theme-toggle aria-pressed="false">
+    <nav class="topnav" aria-label="Main">
+      <a href="${base}start-here/">Start here</a>
+      <a href="${base}library/">Library</a>
+    </nav>
+    <button class="themebtn" type="button" data-theme-toggle aria-pressed="false" aria-label="Toggle dark theme">
       <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
       <span>Dark theme</span>
     </button>
@@ -233,9 +238,12 @@ function techniquePage(t: Technique): string {
   const unsyncedNums = t.steps.map((s, i) => (s.frame === null ? i + 1 : null)).filter((n): n is number => n !== null);
   const writtenOnly = unsyncedNums.length <= 1 ? unsyncedNums.map((n) => `Step ${n}`).join("") : `Steps ${unsyncedNums.slice(0, -1).join(", ")} and ${unsyncedNums.at(-1)}`;
 
-  const plate = `<section class="plate" data-plate data-slug="${t.slug}" data-you="${data?.you ?? 1}" data-src="${base}data/3d/${t.slug}.json" aria-labelledby="tech-title">
-  <div class="plate__grid">
-    <header class="plate__intro">
+  const safetyHeading = t.attack
+    ? `Safety: ${escapeHtml(t.attack.name)} attacks ${escapeHtml(joinThe(t.attack.targets))}`
+    : "Safety: read before you drill";
+  const draftLead = data ? "public GrappleMap motion data and the videos" : "the reference videos";
+
+  const intro = `<header class="plate__intro">
       <p class="plate__crumb"><span>${escapeHtml(t.categoryLabel)}</span> · starting in ${escapeHtml(t.startingPosition.name)}</p>
       <h1 id="tech-title">${escapeHtml(t.title)}</h1>
       <ul class="plate__meta" aria-label="Technique facts">
@@ -243,8 +251,13 @@ function techniquePage(t: Technique): string {
         <li>${escapeHtml(t.gi === "both" ? "Gi or no-gi" : t.gi === "gi" ? "Gi" : "No-gi")}</li>
       </ul>
       <p class="plate__review"><span class="review-dot" aria-hidden="true"></span>Not yet coach-reviewed · draft</p>
-    </header>
-    ${stageAndControls({ variant: "technique", base, data: data!, title: t.title, poster: true, scrubMax: data?.last ?? 0, stepFrames: synced.map((s) => s.frame as number), steps: t.steps })}
+    </header>`;
+
+  const plate = data
+    ? `<section class="plate" data-plate data-slug="${t.slug}" data-you="${data.you}" data-src="${base}data/3d/${t.slug}.json" aria-labelledby="tech-title">
+  <div class="plate__grid">
+    ${intro}
+    ${stageAndControls({ variant: "technique", base, data, title: t.title, poster: true, scrubMax: data.last, stepFrames: synced.map((s) => s.frame as number), steps: t.steps })}
     <div class="plate__now">
       <div class="now" data-cap-main>
         <p class="now__label">Now showing</p>
@@ -288,14 +301,31 @@ function techniquePage(t: Technique): string {
   </div>
   <script type="application/json" data-plate-steps>${plateStepsJson(t.steps)}</script>
   <p class="sr-only" data-plate-status role="status" aria-live="polite"></p>
+</section>`
+    : `<section class="plate plate--textonly" aria-labelledby="tech-title">
+  <div class="plate__grid">
+    ${intro}
+    <aside class="plate__note" aria-label="No 3D for this technique">
+      <p class="plate__aside-title">Text and video only — no 3D yet</p>
+      <p>GrappleMap has no checked motion clip for ${escapeHtml(t.title)} yet, so this sheet has no 3D plate. The numbered steps, key details, mistakes, defences and videos below cover it.</p>
+    </aside>
+    <aside class="plate__prov" aria-label="Data provenance">
+      <dl>
+        <div><dt>Motion</dt><dd>No matched GrappleMap clip · text and video only</dd></div>
+        <div><dt>Checked</dt><dd>${escapeHtml(t.updated)}</dd></div>
+      </dl>
+    </aside>
+  </div>
 </section>`;
 
   const steps = t.steps
     .map((s, i) => {
       const frame = s.frame;
-      const action = frame !== null
-        ? `<button class="frame-btn" type="button" data-step-jump data-frame="${frame}" aria-label="Show step ${i + 1}: ${frameLabel(frame, data?.last ?? frame)} on the plate">${ICON_WATCH}<span>${frameLabel(frame, data?.last ?? frame)}</span></button>`
-        : `<span class="frame-static">Not in the 3D data — written step</span>`;
+      const action = !data
+        ? ""
+        : frame !== null
+          ? `<button class="frame-btn" type="button" data-step-jump data-frame="${frame}" aria-label="Show step ${i + 1}: ${frameLabel(frame, data.last)} on the plate">${ICON_WATCH}<span>${frameLabel(frame, data.last)}</span></button>`
+          : `<span class="frame-static">Not in the 3D data — written step</span>`;
       return `<li class="step${frame === null ? " step--unframed" : ""}" data-step="${i}" data-frame="${frame ?? ""}" id="step-${i + 1}">
         <span class="step__num" aria-hidden="true">${i + 1}</span>
         <div class="step__body">
@@ -358,26 +388,34 @@ ${plate}
 <article class="sheet">
   <aside class="draft" aria-label="Review status">
     <p class="draft__flag"><span class="draft__dot" aria-hidden="true"></span>Draft · not yet coach-reviewed</p>
-    <p>This sheet was built from public GrappleMap motion data and the videos listed below. A qualified coach has not checked the text yet. Where this page and your coach disagree, your coach is the authority.</p>
+    <p>This sheet was built from ${draftLead} listed below. A qualified coach has not checked the text yet. Where this page and your coach disagree, your coach is the authority.</p>
   </aside>
 
-  <section class="safety" aria-labelledby="safety-title">
+  ${
+    t.safety
+      ? `<section class="safety" aria-labelledby="safety-title">
     <div class="safety__head">
       <span class="safety__bang" aria-hidden="true">!</span>
-      <h2 id="safety-title">Safety: this locks the elbow</h2>
+      <h2 id="safety-title">${safetyHeading}</h2>
     </div>
     <dl class="safety__facts">
-      <div><dt>What it attacks</dt><dd>${escapeHtml(t.safety!.attacks)}</dd></div>
-      <div><dt>What it can injure</dt><dd><ul class="injury-list">${t.safety!.canInjure.map((x) => `<li>${escapeHtml(x)}</li>`).join("")}</ul></dd></div>
-      <div><dt>Tap</dt><dd>${escapeHtml(t.safety!.tap)}</dd></div>
-      <div><dt>Release</dt><dd>${escapeHtml(t.safety!.release)}</dd></div>
+      <div><dt>What it attacks</dt><dd>${renderText(t.safety.attacks)}</dd></div>
+      <div><dt>What it can injure</dt><dd><ul class="injury-list">${t.safety.canInjure.map((x) => `<li>${renderText(x)}</li>`).join("")}</ul></dd></div>
+      <div><dt>Tap</dt><dd>${renderText(t.safety.tap)}</dd></div>
+      <div><dt>Release</dt><dd>${renderText(t.safety.release)}</dd></div>
     </dl>
-  </section>
+  </section>`
+      : ""
+  }
 
   <section class="block" id="steps" aria-labelledby="steps-title">
     <header class="block__head">
       <h2 id="steps-title">Steps</h2>
-      <p class="block__sub">Steps with a frame button play on the 3D plate above. ${writtenOnly ? `${writtenOnly} ${unsynced === 1 ? "is" : "are"} written only — the motion data stops before ${unsynced === 1 ? "it" : "them"}.` : ""}</p>
+      <p class="block__sub">${
+        data
+          ? `Steps with a frame button play on the 3D plate above. ${writtenOnly ? `${writtenOnly} ${unsynced === 1 ? "is" : "are"} written only — the motion data stops before ${unsynced === 1 ? "it" : "them"}.` : ""}`
+          : "Every step is written out. There is no 3D plate for this technique yet."
+      }</p>
     </header>
     <ol class="steps">
       ${steps}
@@ -435,8 +473,12 @@ ${plate}
   <section class="block block--credits" aria-labelledby="credits-title">
     <h2 id="credits-title">Sources &amp; credits</h2>
     <ul class="credits">
-      <li><span>Motion</span><p>${escapeHtml(t.credits.motion)}. The transition is stored as “${escapeHtml(data?.source.transition ?? "...")}” (unnamed) from “${escapeHtml(data?.source.from ?? "")}” to “${escapeHtml(data?.source.to ?? "")}”.</p></li>
-      <li><span>Viewer</span><p>${escapeHtml(t.credits.viewer)}. Changes: palette, per-figure colours, tension colour.</p></li>
+      ${
+        data
+          ? `<li><span>Motion</span><p>${escapeHtml(t.credits.motion)}. The transition is stored as “${escapeHtml(data.source.transition)}” from “${escapeHtml(data.source.from ?? "")}” to “${escapeHtml(data.source.to ?? "")}”.</p></li>`
+          : `<li><span>Motion</span><p>${escapeHtml(t.credits.motion)}.</p></li>`
+      }
+      <li><span>Viewer</span><p>${escapeHtml(t.credits.viewer)}.${data ? " Changes: palette, per-figure colours, tension colour." : ""}</p></li>
       <li><span>Videos</span><p>Owned by their channels and embedded from YouTube only after a click. Titles and channels checked ${escapeHtml(checked)}.</p></li>
       <li><span>Fonts</span><p>Bricolage Grotesque and Instrument Sans, SIL Open Font License 1.1 (licence texts ship at <code>licenses/</code>).</p></li>
     </ul>
@@ -446,22 +488,29 @@ ${plate}
 </main>`;
 
   return page({
-    title: `${t.title} — steps, 3D and safety | BJJuke`,
+    title: data ? `${t.title} — steps, 3D and safety | BJJuke` : `${t.title} — steps, key details and safety | BJJuke`,
     description: t.summary,
     canonical: url,
-    image: og,
-    imageAlt: `${t.title} on the BJJuke 3D plate: amber figure is you, cobalt is your partner`,
+    image: data ? og : undefined,
+    imageAlt: data ? `${t.title} on the BJJuke 3D plate: amber figure is you, cobalt is your partner` : undefined,
     scripts: ["/src/technique.ts"],
     bodyClass: "page-technique",
     body,
   });
 }
 
+/** "the elbow joint" / "the shoulder joint and the rotator cuff" / "a, b and c" */
+function joinThe(targets: string[]): string {
+  const parts = targets.map((x) => `the ${x.charAt(0).toLowerCase()}${x.slice(1)}`);
+  if (parts.length === 1) return parts[0];
+  return `${parts.slice(0, -1).join(", ")} and ${parts.at(-1)}`;
+}
+
 // ---------------------------------------------------------------- home page
 
 function homePage(): string {
-  const t = techniques[0];
-  const data = frame3d(t.slug);
+  const t = bySlug.get("armbar-from-closed-guard")!;
+  const data = frame3d(t.slug)!;
   const og = existsSync(join(root, "public/og/home.jpg")) ? `${SITE}og/home.jpg` : undefined;
 
   const plate = `<div class="plate plate--hero" data-plate data-slug="${t.slug}" data-you="${data?.you ?? 1}" data-src="${base}data/3d/${t.slug}.json" role="region" aria-label="Live 3D plate: ${escapeHtml(t.title)}">
@@ -475,11 +524,17 @@ function homePage(): string {
     <div class="hero__copy">
       <p class="hero__line">BJJuke · free Brazilian Jiu-Jitsu reference</p>
       <h1>See the move before you read the steps.</h1>
-      <p class="hero__lede">A real 3D armbar from public GrappleMap motion data, with the steps, mistakes and safety written beside it. No account, no ads, no made-up motion.</p>
+      <p class="hero__lede">A real 3D armbar from public GrappleMap motion data, plus 19 more fundamentals written out with checked videos, mistakes and safety. No account, no ads, no made-up motion.</p>
       <p class="hero__cta">
         <a class="btn btn--power" href="${base}techniques/${t.slug}/">Open the armbar sheet</a>
+        <a class="btn btn--text" href="${base}start-here/">Start here</a>
         <a class="btn btn--text" href="#honest">How this stays honest</a>
       </p>
+      <form class="searchform" action="${base}library/" method="get" role="search">
+        <label class="sr-only" for="hero-q">Search the technique library</label>
+        <input id="hero-q" name="q" type="search" placeholder="Search techniques: triangle, mount, sweep…" autocomplete="off">
+        <button class="btn btn--power" type="submit">Search</button>
+      </form>
       <p class="hero__legend"><i class="dot dot--you" aria-hidden="true"></i>Amber is you. <i class="dot dot--partner" aria-hidden="true"></i>Cobalt is your partner. The words stay with the colours.</p>
     </div>
     <div class="hero__plate">
@@ -523,21 +578,17 @@ function homePage(): string {
           return `<li class="live-row">
         <a class="live-row__name" href="${base}techniques/${x.slug}/">${escapeHtml(x.title)}</a>
         <span class="live-row__meta">${escapeHtml(x.startingPosition.name)} · ${escapeHtml(cap(x.level.belt))} belt · ${d ? `3D covers ${x.steps.filter((s) => s.frame !== null).length} steps, ` : ""}${x.steps.filter((s) => s.frame === null).length} written steps · ${x.videos.length} videos</span>
-        <span class="live-row__tags"><span class="tag tag--draft">Not yet coach-reviewed</span></span>
+        <span class="live-row__tags">${d ? `<span class="tag tag--3d">Real 3D setup</span>` : `<span class="tag">Text + video</span>`}<span class="tag tag--draft">Not yet coach-reviewed</span></span>
       </li>`;
         })
         .join("\n      ")}
     </ul>
   </div>
   <div class="homeblock__drafting">
-    <h2>Being drafted next</h2>
-    <p>Same format, same rules. These are planned, not written — they are listed so you can see where the reference is going.</p>
-    <ul class="drafting-list">
-      <li>Triangle choke from closed guard</li>
-      <li>Omoplata from closed guard</li>
-      <li>Armbar from mount</li>
-      <li>Hip bump sweep</li>
-    </ul>
+    <h2>New to BJJ?</h2>
+    <p>Start with the basics before you drill a single move: how a roll works, belts, etiquette, hygiene, tapping, what to bring, choosing a gym and a first-three-months plan.</p>
+    <p><a class="homeblock__link" href="${base}start-here/">Start here: your first months in BJJ</a></p>
+    <p>Want to look something up? <a class="homeblock__link" href="${base}library/">Search and filter all 20 sheets in the library</a>.</p>
   </div>
 </section>
 </main>`;
@@ -555,6 +606,286 @@ function homePage(): string {
   });
 }
 
+// ---------------------------------------------------------------- library page
+
+const giLabel = (gi: Technique["gi"]) => (gi === "both" ? "Gi or no-gi" : gi === "gi" ? "Gi" : "No-gi");
+
+function searchIndex(): SearchItem[] {
+  return techniques.map((t) => ({
+    slug: t.slug,
+    title: t.title,
+    summary: t.summary,
+    category: t.category,
+    categoryLabel: t.categoryLabel,
+    startingPosition: t.startingPosition,
+    gi: t.gi,
+    level: t.level,
+    has3d: Boolean(frame3d(t.slug)),
+    text: searchTextFor(t),
+  }));
+}
+
+function libraryPage(): string {
+  const cats = CATEGORIES.filter((c) => techniques.some((t) => t.category === c));
+  const catLabel = (c: string) => techniques.find((t) => t.category === c)?.categoryLabel ?? c;
+  const positions = [...new Map(techniques.map((t) => [t.startingPosition.slug, t.startingPosition.name])).entries()].sort((a, b) =>
+    a[1].localeCompare(b[1]),
+  );
+  const belts = BELTS.filter((b) => techniques.some((t) => t.level.belt === b));
+  const opt = (v: string, label: string) => `<option value="${escapeHtml(v)}">${escapeHtml(label)}</option>`;
+
+  const rows = techniques
+    .map((t) => {
+      const d = frame3d(t.slug);
+      return `<li class="lib-row" data-lib-row="${t.slug}">
+        <div class="lib-row__body">
+          <a class="lib-row__name" href="${base}techniques/${t.slug}/">${escapeHtml(t.title)}</a>
+          <p class="lib-row__meta">${escapeHtml(t.categoryLabel)} · ${escapeHtml(t.startingPosition.name)} · ${escapeHtml(cap(t.level.belt))} belt · ${escapeHtml(giLabel(t.gi))}</p>
+          <p class="lib-row__summary">${escapeHtml(t.summary)}</p>
+        </div>
+        <div class="lib-row__tags">
+          ${d ? `<span class="tag tag--3d">Real 3D setup</span>` : `<span class="tag">Text + video</span>`}
+          <span class="tag tag--draft">Not yet coach-reviewed</span>
+        </div>
+      </li>`;
+    })
+    .join("\n      ");
+
+  const body = `<main id="main" class="page page--library">
+<section class="pagehead">
+  <div class="pagehead__inner">
+    <p class="hero__line">BJJuke · Technique library</p>
+    <h1>Technique library</h1>
+    <p class="pagehead__lede">Search 20 draft sheets by name, position or detail, or filter by category, starting position, gi/no-gi, level and whether the sheet has real 3D motion. One sheet has 3D; the rest are text and checked video.</p>
+    <div class="searchform">
+      <label class="sr-only" for="lib-q">Search the technique library</label>
+      <input id="lib-q" name="q" type="search" form="library-filters" data-library-q placeholder="Search: triangle, mount, sweep…" autocomplete="off">
+      <button class="btn btn--power" type="submit" form="library-filters">Search</button>
+    </div>
+  </div>
+</section>
+<div class="weave" aria-hidden="true"></div>
+<div class="libbody">
+  <form class="libfilters" id="library-filters" data-library-form data-index-url="${base}data/search-index.json" action="${base}library/" method="get" role="search" aria-label="Search and filter techniques">
+    <label class="filt"><span>Category</span><select name="category">${opt("", "All categories")}${cats.map((c) => opt(c, catLabel(c))).join("")}</select></label>
+    <label class="filt"><span>Starting position</span><select name="position">${opt("", "Any position")}${positions.map(([slug, name]) => opt(slug, name)).join("")}</select></label>
+    <label class="filt"><span>Style</span><select name="gi">${opt("", "Gi or no-gi")}${opt("gi", "Can train in gi")}${opt("nogi", "Can train no-gi")}</select></label>
+    <label class="filt"><span>Level</span><select name="level">${opt("", "Any level")}${belts.map((b) => opt(b, `${cap(b)} belt`)).join("")}</select></label>
+    <label class="filt filt--check"><input type="checkbox" name="threeD" value="1"><span>Has 3D motion</span></label>
+    <button class="btn libfilters__reset" type="reset">Clear filters</button>
+  </form>
+  <p class="libcount" data-library-count role="status" aria-live="polite">Showing all ${techniques.length} sheets</p>
+  <ul class="liblist" data-library-list>
+      ${rows}
+  </ul>
+  <div class="lib-empty" data-library-empty hidden>
+    <p class="lib-empty__title">No sheet matches that yet.</p>
+    <p>Try fewer words or clear a filter. There are ${techniques.length} sheets here so far.</p>
+  </div>
+</div>
+</main>`;
+
+  return page({
+    title: "Technique library — search and filter 20 BJJ techniques | BJJuke",
+    description: `Search and filter BJJuke’s ${techniques.length} draft BJJ technique sheets by name, position, gi or no-gi, belt level and real 3D motion. Videos checked, nothing invented.`,
+    canonical: `${SITE}library/`,
+    scripts: ["/src/library.ts"],
+    bodyClass: "page-library",
+    body,
+  });
+}
+
+// ---------------------------------------------------------------- start here page
+
+function docLink(slug: string, label?: string): string {
+  const t = bySlug.get(slug);
+  if (!t) return escapeHtml(label ?? slug);
+  return `<a href="${base}techniques/${slug}/">${escapeHtml(label ?? t.title)}</a>`;
+}
+
+function startHerePage(): string {
+  const body = `<main id="main" class="page page--doc">
+<section class="pagehead">
+  <div class="pagehead__inner">
+    <p class="hero__line">BJJuke · Start here</p>
+    <h1>Start here: your first months in Brazilian Jiu-Jitsu</h1>
+    <p class="pagehead__lede">What BJJ is, how a roll works, what to bring and how to stay safe — a plain-English on-ramp before your first class.</p>
+  </div>
+</section>
+<div class="weave" aria-hidden="true"></div>
+<article class="sheet">
+  <aside class="draft" aria-label="Review status">
+    <p class="draft__flag"><span class="draft__dot" aria-hidden="true"></span>General introduction · not yet coach-reviewed</p>
+    <p>This page is plain beginner guidance, not a substitute for a qualified instructor. Your gym’s rules and your coach come first. It is also not medical advice.</p>
+  </aside>
+
+  <section class="block doc" aria-labelledby="what-title">
+    <header class="block__head"><h2 id="what-title">What is Brazilian Jiu-Jitsu?</h2></header>
+    <p>Brazilian Jiu-Jitsu (BJJ) is a grappling martial art. In training and competition the aim is to control your partner, take them to the mat, hold a dominant position or make them submit — using leverage, grips, body position and timing rather than punches or kicks.</p>
+    <p>Submissions are joint locks (such as an armbar or a shoulder lock) and chokes. You signal defeat by tapping, and the round stops. Most classes mix technique drilling with sparring, which BJJ calls rolling.</p>
+    <p>You do not need to be strong, fast or flexible to start. BJJ is built so a smaller, weaker person can defend against a bigger one, which is why technique and position matter more than muscle.</p>
+  </section>
+
+  <section class="block doc" aria-labelledby="history-title">
+    <header class="block__head"><h2 id="history-title">A short history</h2></header>
+    <p>Jiu-Jitsu in Brazil grew out of judo. Mitsuyo Maeda, a Japanese judo teacher, travelled to Brazil in the early twentieth century; Carlos Gracie learned from him, and Carlos, his brother Hélio and their students developed a style that emphasised ground fighting and submissions.</p>
+    <p>The Gracie family opened academies in Rio de Janeiro, and from the 1990s BJJ spread worldwide, helped by early mixed martial arts events. Today it is practised with and without the gi, and IBJJF and ADCC are among the best-known competition circuits. For fuller histories and biographies, see <a href="https://en.wikipedia.org/wiki/Brazilian_jiu-jitsu" rel="noopener">Wikipedia’s overview</a> and <a href="https://www.bjjheroes.com/" rel="noopener">BJJ Heroes</a>.</p>
+  </section>
+
+  <section class="block doc" aria-labelledby="gi-title">
+    <header class="block__head"><h2 id="gi-title">Gi or no-gi?</h2></header>
+    <ul>
+      <li><strong>Gi:</strong> a thick cotton jacket and trousers tied with a belt. You can grip the collar, sleeves and trousers, so the game is slower and grips matter a lot. Ask your gym whether beginners need a gi and which colour.</li>
+      <li><strong>No-gi:</strong> a rashguard and shorts or spats. There are no collars or sleeves to hold, grips slip more easily, and the pace is often faster.</li>
+      <li>Many gyms teach both. Most techniques work in either; collar chokes and some guards are gi-only. Every sheet on BJJuke is labelled Gi, No-gi or Gi or no-gi.</li>
+    </ul>
+  </section>
+
+  <section class="block doc" aria-labelledby="roll-title">
+    <header class="block__head"><h2 id="roll-title">How a round works</h2></header>
+    <p>Before rolling, partners usually shake hands or bump fists. One person starts in a position — both kneeling, one standing, or one playing guard — and the round runs for a few minutes. You try to pass your partner’s legs, pin them or submit them; they try the same to you.</p>
+    <p>When someone taps, the round stops: release immediately and reset from a fresh position. Rolling is practice, not a fight. Agree the intensity before you start, do not crank submissions or slam your partner, and sit out when you are tired or hurt.</p>
+  </section>
+
+  <section class="block doc" aria-labelledby="positions-title">
+    <header class="block__head"><h2 id="positions-title">Positions, points and rules</h2></header>
+    <p>Coaches often think about positions in a rough order. It is a guide, not a law — positions have trade-offs, and one sweep can flip the order in a second.</p>
+    <ul>
+      <li><strong>Back control</strong> — chest to your partner’s back, often with your legs hooked in. Usually considered the strongest position.</li>
+      <li><strong>Mount</strong> — sitting on top of your partner’s torso with your knees around them.</li>
+      <li><strong>Side control</strong> — chest across your partner, past their legs.</li>
+      <li><strong>Guards</strong> — you are on your back or seated with your legs between you and your partner: closed guard, open guard, half guard, butterfly guard.</li>
+      <li><strong>Under side control or mount</strong> — the positions you most need to escape.</li>
+    </ul>
+    <p>In IBJJF competition, points are awarded for takedowns, sweeps, guard passes, knee-on-belly, mount and back control, with advantages and penalties for other actions. The exact values — and which submissions or grips are legal at your belt and age — change with the ruleset. Check the current official rulebooks rather than a video or memory: <a href="https://ibjjf.com/books-videos" rel="noopener">IBJJF rulebooks</a> and <a href="https://adcombat.com/adcc-rules-regulations/" rel="noopener">ADCC rules and regulations</a> (links checked 2026-12-29).</p>
+  </section>
+
+  <section class="block doc" aria-labelledby="belts-title">
+    <header class="block__head"><h2 id="belts-title">Belts, stripes and progress</h2></header>
+    <p>Adults usually wear one of five belts: white, blue, purple, brown and black. Children and teenagers have additional belt colours. Stripes are strips of tape or cloth added to a belt to mark progress between promotions, and how many you get and how often differs from gym to gym.</p>
+    <p>Promotion schedules vary between coaches and gyms. The IBJJF rulebook sets minimum ages and time-in-grade for its own rankings, but your coach decides when you are promoted in your gym. Treat the level on each BJJuke sheet as a rough “good place to start”, not a requirement.</p>
+  </section>
+
+  <section class="block doc" aria-labelledby="etiquette-title">
+    <header class="block__head"><h2 id="etiquette-title">Mat etiquette</h2></header>
+    <ul>
+      <li>Arrive clean, with trimmed nails. No jewellery, watches or piercings.</li>
+      <li>No shoes on the mat; wear flip-flops off it.</li>
+      <li>Meet your partner and agree the intensity before you start. A handshake or fist bump starts most rolls.</li>
+      <li>If you have not seen a technique before, ask before drilling it.</li>
+      <li>Tap early, and release the moment your partner taps.</li>
+      <li>Tell your coach and partner about injuries before you train.</li>
+      <li>Keep coaching positive, and do not teach unless you are asked.</li>
+    </ul>
+  </section>
+
+  <section class="block doc" aria-labelledby="hygiene-title">
+    <header class="block__head"><h2 id="hygiene-title">Hygiene and skin</h2></header>
+    <ul>
+      <li>Wash your gi, belt, rashguard and shorts after every class and let them dry completely.</li>
+      <li>Shower as soon as you can after training, and keep cuts covered.</li>
+      <li>Check your skin for ringworm, boils or sores. Stay off the mats until a doctor or coach clears you — skin infections spread fast in a gym.</li>
+      <li>Wear flip-flops off the mats, keep your gear clean and bring a towel. If a skin problem does not settle, see a doctor.</li>
+    </ul>
+  </section>
+
+  <div class="weave weave--in" aria-hidden="true"></div>
+
+  <section class="safety" aria-labelledby="tap-title">
+    <div class="safety__head">
+      <span class="safety__bang" aria-hidden="true">!</span>
+      <h2 id="tap-title">Safety: tap early and release at once</h2>
+    </div>
+    <ul class="safety__list">
+      <li><strong>Tap with your hand or your voice.</strong> Tap your partner or the mat, or say “tap” clearly if your hands are trapped.</li>
+      <li><strong>Release immediately.</strong> When your partner taps or says tap, let go at once and give them space.</li>
+      <li><strong>Joint locks hurt before they injure.</strong> Tap when the lock is tight and you have lost the position, not when it starts to hurt. <strong>Chokes can be quick:</strong> a blood choke can make you light-headed or put you to sleep within seconds, with little pain warning. Tap early, and if a partner goes out, release, let them wake with space and stop the round.</li>
+      <li><strong>Start slowly.</strong> New people should do controlled positional sparring before hard rounds. No neck cranks or slams while you are learning.</li>
+      <li><strong>Say something about injuries.</strong> Tell your coach and partner about old or new problems before you roll.</li>
+    </ul>
+  </section>
+
+  <section class="block doc" aria-labelledby="bring-title">
+    <header class="block__head"><h2 id="bring-title">Your first class: what to bring</h2></header>
+    <ul>
+      <li>Comfortable athletic clothes if you do not have a gi yet. Ask the gym first — many keep a loaner gi for beginners.</li>
+      <li>Water, a towel, flip-flops, a hair tie and a clean change of clothes. A mouthguard is optional but useful once you start sparring.</li>
+      <li>Arrive 10–15 minutes early, tell the coach it is your first class, and mention any injuries.</li>
+      <li>Expect a warm-up, technique, drilling and maybe some light positional rounds. You can watch or sit out at any point.</li>
+    </ul>
+  </section>
+
+  <section class="block doc" aria-labelledby="gym-title">
+    <header class="block__head"><h2 id="gym-title">Choosing a gym</h2></header>
+    <ul>
+      <li>Visit two or three gyms and ask for a trial class. Watch how the coach treats the least experienced people in the room.</li>
+      <li>Look for a beginners’ class, clean mats and clear safety rules.</li>
+      <li>Ask what a beginner’s first month looks like, and who teaches the beginner classes.</li>
+      <li>Get pricing, contracts, cancellation and any uniform requirements in writing.</li>
+      <li>Ask whether the gym is competition-focused; competing is optional, not a requirement for training.</li>
+      <li>Trust the atmosphere. You should feel safe asking questions and sitting out a round.</li>
+    </ul>
+  </section>
+
+  <section class="block doc" aria-labelledby="months-title">
+    <header class="block__head">
+      <h2 id="months-title">Your first three months</h2>
+      <p class="block__sub">A suggestion, not a race. Your coach’s curriculum comes first. Take these sheets to class and check them with your instructor.</p>
+    </header>
+    <h3>Weeks 1–2: learn the room</h3>
+    <ul>
+      <li>Learn how to tap, how to start a roll and the basic positions: closed guard, mount, side control and back control.</li>
+      <li>Practise shrimping and bridging, and the first two escapes: ${docLink("bridge-and-roll-escape")} and ${docLink("elbow-knee-escape")}.</li>
+      <li>Watch the ${docLink("armbar-from-closed-guard", "armbar from closed guard")} sheet to get used to the format; hunting submissions comes later.</li>
+    </ul>
+    <h3>Weeks 3–4: escapes come first</h3>
+    <ul>
+      <li>Add ${docLink("side-control-escape")} and keep drilling the two mount escapes.</li>
+      <li>Start your first sweeps: ${docLink("hip-bump-sweep")} and ${docLink("scissor-sweep")}.</li>
+      <li>Use light positional rounds: start under mount and try to escape, then swap.</li>
+    </ul>
+    <h3>Month 2: connect guard, attacks and passes</h3>
+    <ul>
+      <li>Closed guard: ${docLink("triangle-choke")}, ${docLink("kimura")}, ${docLink("omoplata")} and ${docLink("guillotine-choke")}.</li>
+      <li>More sweeps: ${docLink("pendulum-sweep")} and ${docLink("butterfly-sweep")}.</li>
+      <li>Your first passes: ${docLink("toreando-pass")} and ${docLink("knee-cut-pass")}.</li>
+    </ul>
+    <h3>Month 3: link the pieces</h3>
+    <ul>
+      <li>Standing: ${docLink("double-leg-takedown")}, ${docLink("single-leg-takedown")} and ${docLink("arm-drag")}.</li>
+      <li>From mount: ${docLink("armbar-from-mount")} and ${docLink("americana")}.</li>
+      <li>Leave ${docLink("straight-ankle-lock")} to a coach’s supervision — leg locks need careful instruction and control.</li>
+      <li>Start rounds from the positions you like least. Escaping is progress too.</li>
+    </ul>
+  </section>
+
+  <section class="block doc" aria-labelledby="next-title">
+    <header class="block__head"><h2 id="next-title">Where to go next</h2></header>
+    <p>Browse all ${techniques.length} written sheets in the <a href="${base}library/">technique library</a>, or start with the one that has real 3D motion: ${docLink("armbar-from-closed-guard")}. Every technique sheet is a draft that a qualified coach has not yet reviewed — use it as a study aid and check it on the mat.</p>
+  </section>
+
+  <section class="block block--credits" aria-labelledby="start-sources-title">
+    <h2 id="start-sources-title">Sources</h2>
+    <ul class="credits">
+      <li><span>Overview</span><p><a href="https://en.wikipedia.org/wiki/Brazilian_jiu-jitsu" rel="noopener">Wikipedia: Brazilian jiu-jitsu</a> · <a href="https://www.bjjheroes.com/" rel="noopener">BJJ Heroes</a></p></li>
+      <li><span>Rules</span><p><a href="https://ibjjf.com/books-videos" rel="noopener">IBJJF rulebooks</a> · <a href="https://adcombat.com/adcc-rules-regulations/" rel="noopener">ADCC rules and regulations</a>. Links checked 2026-12-29.</p></li>
+    </ul>
+    <p class="credits__review">General introduction · <strong>not coach-reviewed</strong> · updated ${updated}</p>
+  </section>
+</article>
+</main>`;
+
+  return page({
+    title: "Start here — Brazilian Jiu-Jitsu basics for your first months | BJJuke",
+    description:
+      "New to Brazilian Jiu-Jitsu? What BJJ is, how a roll works, gi vs no-gi, belts, etiquette, hygiene, tapping safely, choosing a gym, what to bring and a first three months plan.",
+    canonical: `${SITE}start-here/`,
+    scripts: [],
+    bodyClass: "page-doc",
+    body,
+  });
+}
+
 // ---------------------------------------------------------------- utils + write
 
 function cap(s: string): string {
@@ -563,6 +894,14 @@ function cap(s: string): string {
 
 mkdirSync(join(root, "public"), { recursive: true });
 writeFileSync(join(root, "index.html"), homePage());
+for (const pageDir of [
+  ["start-here", startHerePage()],
+  ["library", libraryPage()],
+] as const) {
+  mkdirSync(join(root, pageDir[0]), { recursive: true });
+  writeFileSync(join(root, pageDir[0], "index.html"), pageDir[1]);
+}
+writeFileSync(join(root, "public/data/search-index.json"), JSON.stringify(searchIndex()));
 for (const t of techniques) {
   const dir = join(root, "techniques", t.slug);
   mkdirSync(dir, { recursive: true });
@@ -571,6 +910,8 @@ for (const t of techniques) {
 
 const urls = [
   `  <url><loc>${SITE}</loc><lastmod>${updated}</lastmod><priority>1.0</priority></url>`,
+  `  <url><loc>${SITE}start-here/</loc><lastmod>${updated}</lastmod><priority>0.9</priority></url>`,
+  `  <url><loc>${SITE}library/</loc><lastmod>${updated}</lastmod><priority>0.9</priority></url>`,
   ...techniques.map((t) => `  <url><loc>${SITE}techniques/${t.slug}/</loc><lastmod>${t.updated}</lastmod><priority>0.8</priority></url>`),
 ].join("\n");
 writeFileSync(
@@ -578,4 +919,6 @@ writeFileSync(
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`,
 );
 writeFileSync(join(root, "public/robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\n`);
-console.log(`Pages: index.html, ${techniques.map((t) => `techniques/${t.slug}/index.html`).join(", ")} (+ sitemap.xml, robots.txt)`);
+console.log(
+  `Pages: index.html, start-here/index.html, library/index.html, ${techniques.map((t) => `techniques/${t.slug}/index.html`).join(", ")} (+ sitemap.xml, robots.txt, search-index.json)`,
+);

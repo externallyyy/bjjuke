@@ -131,3 +131,57 @@ per technique (plus index/sitemap) instead of bjj3d's single 4.47 MB `graph.json
   hold at 90+.
 - CI e2e on GitHub's software-GL runner needed a 150 s per-test timeout (one transport test hit
   60 s there while passing locally); local full e2e is 8 passed in ~58 s.
+
+## Phase 2 decisions (2026-12-29)
+
+- **20 fundamentals, one with 3D:** the existing `armbar-from-closed-guard` plus 19 new records
+  (triangle-choke, omoplata, kimura, americana, guillotine-choke, straight-ankle-lock,
+  armbar-from-mount, scissor-sweep, hip-bump-sweep, pendulum-sweep, butterfly-sweep,
+  toreando-pass, knee-cut-pass, bridge-and-roll-escape, elbow-knee-escape, side-control-escape,
+  double-leg-takedown, single-leg-takedown, arm-drag). All 19 are text + video only, steps
+  `frame: null`, `reviewed: false`, updated `2026-12-29`. No compression of safety fields: each
+  of the 19 carries a safety block (what it attacks / can injure / tap / release) even when it is
+  not a submission. Every video title/channel was fetched through YouTube oEmbed before writing.
+- **Text-only technique sheet:** when `frame3d(slug)` is null there is no `[data-plate]`, no
+  canvas, no frame buttons and no steps JSON. The dark header plate says plainly "Text and video
+  only — no 3D yet"; steps say "Every step is written out." Title pattern is `… — steps, key
+  details and safety | BJJuke` (3D pages keep `… — steps, 3D and safety`). The page still shows
+  the safety block (heading names what it attacks), the review note, and the org/video credits.
+- **Safety wording:** safety strings may use `{you}`/`{partner}` and now render through
+  `renderText`, so the colour chips always keep their word labels. Headings are generated from
+  `attack.name` and `attack.targets` (e.g. "Safety: Triangle choke attacks the carotid arteries
+  and the neck"); records without an attack get "Safety: read before you drill".
+- **Start here:** `/start-here/` covers every SPEC §5 item 2 topic and cites only links checked
+  on 2026-12-29: Wikipedia (BJJ overview), BJJ Heroes, IBJJF rulebooks
+  (`https://ibjjf.com/books-videos`) and ADCC rules (`https://adcombat.com/adcc-rules-regulations/`).
+  Point values and legality are described qualitatively and the reader is sent to the official
+  rulebooks — no numbers were invented. The page is not coach-reviewed either (`General
+  introduction · not coach-reviewed · updated 2026-12-29`).
+- **Library and search:** `/library/` is server-rendered (20 rows, filters work only with JS
+  enhancement; without JS all 20 rows stay visible). Filters: category, starting position,
+  gi/no-gi, level, has 3D; `gi`/`nogi` match a `both` record because it can be trained that way.
+  The index is built at page-build time to `public/data/search-index.json` (title, summary,
+  category, position, gi, belt, 3D flag, plus a normalised word bag of steps/details/attack
+  targets) and fetched lazily on first interaction. Query tokens are prefix-matched on whole
+  words; filters/query sync to the URL (`?q=&category=&position=&gi=&level=&threeD=1`) and
+  direct URLs prefill controls. If the index fetch fails the page says search is unavailable and
+  keeps all rows visible (no console error).
+- **Navigation:** header has a compact `Main` nav (Start here, Library) on home, technique and
+  static pages; on narrow phones the theme button drops its visible label (keeps `aria-label`)
+  and the brand tag hides so one row fits at 390px. Home hero search submits GET to
+  `/library/?q=…`. Home "New to BJJ?" block replaced the static "Being drafted next" list; the
+  "On the sheet now" list now shows all 20 sheets with "Real 3D setup" / "Text + video" and
+  "Not yet coach-reviewed" tags. Catalog copy says 20 sheets rather than a catalog total.
+- **Link checks:** `scripts/check-links.ts` now sends a browser-like user agent and falls back
+  to `curl` when Node fetch gets 403/429 (Cloudflare rejects Node's TLS fingerprint on
+  bjjheroes.com and adcombat.com). YouTube watch links are not re-fetched (YouTube rate-limits
+  bulk page GETs with 429); each video is still verified through oEmbed, and watch links to
+  video IDs not present in the records are still fetched. Two records had drifted oEmbed titles
+  and were corrected (armbar-from-mount `DrCp_RLXpG8`, single-leg-takedown `4HBVdF5AXc0`).
+- **Build:** `vite.config.ts` input now includes `start-here/index.html` and
+  `library/index.html` in addition to home and every `techniques/<slug>/index.html`. The home
+  hero explicitly picks `armbar-from-closed-guard` (alphabetical first is now `americana`).
+- **Unit + e2e tests:** `tests/unit/search.test.ts` covers normalizeText/tokenize, prefix
+  matching, every filter dimension and `searchTextFor`. Playwright adds a desktop text-only
+  technique check, library search/filter/URL/reset check, start-here check, and phone no-overflow
+  checks for library, start-here and text-only technique.
