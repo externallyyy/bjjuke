@@ -48,17 +48,17 @@ The core catalog follows `docs/SPEC.md` §5. A dash means the item has no techni
 
 | Item | Text | Videos | 3D | Reviewed |
 | --- | --- | --- | --- | --- |
-| Rear naked choke | — | — | — | — |
+| Rear naked choke | yes | 3 | — | draft |
 | Guillotine | yes | 3 | — | draft |
-| Arm-in guillotine | — | — | — | — |
-| High-elbow guillotine | — | — | — | — |
-| Triangle | yes | 3 | — | draft |
-| Arm triangle | — | — | — | — |
-| D'Arce | — | — | — | — |
-| Anaconda | — | — | — | — |
-| North-south choke | — | — | — | — |
-| Ezekiel | — | — | — | — |
-| Cross collar choke | — | — | — | — |
+| Arm-in guillotine | yes | 3 | — | draft |
+| High-elbow guillotine | yes | 3 | — | draft |
+| Triangle | yes | 3 | setup only | draft |
+| Arm triangle | yes | 3 | — | draft |
+| D'Arce | yes | 3 | — | draft |
+| Anaconda | yes | 3 | — | draft |
+| North-south choke | yes | 3 | — | draft |
+| Ezekiel | yes | 3 | — | draft |
+| Cross collar choke | yes | 3 | — | draft |
 | Bow and arrow | — | — | — | — |
 | Baseball bat choke | — | — | — | — |
 | Loop choke | — | — | — | — |
@@ -100,8 +100,8 @@ The core catalog follows `docs/SPEC.md` §5. A dash means the item has no techni
 | --- | --- | --- | --- | --- |
 | Scissor sweep | yes | 3 | — | draft |
 | Hip bump sweep | yes | 3 | — | draft |
-| Pendulum sweep | yes | 3 | — | draft |
-| Butterfly sweep | yes | 3 | — | draft |
+| Pendulum sweep | yes | 3 | setup only | draft |
+| Butterfly sweep | yes | 3 | setup only | draft |
 | Tripod sweep | — | — | — | — |
 | Sickle sweep | — | — | — | — |
 | Elevator sweep | — | — | — | — |
@@ -114,7 +114,7 @@ The core catalog follows `docs/SPEC.md` §5. A dash means the item has no techni
 | Item | Text | Videos | 3D | Reviewed |
 | --- | --- | --- | --- | --- |
 | Toreando pass | yes | 3 | — | draft |
-| Knee cut pass | yes | 3 | — | draft |
+| Knee cut pass | yes | 3 | setup only | draft |
 | Over-under pass | — | — | — | — |
 | Double under pass | — | — | — | — |
 | Stack pass | — | — | — | — |
@@ -133,7 +133,7 @@ The core catalog follows `docs/SPEC.md` §5. A dash means the item has no techni
 | Back escape | — | — | — | — |
 | Knee on belly escape | — | — | — | — |
 | Turtle escape | — | — | — | — |
-| A defence for each major submission | 8/8 submissions | — | partial | — |
+| A defence for each major submission | 17/17 submissions | — | partial | — |
 
 ## Takedowns and guard pulls
 
@@ -156,9 +156,9 @@ The core catalog follows `docs/SPEC.md` §5. A dash means the item has no techni
 | Measure | Count | Share |
 | --- | --- | --- |
 | Core catalog items | 99 | 100% |
-| With a technique record | 20 | 20% |
-| With verified videos | 20 | 20% |
-| With real 3D (full or setup only) | 1 | 1% |
+| With a technique record | 29 | 29% |
+| With verified videos | 29 | 29% |
+| With real 3D (full or setup only) | 5 | 5% |
 | Coach-reviewed | 0 | 0% |
 
-All 20 shipped technique record(s) are `reviewed: false` until a coach reviews them.
+All 29 shipped technique record(s) are `reviewed: false` until a coach reviews them.

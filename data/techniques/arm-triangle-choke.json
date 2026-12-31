@@ -1,0 +1,153 @@
+{
+  "slug": "arm-triangle-choke",
+  "title": "Arm Triangle Choke",
+  "summary": "How to finish the arm triangle from side control: trapping the arm across the neck, locking the grip, the bite and the hip switch, with safety notes and mistakes.",
+  "category": "submission",
+  "categoryLabel": "Submission",
+  "startingPosition": {
+    "slug": "side-control",
+    "name": "Side control"
+  },
+  "gi": "both",
+  "level": {
+    "belt": "white",
+    "label": "Fundamental"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "attack": {
+    "name": "Arm triangle",
+    "targets": [
+      "Carotid arteries",
+      "Neck"
+    ],
+    "mechanism": "Blood choke: {partner}'s own shoulder and your arm close both sides of the neck"
+  },
+  "safety": {
+    "attacks": "The sides of the neck. {partner}'s own shoulder presses one carotid while your arm and forearm close the other; the choke comes from the squeeze, not from crushing the throat.",
+    "canInjure": [
+      "Carotid arteries",
+      "Neck muscles",
+      "Trapped shoulder if the arm is cranked",
+      "Neck vertebrae if the head is twisted"
+    ],
+    "tap": "Tap early — with your hand or your voice — once the arm is trapped across the neck and the grip locks. A blood choke can bring on light-headedness within seconds.",
+    "release": "Release at once when {partner} taps or says tap. Open the figure-four, move your shoulder off their neck and let them sit up slowly."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Trap the arm across the neck",
+      "text": "From side control, push {partner}'s near arm across their neck so their own shoulder presses one side. Keep your chest low on them and your hips heavy."
+    },
+    {
+      "frame": null,
+      "title": "Lock the figure-four",
+      "text": "Thread your near arm under their neck and lock your hands in a figure-four or gable grip on the far side. Your arm closes the other side of the neck while their shoulder closes the first."
+    },
+    {
+      "frame": null,
+      "title": "Step the legs and drop your weight",
+      "text": "Walk your legs around toward {partner}'s head to square your hips over their chest. Keep your head low beside theirs so they cannot turn into you."
+    },
+    {
+      "frame": null,
+      "title": "Bite down and squeeze",
+      "text": "Bring your forehead toward your locked hands so your forearm bone presses behind the neck. Squeeze slowly and steadily; the tap usually comes quickly."
+    },
+    {
+      "frame": null,
+      "title": "Release on the tap",
+      "text": "When {partner} taps, open the grip at once and move off their neck. If {you} are caught, tap early — the choke can come on fast."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Their shoulder is half the choke",
+      "text": "The arm triangle only works when {partner}'s near arm is pushed across their own neck before you lock your hands. Their shoulder blocks one carotid and your arm blocks the other."
+    },
+    {
+      "title": "The bite: head and hands close together",
+      "text": "Bring your forehead down toward your hands to shorten the circle around the neck. The bite tightens the choke; do not push your head into their face."
+    },
+    {
+      "title": "Hips down, not sprawled high",
+      "text": "Keep your hips low and your chest on {partner} so they cannot turn or bridge. Walking your legs around while low squares your weight on the choke."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Locking before the arm is across the neck",
+      "fix": "Push the near arm across the neck first, then thread your arm under the neck and lock. Without the arm trapped, there is no choke."
+    },
+    {
+      "mistake": "Sitting up too high",
+      "fix": "Stay low with your shoulder on their chest and your head beside theirs. Sitting high lets {partner} turn into you and escape."
+    },
+    {
+      "mistake": "Squeezing with arms alone",
+      "fix": "Use your body weight and the bite. The arms just keep the circle closed while your weight drives down through the shoulder."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Keep the near elbow tight to the ribs",
+      "text": "Do not let {partner} push your arm across your own neck. Keep your elbow tucked to your ribs and your hand near your belt."
+    },
+    {
+      "title": "Turn into them before the grip locks",
+      "text": "Bridge and turn onto your side toward {partner} as soon as they thread their arm under your neck. Square shoulders make the choke loose."
+    },
+    {
+      "title": "Walk your feet to the mat",
+      "text": "If they step around to the far side, walk your hips away and turn into the space they leave behind."
+    }
+  ],
+  "related": [
+    {
+      "name": "Triangle Choke",
+      "slug": "triangle-choke",
+      "note": "Uses the legs to close the circle instead of the arms."
+    },
+    {
+      "name": "North-South Choke",
+      "slug": "north-south-choke",
+      "note": "A similar arm-under-neck choke finished from the north-south position."
+    },
+    {
+      "name": "Armbar from Side Control",
+      "slug": "armbar-from-side-control",
+      "note": "When they straighten the trapped arm, attack the elbow instead."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "XMN6eFY0u-g",
+      "title": "How To Do The PERFECT Arm Triangle... It's All In The Bite | BJJ Technique",
+      "channel": "Jordan Teaches Jiujitsu",
+      "focus": "Finish detail",
+      "note": "Jordan Teaches Jiujitsu explains the bite and how to close the arm triangle.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "52NZhOpA2YE",
+      "title": "7 Ways to Finish Arm Triangle Chokes Like a Black Belt in BJJ",
+      "channel": "Chewjitsu",
+      "focus": "Troubleshooting",
+      "note": "Chewjitsu shows seven ways to finish the arm triangle.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "qIliKQiN2K8",
+      "title": "The Tightest BJJ Arm Triangle by Neil Melanson",
+      "channel": "Bernardo Faria BJJ Fanatics",
+      "focus": "Long lesson",
+      "note": "Neil Melanson teaches his tightest arm triangle on BJJ Fanatics.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

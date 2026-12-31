@@ -1,0 +1,153 @@
+{
+  "slug": "cross-collar-choke",
+  "title": "Cross Collar Choke",
+  "summary": "How to finish the cross collar choke from mount: taking both collar grips, closing the elbows and using chest weight, with tap-out safety and common mistakes.",
+  "category": "submission",
+  "categoryLabel": "Submission",
+  "startingPosition": {
+    "slug": "mount",
+    "name": "Mount"
+  },
+  "gi": "gi",
+  "level": {
+    "belt": "white",
+    "label": "Fundamental"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "attack": {
+    "name": "Cross collar choke",
+    "targets": [
+      "Carotid arteries",
+      "Neck"
+    ],
+    "mechanism": "Blood choke: the crossed collars tighten around both sides of the neck while your forearms close them"
+  },
+  "safety": {
+    "attacks": "The sides of the neck. Both collars cross behind the neck and your forearms close them on the carotid arteries. Keep the pressure on the sides, not on the windpipe.",
+    "canInjure": [
+      "Carotid arteries",
+      "Neck muscles",
+      "Trachea if the collars press the throat",
+      "Fingers if a grip slips"
+    ],
+    "tap": "Tap early — with your hand or your voice — once both collar grips are set and the elbows close. It is a blood choke and can come on quickly.",
+    "release": "Release at once when {partner} taps or says tap. Open your hands from the collars and move your forearms away so they can breathe."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Open the collar and take the first grip",
+      "text": "From mount, slide your hand palm up along one side of {partner}'s neck and grip the collar deep near the back of the neck. Keep your thumb inside the collar."
+    },
+    {
+      "frame": null,
+      "title": "Feed the second grip",
+      "text": "Bring the other hand palm up along the other side of the neck and grip the collar near the other side. The collars cross at the front, and each hand sits beside the neck rather than in front of the throat."
+    },
+    {
+      "frame": null,
+      "title": "Keep your chest low and elbows tight",
+      "text": "Lower your chest onto {partner} and pull both elbows toward your ribs. Your knees stay tight so they cannot bridge and turn you off."
+    },
+    {
+      "frame": null,
+      "title": "Pull the elbows back and down",
+      "text": "Pull your elbows toward your ribs and lean your chest weight onto them. The forearms and collars close both sides of the neck; squeeze slowly."
+    },
+    {
+      "frame": null,
+      "title": "Release on the tap",
+      "text": "When {partner} taps, let go of the collars and lift your forearms away at once. If {you} are caught, tap early — the blood choke comes fast."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Palm up, thumb inside the collar",
+      "text": "Slide each hand palm up along the side of the neck and grip deep. A shallow grip slips and lets {partner} pull your hand away."
+    },
+    {
+      "title": "Elbows close, forearms on the sides of the neck",
+      "text": "Your elbows pull toward your ribs while the forearms close on the sides of the neck. If the wrists cross, the choke is loose; the collars should cross."
+    },
+    {
+      "title": "Chest low on the mount",
+      "text": "Keep your chest heavy on {partner} and your head to one side. The mount weight keeps them from posturing or rolling you."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Crossing the wrists instead of the collars",
+      "fix": "Each hand grips its own collar and the collars cross behind the neck. Crossed wrists just clamp the throat and do not choke cleanly."
+    },
+    {
+      "mistake": "Staying high on the mount",
+      "fix": "Stay low and tight. Sitting up gives {partner} room to bridge, turn and pull the collars out of your hands."
+    },
+    {
+      "mistake": "Squeezing with the arms only",
+      "fix": "Use your chest and elbows. Pull the elbows back toward your ribs and let your weight drive the forearms closed."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Keep the collar grips shallow and hand-fight",
+      "text": "Grab the wrists as soon as the hands go to the collar and peel them away. Do not let them sink a deep grip on both sides."
+    },
+    {
+      "title": "Tuck the chin and posture",
+      "text": "Tuck your chin, keep your elbows tight to your ribs and sit up to posture whenever there is space."
+    },
+    {
+      "title": "Bridge and turn to your side",
+      "text": "If both grips are set, bridge and turn to your side toward their leg. Turning takes the neck off the line of the squeeze."
+    }
+  ],
+  "related": [
+    {
+      "name": "Bow and Arrow Choke",
+      "slug": "bow-and-arrow-choke",
+      "note": "The same collars, finished from the back."
+    },
+    {
+      "name": "Ezekiel Choke",
+      "slug": "ezekiel-choke",
+      "note": "Another sleeve-and-forearm blood choke from mount."
+    },
+    {
+      "name": "Rear Naked Choke",
+      "slug": "rear-naked-choke",
+      "note": "The no-gi version of a two-sided neck squeeze."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "8wLWTw8G0c0",
+      "title": "ROGER GRACIE Shows How To Do the Perfect Cross Choke From Mount",
+      "channel": "Bernardo Faria BJJ Fanatics",
+      "focus": "Long lesson",
+      "note": "Roger Gracie teaches the cross collar choke from mount on BJJ Fanatics.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "WXFIycNajOw",
+      "title": "How to Actually Finish the Cross Choke from Mount",
+      "channel": "Stephan Kesting",
+      "focus": "Finish detail",
+      "note": "Stephan Kesting shows how to actually finish the cross choke from mount.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "TYCX2nLCdag",
+      "title": "Cross Collar Choke for White Belts (Fix these BIG Mistakes)",
+      "channel": "Chewjitsu",
+      "focus": "Troubleshooting",
+      "note": "Chewjitsu fixes the big mistakes white belts make with the cross collar choke.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

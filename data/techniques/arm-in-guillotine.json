@@ -1,0 +1,153 @@
+{
+  "slug": "arm-in-guillotine",
+  "title": "Arm-in Guillotine",
+  "summary": "How to finish the arm-in guillotine from closed guard: trapping the arm, closing the guard and squeezing, with safety notes and common mistakes.",
+  "category": "submission",
+  "categoryLabel": "Submission",
+  "startingPosition": {
+    "slug": "closed-guard",
+    "name": "Closed guard"
+  },
+  "gi": "both",
+  "level": {
+    "belt": "white",
+    "label": "Fundamental"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "attack": {
+    "name": "Arm-in guillotine",
+    "targets": [
+      "Carotid arteries",
+      "Neck"
+    ],
+    "mechanism": "Blood choke: the forearm closes one side of the neck while the trapped arm and shoulder close the other"
+  },
+  "safety": {
+    "attacks": "The sides of the neck and one of {partner}'s arms. The trapped arm and shoulder block one side of the neck while your forearm closes the other.",
+    "canInjure": [
+      "Carotid arteries",
+      "Neck muscles",
+      "Trapped shoulder or elbow if the arm is twisted",
+      "Neck vertebrae if the neck is cranked"
+    ],
+    "tap": "Tap early — with your hand or your voice — as soon as the neck is wrapped and the squeeze tightens. Blood chokes can make you light-headed quickly, with little pain warning.",
+    "release": "Release at once when {partner} taps or says tap. Open your guard, loosen the hand behind the head and slide the choking arm out slowly."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Shoot the neck and trap the arm",
+      "text": "{you} sit in closed guard and pull {partner}'s head down toward your chest. Slide your choking forearm around their neck while your other hand and guard keep their near arm trapped against their body."
+    },
+    {
+      "frame": null,
+      "title": "Fix the elbow under the arm",
+      "text": "Bring your choking elbow tight to your ribs. The trapped arm sits beside their own neck, so their shoulder blocks one side and your forearm closes the other. Lock the hand behind their head or onto your own wrist."
+    },
+    {
+      "frame": null,
+      "title": "Close the guard and round the back",
+      "text": "Wrap your legs around {partner}'s back and pull your heels toward your hips. Curl your shoulders forward so the neck sits deep against the forearm, with their trapped arm still inside."
+    },
+    {
+      "frame": null,
+      "title": "Squeeze it like a pincer",
+      "text": "Squeeze with biceps and forearm together while closing your guard and curling your chest over their head. The pressure should build steadily; the closed guard keeps the shoulder pinned against the neck."
+    },
+    {
+      "frame": null,
+      "title": "Release on the tap",
+      "text": "When {partner} taps or says tap, open your guard and gently loosen the grip. If {you} are caught, tap early — the blood choke arrives fast."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Trap the arm, not just the head",
+      "text": "The arm-in version works because {partner}'s shoulder presses one side of the neck. Keep their near arm inside your guard and trap it with your free hand; if it slips out, the choke gets loose."
+    },
+    {
+      "title": "Chin strap, elbow tight",
+      "text": "The elbow of your choking arm stays tucked to your ribs, not flared out. Your hand can grip behind their head or your own wrist so the forearm stays in the gap beside their neck."
+    },
+    {
+      "title": "Closed guard finishes it",
+      "text": "Closing the guard pulls their trapped shoulder into their neck and stops them posturing. If you need room to adjust, sit up slightly, then close the guard again before squeezing."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Only wrapping the head",
+      "fix": "Thread the arm so it traps {partner}'s arm against their body, then close your guard around both. Without the arm inside, the choke has no second side."
+    },
+    {
+      "mistake": "Elbow flaring away from the ribs",
+      "fix": "Tuck the elbow tight to your ribs and squeeze with the whole arm plus your guard. A wide elbow turns the choke into a loose headlock."
+    },
+    {
+      "mistake": "Opening the guard to hunt for the finish",
+      "fix": "Keep the guard closed to hold the trapped arm and shoulder in place. Use the legs to squeeze the shoulder toward the neck rather than letting go."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Posture and pull the elbow first",
+      "text": "Before the guard closes, stack your weight forward, tuck your chin and pull the choking elbow down with both hands. Sit up to make space."
+    },
+    {
+      "title": "Free the trapped arm",
+      "text": "Keep your trapped elbow tight to your ribs and rotate your arm toward the mat to slide it out of the guard. Once the arm is free, the choke loses its second side."
+    },
+    {
+      "title": "Stand and stack",
+      "text": "If the guard is open, stand up and stack {partner}'s hips over their shoulders while keeping your head high. Do not stay bent forward in the choke."
+    }
+  ],
+  "related": [
+    {
+      "name": "Guillotine Choke",
+      "slug": "guillotine-choke",
+      "note": "The classic arm-out guillotine from the same position."
+    },
+    {
+      "name": "High-Elbow Guillotine",
+      "slug": "high-elbow-guillotine",
+      "note": "A tighter arm-out variation that uses the elbow high."
+    },
+    {
+      "name": "Triangle Choke",
+      "slug": "triangle-choke",
+      "note": "Another closed-guard blood choke when one arm is isolated."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "pbawATId2RE",
+      "title": "How to Finish the Arm-In Guillotine",
+      "channel": "Brian Glick",
+      "focus": "Finish detail",
+      "note": "Brian Glick fixes the details that make the arm-in guillotine finish.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "iobV7_yLhos",
+      "title": "Arm In Guillotine",
+      "channel": "Absolute MMA St Kilda - Melbourne",
+      "focus": "Full technique",
+      "note": "Absolute MMA's step-by-step arm-in guillotine from closed guard.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "1msQvtfSevk",
+      "title": "How to Do the PERFECT Arm In Guillotine by Brian Glick",
+      "channel": "BJJ Fanatics",
+      "focus": "Long lesson",
+      "note": "Brian Glick's full arm-in guillotine masterclass on BJJ Fanatics.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

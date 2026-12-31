@@ -4,14 +4,24 @@
   "summary": "How to set up and finish the pendulum sweep from closed guard: numbered steps, key details, common mistakes, defences and safety notes.",
   "category": "sweep",
   "categoryLabel": "Sweep",
-  "startingPosition": { "slug": "closed-guard", "name": "Closed guard" },
+  "startingPosition": {
+    "slug": "closed-guard",
+    "name": "Closed guard"
+  },
   "gi": "gi",
-  "level": { "belt": "white", "label": "Fundamental" },
+  "level": {
+    "belt": "white",
+    "label": "Fundamental"
+  },
   "reviewed": false,
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "safety": {
     "attacks": "Nothing is locked; the sweep swings a leg up and rolls your partner over. Your partner can be dropped from a height if the sweep is rushed, and knees can bump heads.",
-    "canInjure": ["Head from a knee or leg swing", "Neck or shoulders if the roll is rushed", "Knees if a leg is trapped"],
+    "canInjure": [
+      "Head from a knee or leg swing",
+      "Neck or shoulders if the roll is rushed",
+      "Knees if a leg is trapped"
+    ],
     "tap": "If your leg or arm gets trapped as they roll, tap early and reset. Do not fight through a bad landing.",
     "release": "When you finish in mount, set your weight down gently and keep your legs clear of your partner's head before you reset."
   },
@@ -32,12 +42,12 @@
       "text": "Bring the opposite leg up to clip the back of their elbow. Now tip your body toward the sleeve side so their arm is pinned and they cannot post on that side."
     },
     {
-      "frame": null,
+      "frame": 0,
       "title": "Swing the leg and roll them over",
       "text": "Swing the leg from behind their back back across to the other side, like a pendulum, while keeping the sleeve arm pinched. Their upper body tips over and lands on their side and back."
     },
     {
-      "frame": null,
+      "frame": 8,
       "title": "Come up into mount",
       "text": "Follow your leg swing, come up on top and settle into mount. Keep the collar grip until you are stable, then release and check your partner."
     }
@@ -85,9 +95,21 @@
     }
   ],
   "related": [
-    { "name": "Scissor Sweep", "slug": "scissor-sweep", "note": "The simpler sweep that shares the same collar-and-sleeve grip." },
-    { "name": "Armbar from Closed Guard", "slug": "armbar-from-closed-guard", "note": "When they post to stop the pendulum, their arm is exposed." },
-    { "name": "Hip Bump Sweep", "slug": "hip-bump-sweep", "note": "A complementary attack when they sit up to stop your closed-guard sweeps." }
+    {
+      "name": "Scissor Sweep",
+      "slug": "scissor-sweep",
+      "note": "The simpler sweep that shares the same collar-and-sleeve grip."
+    },
+    {
+      "name": "Armbar from Closed Guard",
+      "slug": "armbar-from-closed-guard",
+      "note": "When they post to stop the pendulum, their arm is exposed."
+    },
+    {
+      "name": "Hip Bump Sweep",
+      "slug": "hip-bump-sweep",
+      "note": "A complementary attack when they sit up to stop your closed-guard sweeps."
+    }
   ],
   "videos": [
     {
@@ -116,7 +138,7 @@
     }
   ],
   "credits": {
-    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
-    "viewer": "No 3D viewer on this sheet yet — text and video only"
+    "motion": "GrappleMap (public domain, https://github.com/Eelis/GrappleMap) — transition “finish”, line 5594",
+    "viewer": "bjj3d (MIT OR Apache-2.0, https://github.com/matheusmota-dev-br/bjj3d) — vendored and restyled"
   }
 }

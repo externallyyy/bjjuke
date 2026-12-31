@@ -4,19 +4,32 @@
   "summary": "How to set up and finish the triangle choke from closed guard: numbered steps, key details, common mistakes, defences and a clear tap-out safety note.",
   "category": "submission",
   "categoryLabel": "Submission",
-  "startingPosition": { "slug": "closed-guard", "name": "Closed guard" },
+  "startingPosition": {
+    "slug": "closed-guard",
+    "name": "Closed guard"
+  },
   "gi": "both",
-  "level": { "belt": "white", "label": "Fundamental" },
+  "level": {
+    "belt": "white",
+    "label": "Fundamental"
+  },
   "reviewed": false,
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "attack": {
     "name": "Triangle choke",
-    "targets": ["Carotid arteries", "Neck"],
+    "targets": [
+      "Carotid arteries",
+      "Neck"
+    ],
     "mechanism": "Blood choke: one thigh and the opponent's own shoulder squeeze both sides of the neck"
   },
   "safety": {
     "attacks": "The sides of the neck, where the carotid arteries run. The choke is a blood choke: {partner}'s own shoulder presses one side while your thigh presses the other.",
-    "canInjure": ["Carotid arteries", "Neck muscles", "Neck vertebrae if the head is cranked"],
+    "canInjure": [
+      "Carotid arteries",
+      "Neck muscles",
+      "Neck vertebrae if the head is cranked"
+    ],
     "tap": "Tap early — with your hand or your voice — the moment the legs lock around your neck and the pressure comes on. A blood choke can make you light-headed or put you to sleep within seconds, without much pain warning.",
     "release": "Release at once when {partner} taps or says tap. Unlock your ankle, lower your legs slowly and let them sit up before you carry on."
   },
@@ -27,12 +40,12 @@
       "text": "{you} start in closed guard. Grip {partner}'s sleeve or wrist on one side and their collar or the back of the head with the other hand. Pull them forward so their posture breaks and one arm is drawn across the centre line."
     },
     {
-      "frame": null,
+      "frame": 0,
       "title": "Climb the legs and angle off",
       "text": "Open your guard and put one leg over the top of the isolated arm's shoulder — the back of your knee sits on their shoulder, your shin on one side of their neck. Angle your body about 45 degrees off to the side so the leg closes across the neck."
     },
     {
-      "frame": null,
+      "frame": 3,
       "title": "Lock the triangle",
       "text": "Cross your ankles so the foot of the leg on their shoulder tucks behind the knee of the other leg (the classic figure-four). Squeeze your knees together, pinch the leg across their neck to your own chest, and pull their head down with your hands."
     },
@@ -90,9 +103,21 @@
     }
   ],
   "related": [
-    { "name": "Armbar from Closed Guard", "slug": "armbar-from-closed-guard", "note": "Your first attack when your partner posts an arm to stop the triangle." },
-    { "name": "Omoplata", "slug": "omoplata", "note": "If they pull the trapped arm out and turn away, the omoplata is right there." },
-    { "name": "Hip Bump Sweep", "slug": "hip-bump-sweep", "note": "A threat that makes them post a hand, which opens the triangle." }
+    {
+      "name": "Armbar from Closed Guard",
+      "slug": "armbar-from-closed-guard",
+      "note": "Your first attack when your partner posts an arm to stop the triangle."
+    },
+    {
+      "name": "Omoplata",
+      "slug": "omoplata",
+      "note": "If they pull the trapped arm out and turn away, the omoplata is right there."
+    },
+    {
+      "name": "Hip Bump Sweep",
+      "slug": "hip-bump-sweep",
+      "note": "A threat that makes them post a hand, which opens the triangle."
+    }
   ],
   "videos": [
     {
@@ -121,7 +146,7 @@
     }
   ],
   "credits": {
-    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
-    "viewer": "No 3D viewer on this sheet yet — text and video only"
+    "motion": "GrappleMap (public domain, https://github.com/Eelis/GrappleMap) — transition “lock”, line 5336",
+    "viewer": "bjj3d (MIT OR Apache-2.0, https://github.com/matheusmota-dev-br/bjj3d) — vendored and restyled"
   }
 }

@@ -14,6 +14,58 @@
       "checked": "2026-12-26",
       "viewerNote": "GrappleMap stores 7 poses for this move. The 3D stops at the locked position with the elbow still bent — the finish is in the written steps and the videos below.",
       "notes": "Unnamed transition in GrappleMap (its name is '...'), tagged [armbar], moved by the bottom player. 7 stored poses (6 gaps) -> 13 solved frames, keyframes 0-6: closed guard with the opponent at a distance -> arm controlled, hips turned, leg over the head -> arm lock position. Stops with the elbow still bent about 50 degrees: it shows the setup and the locked position, not the finish. View 6 of 7 matches the leg-over-head locked position; the release is only in the written steps."
+    },
+    "triangle-choke": {
+      "grapplemap": {
+        "line": 5336,
+        "transition": "lock",
+        "from": "triangle threat",
+        "to": "locked triangle"
+      },
+      "confidence": "confirmed",
+      "coverage": "partial",
+      "checked": "2026-12-31",
+      "viewerNote": "GrappleMap stores 4 poses for the lock. The 3D starts from the triangle threat and ends at the locked triangle — the setup grips and the squeeze finish are in the written steps and videos below.",
+      "notes": "Viewed in the Phase 0.2 spike (docs/spike/triangle.jpg, docs/DECISIONS.md). Tagged as a choke by submissionKind; moved by the bottom player. 4 stored poses -> 7 solved frames, keyframes 0-3: triangle threat -> legs locked into triangle."
+    },
+    "pendulum-sweep": {
+      "grapplemap": {
+        "line": 5594,
+        "transition": "finish",
+        "from": "halfway pendulum sweep",
+        "to": "mount"
+      },
+      "confidence": "confirmed",
+      "coverage": "partial",
+      "checked": "2026-12-31",
+      "viewerNote": "GrappleMap stores 9 poses for the finish. The 3D starts halfway through the sweep and shows the roll to mount — the grips and the first half are in the written steps and videos below. It is a no-gi motion: collar and sleeve grips are text-only.",
+      "notes": "Viewed in the Phase 0.2 spike (docs/spike/sweep-pendulum.jpg, docs/DECISIONS.md). Tagged [sweep] in GrappleMap, moved by the bottom player. 9 stored poses -> 17 solved frames, keyframes 0-8: halfway pendulum sweep -> mount."
+    },
+    "butterfly-sweep": {
+      "grapplemap": {
+        "line": 7215,
+        "transition": "sweep",
+        "from": "butterflies engaged w/ double unders",
+        "to": "mount w/ double unders"
+      },
+      "confidence": "confirmed",
+      "coverage": "partial",
+      "checked": "2026-12-31",
+      "viewerNote": "GrappleMap stores 9 poses for the sweep. The 3D starts with the butterfly hooks and double unders engaged and finishes on top — the entry and grip details are in the written steps and videos below.",
+      "notes": "Viewed in the Phase 0.2 spike (docs/DECISIONS.md, t#157). Tagged [butterfly_sweep] in GrappleMap, moved by the bottom player. 9 stored poses -> 17 solved frames, keyframes 0-8: butterflies engaged w/ double unders -> mount w/ double unders."
+    },
+    "knee-cut-pass": {
+      "grapplemap": {
+        "line": 13057,
+        "transition": "pass successful",
+        "from": "knee inside pass",
+        "to": "side control elbow level"
+      },
+      "confidence": "confirmed",
+      "coverage": "partial",
+      "checked": "2026-12-31",
+      "viewerNote": "GrappleMap stores 5 poses for the pass. The 3D starts with the knee inside and ends in side control — the grips and setup are in the written steps and videos below.",
+      "notes": "Viewed in the Phase 0.2 spike (docs/spike/pass-knee-slice.jpg, docs/DECISIONS.md, t#407). Tagged [pass_through,knee_slice] in GrappleMap, moved by the top player. 5 stored poses -> 9 solved frames, keyframes 0-4: knee inside pass -> side control elbow level."
     }
   }
 }

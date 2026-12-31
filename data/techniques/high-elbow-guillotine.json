@@ -1,0 +1,153 @@
+{
+  "slug": "high-elbow-guillotine",
+  "title": "High-Elbow Guillotine",
+  "summary": "How to finish the high-elbow guillotine: a shallow grip, elbow to the ceiling and leg drive that make it a clean blood choke, with safety notes and mistakes.",
+  "category": "submission",
+  "categoryLabel": "Submission",
+  "startingPosition": {
+    "slug": "closed-guard",
+    "name": "Closed guard"
+  },
+  "gi": "both",
+  "level": {
+    "belt": "blue",
+    "label": "Intermediate"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "attack": {
+    "name": "High-elbow guillotine",
+    "targets": [
+      "Carotid arteries",
+      "Neck"
+    ],
+    "mechanism": "Blood choke: the forearm blade and upper arm close both sides of the neck with the elbow lifted high"
+  },
+  "safety": {
+    "attacks": "The sides of the neck, where the carotid arteries run. The blade of your forearm closes one side and your upper arm closes the other; the elbow high keeps the pressure on the arteries rather than the throat.",
+    "canInjure": [
+      "Carotid arteries",
+      "Neck muscles",
+      "Trachea if the forearm sits on the throat",
+      "Neck vertebrae if the neck is twisted"
+    ],
+    "tap": "Tap early — with your hand or your voice — as soon as the elbow rises and the grip tightens. The blood choke can come on very fast with little pain warning.",
+    "release": "Release at once when {partner} taps or says tap. Lower the elbow, open the grip and slide the arm out slowly before letting them sit up."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Get front headlock control",
+      "text": "{you} pull {partner}'s head down with a chin strap or collar tie and sit up to an angle. Wrap your choking arm around their neck so the blade of your forearm sits under the chin and your armpit clamps the side of the neck."
+    },
+    {
+      "frame": null,
+      "title": "Keep the grip shallow and the elbow high",
+      "text": "Grip your own wrist or forearm with the other hand at chest height, not deep behind the head. Lift the choking elbow up toward the ceiling so the forearm blade presses one carotid and your upper arm presses the other."
+    },
+    {
+      "frame": null,
+      "title": "Close the guard and angle off",
+      "text": "Wrap your legs around {partner}'s back and put your hips slightly to the side of the trapped neck. Your guard stops their shoulder pulling back while the elbow stays high."
+    },
+    {
+      "frame": null,
+      "title": "Squeeze elbow to the sky and chest to the chin",
+      "text": "Drive the elbow up and pull your shoulder back while closing your guard and crunching your chest toward their head. Both sides of the neck close between forearm and upper arm; do not crank the neck."
+    },
+    {
+      "frame": null,
+      "title": "Release on the tap",
+      "text": "Open your guard and lower the arm immediately when {partner} taps. If {you} are caught, tap early — the blood choke is quick and can be painless."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Shallow beats deep",
+      "text": "Keep the hand at chest height on your own wrist or forearm, not buried behind {partner}'s head. A shallow grip lets the forearm blade sit on the side of the neck and keeps the elbow free to rise."
+    },
+    {
+      "title": "Elbow up, not across",
+      "text": "Lift the elbow toward the ceiling and pull it back toward your own ear. That angle closes the arteries; a low elbow pushes into the throat and makes the choke painful without finishing it."
+    },
+    {
+      "title": "Legs and chest help the squeeze",
+      "text": "Closing the guard and crunching your chest to their head adds pressure. Use the legs to stop the posture and the elbows to finish."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Hand too deep behind the head",
+      "fix": "Stop at your own wrist or forearm at chest height. A deep grip traps your hand and makes it almost impossible to raise the elbow."
+    },
+    {
+      "mistake": "Elbow pointing down",
+      "fix": "Lift the elbow high before squeezing. If the elbow is low and across, the forearm falls onto the windpipe and becomes a neck crank."
+    },
+    {
+      "mistake": "Pulling with the arms only",
+      "fix": "Close your guard, angle your hips and feel the chest close toward the head. The legs keep {partner} from posturing back out of the choke."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Chin strap and posture",
+      "text": "Grab the choking wrist with both hands, tuck your chin and drive your head up toward the ceiling. Keep your elbows close to your chest so the grip cannot tighten."
+    },
+    {
+      "title": "Turn away from the elbow",
+      "text": "If the arm is wrapped, turn your shoulders toward the side away from the elbow and fight to bring your trapped shoulder to the mat."
+    },
+    {
+      "title": "Peel the grip once the guard opens",
+      "text": "If you can open {partner}'s guard and create space, peel the choking hand off your wrist and sit back to break the hold."
+    }
+  ],
+  "related": [
+    {
+      "name": "Guillotine Choke",
+      "slug": "guillotine-choke",
+      "note": "The core front-headlock choke this variation builds on."
+    },
+    {
+      "name": "Arm-in Guillotine",
+      "slug": "arm-in-guillotine",
+      "note": "The version that traps one arm inside the choke."
+    },
+    {
+      "name": "D'Arce Choke",
+      "slug": "darce-choke",
+      "note": "A related front-headlock choke the arm goes through instead of the neck."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "aOW1hon-dDc",
+      "title": "Garry Tonon Teaches His Secret High Elbow Guillotine Detail",
+      "channel": "Bernardo Faria BJJ Fanatics",
+      "focus": "Finish detail",
+      "note": "Garry Tonon teaches his high-elbow guillotine detail.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "XCiRr7TW2bk",
+      "title": "The High Elbow Guillotine by John Danaher",
+      "channel": "Bernardo Faria BJJ Fanatics",
+      "focus": "Long lesson",
+      "note": "John Danaher's full breakdown of the high-elbow guillotine.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "MnYIEEPVj2E",
+      "title": "High Elbow Guillotine - Elisabeth Clay",
+      "channel": "Legacy Jiu Jitsu",
+      "focus": "Variation",
+      "note": "Elisabeth Clay shows her high-elbow guillotine finish.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

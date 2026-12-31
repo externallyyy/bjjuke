@@ -215,16 +215,16 @@ test.describe("desktop", () => {
 
   test("text-only technique: no fake 3D, safety and steps render in full", async ({ page }) => {
     const errors = watchErrors(page);
-    await page.goto("techniques/triangle-choke/");
-    await expect(page).toHaveTitle("Triangle Choke — steps, key details and safety | BJJuke");
-    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Triangle Choke");
+    await page.goto("techniques/omoplata/");
+    await expect(page).toHaveTitle("Omoplata — steps, key details and safety | BJJuke");
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Omoplata");
     await expect(page.locator("canvas")).toHaveCount(0);
     await expect(page.locator("[data-plate]")).toHaveCount(0);
     await expect(page.locator(".plate--textonly")).toBeVisible();
     await expect(page.locator(".plate--textonly")).toContainText("Text and video only");
     await expect(page.locator(".plate--textonly")).not.toContainText("Loading 3D");
     // safety heading names what it attacks, and token colours keep their word labels
-    await expect(page.locator("#safety-title")).toContainText("Triangle choke attacks");
+    await expect(page.locator("#safety-title")).toContainText("Omoplata attacks");
     await expect(page.locator(".safety .injury-list li").first()).toBeVisible();
     await expect(page.locator(".safety .who").first()).toBeVisible();
     // every step is written, none claims a 3D frame
@@ -243,34 +243,42 @@ test.describe("desktop", () => {
     await page.goto("library/");
     await expect(page).toHaveTitle(/Technique library/);
     const rows = page.locator("[data-lib-row]");
-    await expect(rows).toHaveCount(20);
-    await expect(page.locator("[data-library-count]")).toHaveText("Showing all 20 sheets");
+    const total = await rows.count();
+    expect(total).toBeGreaterThanOrEqual(29);
+    await expect(page.locator("[data-library-count]")).toHaveText(`Showing all ${total} sheets`);
 
     // text search on the prebuilt index
     await page.locator("#lib-q").fill("triangle");
-    await expect(page.locator("[data-library-count]")).toHaveText("Showing 1 of 20 sheets");
-    await expect(page.locator("[data-lib-row]:visible")).toHaveCount(1);
-    await expect(page.locator("[data-lib-row]:visible")).toContainText("Triangle Choke");
+    await expect(page.locator("[data-library-count]")).toHaveText(`Showing 2 of ${total} sheets`);
+    await expect(page.locator("[data-lib-row]:visible")).toHaveCount(2);
+    await expect(page.locator("[data-lib-row]:visible").first()).toContainText("Arm Triangle Choke");
+    await expect(page.locator("[data-lib-row]:visible").nth(1)).toContainText("Triangle Choke");
     await expect(page).toHaveURL(/q=triangle/);
 
     // clear search, filter by category
     await page.locator("#lib-q").fill("");
-    await expect(page.locator("[data-library-count]")).toHaveText("Showing all 20 sheets");
+    await expect(page.locator("[data-library-count]")).toHaveText(`Showing all ${total} sheets`);
     await page.locator('select[name="category"]').selectOption("sweep");
-    await expect(page.locator("[data-library-count]")).toHaveText(/Showing [1-9]\d* of 20 sheets/);
+    await expect(page.locator("[data-library-count]")).toHaveText(new RegExp(`Showing [1-9]\\d* of ${total} sheets`));
     const sweepCount = await page.locator("[data-lib-row]:visible").count();
-    expect(sweepCount).toBeLessThan(20);
+    expect(sweepCount).toBeLessThan(total);
     expect(await page.locator("[data-lib-row]:visible .lib-row__meta").allTextContents()).toEqual(
       Array.from({ length: sweepCount }, () => expect.stringContaining("Sweep")),
     );
 
-    // combine with gi and 3D filters, then reset
+    // combine with gi and 3D filters, then add a category with no 3D and reset
     await page.locator('select[name="gi"]').selectOption("gi");
     await page.locator('input[name="threeD"]').check();
+    // gi means "can train in gi" (gi or both), so gi + 3D is pendulum and butterfly sweep
+    await expect(page.locator("[data-library-count]")).toHaveText(new RegExp(`Showing 2 of ${total} sheets`));
+    const gi3d = await page.locator("[data-lib-row]:visible").allTextContents();
+    expect(gi3d.join(" ")).toContain("Pendulum Sweep");
+    expect(gi3d.join(" ")).toContain("Butterfly Sweep");
+    await page.locator('select[name="category"]').selectOption("takedown");
     await expect(page.locator("[data-library-empty]")).toBeVisible();
-    await expect(page.locator("[data-library-count]")).toHaveText(/Showing 0 of 20 sheets/);
+    await expect(page.locator("[data-library-count]")).toHaveText(`Showing 0 of ${total} sheets`);
     await page.getByRole("button", { name: /clear filters/i }).click();
-    await expect(page.locator("[data-library-count]")).toHaveText("Showing all 20 sheets");
+    await expect(page.locator("[data-library-count]")).toHaveText(`Showing all ${total} sheets`);
     await expect(page.locator('select[name="category"]')).toHaveValue("");
 
     // direct URL with query pre-fills and filters; 3D-only filter finds the armbar
@@ -280,8 +288,11 @@ test.describe("desktop", () => {
     await expect(page.locator("[data-lib-row]:visible")).toContainText("Kimura");
     await page.goto("library/?threeD=1");
     await expect(page.locator('input[name="threeD"]')).toBeChecked();
-    await expect(page.locator("[data-library-count]")).toHaveText("Showing 1 of 20 sheets");
-    await expect(page.locator("[data-lib-row]:visible")).toContainText("Armbar from Closed Guard");
+    await expect(page.locator("[data-library-count]")).toHaveText(new RegExp(`Showing 5 of ${total} sheets`));
+    await expect(page.locator("[data-lib-row]:visible")).toHaveCount(5);
+    const threeDNames = await page.locator("[data-lib-row]:visible .lib-row__name").allTextContents();
+    expect(threeDNames).toContain("Armbar from Closed Guard");
+    expect(threeDNames).toContain("Triangle Choke");
     expect(errors).toEqual([]);
   });
 
@@ -370,7 +381,7 @@ test.describe("phone", () => {
     expect(errors).toEqual([]);
   });
 
-  for (const path of ["library/", "start-here/", "techniques/triangle-choke/"]) {
+  for (const path of ["library/", "start-here/", "techniques/omoplata/"]) {
     test(`phone: ${path} fits and keeps controls tappable`, async ({ page }) => {
       const errors = watchErrors(page);
       await page.goto(path);
@@ -378,9 +389,10 @@ test.describe("phone", () => {
       expect(overflow).toBeLessThanOrEqual(0);
       await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
       if (path === "library/") {
-        await expect(page.locator("[data-lib-row]:visible")).toHaveCount(20);
+        const total = await page.locator("[data-lib-row]").count();
+        await expect(page.locator("[data-lib-row]:visible")).toHaveCount(total);
         await page.locator("#lib-q").fill("sweep");
-        await expect(page.locator("[data-library-count]")).toHaveText(/Showing [1-9]\d* of 20 sheets/);
+        await expect(page.locator("[data-library-count]")).toHaveText(new RegExp(`Showing [1-9]\\d* of ${total} sheets`));
         const small = await page.evaluate(() => {
           const bad: string[] = [];
           for (const el of document.querySelectorAll<HTMLElement>(".libfilters select, .libfilters label.filt--check, .libfilters button, .searchform input, .searchform button")) {
@@ -392,7 +404,7 @@ test.describe("phone", () => {
         });
         expect(small).toEqual([]);
       }
-      if (path === "techniques/triangle-choke/") {
+      if (path === "techniques/omoplata/") {
         await expect(page.locator(".plate--textonly")).toBeVisible();
         await expect(page.locator(".safety")).toBeVisible();
         const small = await page.evaluate(() => {

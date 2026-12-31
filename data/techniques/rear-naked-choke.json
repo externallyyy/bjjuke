@@ -1,0 +1,153 @@
+{
+  "slug": "rear-naked-choke",
+  "title": "Rear Naked Choke",
+  "summary": "How to finish the rear naked choke from back control: seatbelt, choking arm, hooks and the squeeze, with tap-out safety and common mistakes.",
+  "category": "submission",
+  "categoryLabel": "Submission",
+  "startingPosition": {
+    "slug": "back-control",
+    "name": "Back control"
+  },
+  "gi": "both",
+  "level": {
+    "belt": "white",
+    "label": "Fundamental"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "attack": {
+    "name": "Rear naked choke",
+    "targets": [
+      "Carotid arteries",
+      "Neck"
+    ],
+    "mechanism": "Blood choke: the forearm and biceps squeeze both sides of the neck while the hand locks behind the head"
+  },
+  "safety": {
+    "attacks": "The sides of the neck, where the carotid arteries run. Your forearm and biceps close one side while the other arm and your shoulder close the other. It is a blood choke, not an air choke.",
+    "canInjure": [
+      "Carotid arteries",
+      "Neck muscles",
+      "Neck vertebrae if the neck is twisted or cranked",
+      "Jaw if the forearm sits too high"
+    ],
+    "tap": "Tap early — with your hand or your voice — as soon as the forearm and biceps tighten around the neck. A blood choke can make you light-headed or put you to sleep within seconds, often with little pain warning.",
+    "release": "Release at once when {partner} taps or says tap. Open the hand behind the head, slide the choking arm out slowly and let them sit up and breathe."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Take the back and lock the seatbelt",
+      "text": "{you} sit behind {partner} with your chest tight to their back and both hooks inside their thighs. Your choking arm goes over one shoulder and the other arm comes under the opposite armpit; clasp your hands across their chest."
+    },
+    {
+      "frame": null,
+      "title": "Slide the choking arm under the chin",
+      "text": "Thread your choking forearm under {partner}'s chin, palm turning up toward the ceiling. Keep your elbow close to their chest and your chest glued to their back so they cannot turn away."
+    },
+    {
+      "frame": null,
+      "title": "Lock the hand behind the head",
+      "text": "Bring your choking hand behind {partner}'s head or to your own other biceps and lock your arms. The free arm supports behind their head to stop them pulling their chin down or scooting away."
+    },
+    {
+      "frame": null,
+      "title": "Close the squeeze slowly",
+      "text": "Expand your chest, pull your elbow down toward your ribs and squeeze biceps and forearm together. The pressure comes from the arms closing on both sides of the neck, not from cranking the neck or pushing the forearm into the throat."
+    },
+    {
+      "frame": null,
+      "title": "Release on the tap",
+      "text": "When {partner} taps, open the lock immediately and let them breathe. If {you} are caught, tap early — a blood choke can put you out quickly."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Chin first, not throat",
+      "text": "The choke works on the sides of the neck. If the forearm sits on the throat it is painful and less effective — slide it under the chin so biceps and forearm close on the carotid arteries."
+    },
+    {
+      "title": "Chest to back, hooks inside",
+      "text": "Keep your chest tight to {partner}'s back and both hooks inside their thighs. If they turn their shoulders to the mat or free a hook, the angle is gone and the choke gets loose."
+    },
+    {
+      "title": "Use the other arm too",
+      "text": "Support behind the head with the free arm. It stops them ducking their chin and keeps the seatbelt from sliding down as they fight your hands."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Reaching the arm too fast or too high",
+      "fix": "Slip the forearm under the chin first, with the elbow tight to the chest, then lock the hands. Keep the seatbelt tight before you attack so they cannot turn."
+    },
+    {
+      "mistake": "Cranking the neck instead of squeezing",
+      "fix": "Line the forearm and biceps up on the sides of the neck and squeeze from the chest and elbows. A neck crank hurts the spine without being a clean choke."
+    },
+    {
+      "mistake": "Lifting the hooks before the choke is tight",
+      "fix": "Keep both hooks in and your chest on their back until the tap. Losing the hooks gives them room to turn and escape."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Chin down and two-on-one the choking arm",
+      "text": "Tuck your chin, grab the choking wrist with both hands and pull the arm down before it slides under the chin."
+    },
+    {
+      "title": "Turn toward the choking arm",
+      "text": "If the arm gets under the chin, turn your shoulders toward the choking arm's elbow side and work to recover half guard or guard."
+    },
+    {
+      "title": "Fight the hooks early",
+      "text": "If the choke is not locked yet and a hook is loose, peel it off your thigh and turn toward that side to come out."
+    }
+  ],
+  "related": [
+    {
+      "name": "Guillotine Choke",
+      "slug": "guillotine-choke",
+      "note": "The front-headlock choke when the neck is exposed instead of the back taken."
+    },
+    {
+      "name": "Back Escape",
+      "slug": "back-escape",
+      "note": "What to do when you are the one caught in back control."
+    },
+    {
+      "name": "Arm Triangle Choke",
+      "slug": "arm-triangle-choke",
+      "note": "Another squeeze that closes both sides of the neck."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "gU112L3r8TY",
+      "title": "How To Apply The Rear Naked Choke The Right Way",
+      "channel": "Tactical Hyve",
+      "focus": "Full technique",
+      "note": "Step-by-step rear naked choke from the back with grip and finish details.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "3HD-82xrBJU",
+      "title": "The One Submission Every Grappler Must Know - Gordon Ryan",
+      "channel": "Gordon Ryan",
+      "focus": "Finish detail",
+      "note": "Gordon Ryan's core details for finishing the choke from the back.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "KW2RvtWgBxU",
+      "title": "How to do the Rear Naked Choke in Jiu Jitsu | Jiu Jitsu Tutorial | BJJ Lessons",
+      "channel": "Matt Arroyo Jiu Jitsu ",
+      "focus": "Long lesson",
+      "note": "Matt Arroyo's full lesson on the rear naked choke.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

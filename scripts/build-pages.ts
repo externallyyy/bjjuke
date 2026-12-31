@@ -524,7 +524,7 @@ function homePage(): string {
     <div class="hero__copy">
       <p class="hero__line">BJJuke · free Brazilian Jiu-Jitsu reference</p>
       <h1>See the move before you read the steps.</h1>
-      <p class="hero__lede">A real 3D armbar from public GrappleMap motion data, plus 19 more fundamentals written out with checked videos, mistakes and safety. No account, no ads, no made-up motion.</p>
+      <p class="hero__lede">A real 3D armbar from public GrappleMap motion data, plus ${techniques.length - 1} more technique sheets with checked videos, mistakes and safety. No account, no ads, no made-up motion.</p>
       <p class="hero__cta">
         <a class="btn btn--power" href="${base}techniques/${t.slug}/">Open the armbar sheet</a>
         <a class="btn btn--text" href="${base}start-here/">Start here</a>
@@ -588,7 +588,7 @@ function homePage(): string {
     <h2>New to BJJ?</h2>
     <p>Start with the basics before you drill a single move: how a roll works, belts, etiquette, hygiene, tapping, what to bring, choosing a gym and a first-three-months plan.</p>
     <p><a class="homeblock__link" href="${base}start-here/">Start here: your first months in BJJ</a></p>
-    <p>Want to look something up? <a class="homeblock__link" href="${base}library/">Search and filter all 20 sheets in the library</a>.</p>
+    <p>Want to look something up? <a class="homeblock__link" href="${base}library/">Search and filter all ${techniques.length} sheets in the library</a>.</p>
   </div>
 </section>
 </main>`;
@@ -656,7 +656,7 @@ function libraryPage(): string {
   <div class="pagehead__inner">
     <p class="hero__line">BJJuke · Technique library</p>
     <h1>Technique library</h1>
-    <p class="pagehead__lede">Search 20 draft sheets by name, position or detail, or filter by category, starting position, gi/no-gi, level and whether the sheet has real 3D motion. One sheet has 3D; the rest are text and checked video.</p>
+    <p class="pagehead__lede">Search ${techniques.length} draft sheets by name, position or detail, or filter by category, starting position, gi/no-gi, level and whether the sheet has real 3D motion. Sheets with real GrappleMap motion show 3D; the rest are text and checked video.</p>
     <div class="searchform">
       <label class="sr-only" for="lib-q">Search the technique library</label>
       <input id="lib-q" name="q" type="search" form="library-filters" data-library-q placeholder="Search: triangle, mount, sweep…" autocomplete="off">
@@ -686,7 +686,7 @@ function libraryPage(): string {
 </main>`;
 
   return page({
-    title: "Technique library — search and filter 20 BJJ techniques | BJJuke",
+    title: `Technique library — search and filter ${techniques.length} BJJ techniques | BJJuke`,
     description: `Search and filter BJJuke’s ${techniques.length} draft BJJ technique sheets by name, position, gi or no-gi, belt level and real 3D motion. Videos checked, nothing invented.`,
     canonical: `${SITE}library/`,
     scripts: ["/src/library.ts"],
@@ -861,7 +861,7 @@ function startHerePage(): string {
 
   <section class="block doc" aria-labelledby="next-title">
     <header class="block__head"><h2 id="next-title">Where to go next</h2></header>
-    <p>Browse all ${techniques.length} written sheets in the <a href="${base}library/">technique library</a>, or start with the one that has real 3D motion: ${docLink("armbar-from-closed-guard")}. Every technique sheet is a draft that a qualified coach has not yet reviewed — use it as a study aid and check it on the mat.</p>
+    <p>Browse all ${techniques.length} written sheets in the <a href="${base}library/">technique library</a>, or filter the library to the ${techniques.filter((t) => frame3d(t.slug)).length} sheets with <a href="${base}library/?threeD=1">real 3D motion</a>. Every technique sheet is a draft that a qualified coach has not yet reviewed — use it as a study aid and check it on the mat.</p>
   </section>
 
   <section class="block block--credits" aria-labelledby="start-sources-title">

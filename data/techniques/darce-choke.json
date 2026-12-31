@@ -1,0 +1,153 @@
+{
+  "slug": "darce-choke",
+  "title": "D'Arce Choke",
+  "summary": "How to finish the D'Arce choke from front headlock and side control: threading the arm, locking the hands and closing the angle, with safety notes and mistakes.",
+  "category": "submission",
+  "categoryLabel": "Submission",
+  "startingPosition": {
+    "slug": "side-control",
+    "name": "Side control"
+  },
+  "gi": "both",
+  "level": {
+    "belt": "blue",
+    "label": "Intermediate"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "attack": {
+    "name": "D'Arce choke",
+    "targets": [
+      "Carotid arteries",
+      "Neck"
+    ],
+    "mechanism": "Blood choke: {partner}'s shoulder and your arm close one side of the neck while your forearm closes the other"
+  },
+  "safety": {
+    "attacks": "The sides of the neck and the trapped shoulder. {partner}'s own shoulder is driven into one side of the neck while your forearm closes the other; the choke should squeeze, not crank.",
+    "canInjure": [
+      "Carotid arteries",
+      "Neck muscles",
+      "Trapped shoulder or elbow if the grip is twisted",
+      "Neck vertebrae if the neck is cranked"
+    ],
+    "tap": "Tap early — with your hand or your voice — once your arm is trapped and the hands lock. It is a blood choke and can put you to sleep quickly with little warning.",
+    "release": "Release at once when {partner} taps or says tap. Open your hands, slide your arm out from under their neck and let them roll onto their side to breathe."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Trap the head and near arm",
+      "text": "From side control or front headlock, thread your near arm under {partner}'s neck and grab their far shoulder, trapping their near arm inside your armpit."
+    },
+    {
+      "frame": null,
+      "title": "Thread the arm through and lock the hands",
+      "text": "Slide your choking arm through the gap and grip your own other biceps or forearm. Their shoulder is pushed into one side of their neck and your forearm into the other."
+    },
+    {
+      "frame": null,
+      "title": "Walk the hips and stay tight",
+      "text": "Move your hips around toward {partner}'s head side, keeping your chest on them. The angle tightens the circle and stops them turning away."
+    },
+    {
+      "frame": null,
+      "title": "Squeeze by closing the gap",
+      "text": "Pull your elbow toward your ribs, press your chest down and squeeze steadily. The pressure comes from closing the circle, not from twisting their neck."
+    },
+    {
+      "frame": null,
+      "title": "Release on the tap",
+      "text": "When {partner} taps, open the grip at once and slide the arm out. If {you} are caught, tap early — the blood choke arrives fast."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "The shoulder does half the work",
+      "text": "The D'Arce is tight only when {partner}'s near arm is inside your armpit and their shoulder is driven into the side of their neck. If the arm is not trapped, there is no choke."
+    },
+    {
+      "title": "Lock before you squeeze",
+      "text": "Thread the arm deep enough to grip your biceps or forearm before squeezing. A loose hand lets them pull their head out or turn into you."
+    },
+    {
+      "title": "Stay heavy and circle",
+      "text": "Walk your hips toward their head while keeping your chest glued to them. Circling closes the angle; lying flat leaves room to escape."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Reaching across instead of threading under the neck",
+      "fix": "Keep your elbow tight and slide the arm under the neck along the mat, not over it. Reaching over the head lets {partner} grab your arm and come out."
+    },
+    {
+      "mistake": "Loose hands",
+      "fix": "Lock your hand on your own biceps or forearm straight away. If your grip is loose, the shoulder has room to pop out and the choke disappears."
+    },
+    {
+      "mistake": "Lying high or flat",
+      "fix": "Keep your chest low on {partner} and your hips walking around. Sitting high lets them turn into you and recover guard."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Keep the near elbow tight to your ribs",
+      "text": "Do not let {partner} lift your arm away from your body. Keep your elbow pinned to your ribs so their arm cannot thread under your neck."
+    },
+    {
+      "title": "Turn away before the arm threads",
+      "text": "As soon as you feel the arm going under your neck, turn onto your side toward them and tuck your chin. Do not lie flat and let the lock close."
+    },
+    {
+      "title": "Hand-fight the lock",
+      "text": "If the arm is through but the hands are not locked, grab their wrist with both hands and peel it off their biceps while keeping your shoulder tight."
+    }
+  ],
+  "related": [
+    {
+      "name": "Anaconda Choke",
+      "slug": "anaconda-choke",
+      "note": "The mirror-image front-headlock choke with the arm going the other way."
+    },
+    {
+      "name": "Arm Triangle Choke",
+      "slug": "arm-triangle-choke",
+      "note": "Another squeeze that uses the opponent's own shoulder."
+    },
+    {
+      "name": "Guillotine Choke",
+      "slug": "guillotine-choke",
+      "note": "The simpler choke when the neck is exposed without the arm through."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "VOliFfkp5Ik",
+      "title": "How to do the D'Arce Choke, Step by Step",
+      "channel": "Stephan Kesting",
+      "focus": "Full technique",
+      "note": "Stephan Kesting's step-by-step D'Arce choke.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "MWMNq8DGHyo",
+      "title": "The PERFECT Darce Choke with Ruotolo Brothers",
+      "channel": "Bernardo Faria BJJ Fanatics",
+      "focus": "Finish detail",
+      "note": "The Ruotolo brothers break down the D'Arce on BJJ Fanatics.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "sbiPFMwlE10",
+      "title": "All About the Darce Choke - Pathways & Back-Up Plans",
+      "channel": "Knight Jiu-Jitsu",
+      "focus": "Troubleshooting",
+      "note": "Knight Jiu-Jitsu covers D'Arce pathways and back-up plans.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

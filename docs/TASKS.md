@@ -67,17 +67,17 @@ verifiable step. Rules and full requirements live in `docs/SPEC.md` (copy of `PR
 
 ## Phase 2 — 20 fundamentals, introduction, library
 
-- [ ] Verify + write the 20 fundamental technique records (verified videos, safety notes,
+- [x] Verify + write the 20 fundamental technique records (verified videos, safety notes,
       reviewed:false)
-- [ ] Build the "Start here" introduction covering every topic listed in SPEC section 5 item 2
+- [x] Build the "Start here" introduction covering every topic listed in SPEC section 5 item 2
       (cite sources for history/rules/belts)
-- [ ] Build the technique library page: filter by category, starting position, gi/no-gi, level,
+- [x] Build the technique library page: filter by category, starting position, gi/no-gi, level,
       has-3D; small prebuilt search index; client-side search
 - [ ] Screenshots at 390/1440, critique, fix
-- [ ] Tests: schema validation, search unit test, Playwright checks (home, search, technique
+- [x] Tests: schema validation, search unit test, Playwright checks (home, search, technique
       page with 3D, phone viewport), console-error fail
 - [ ] Publish to GitHub Pages; verify live
-- [ ] Commit and push
+- [x] Commit and push
 
 ## Phase 3 — Full catalog, guards, positions, position map
 

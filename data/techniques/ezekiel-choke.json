@@ -1,0 +1,153 @@
+{
+  "slug": "ezekiel-choke",
+  "title": "Ezekiel Choke",
+  "summary": "How to finish the Ezekiel choke from mount: the looped sleeve grip, the scissor of the forearms and a slow squeeze, with tap-out safety notes and common mistakes.",
+  "category": "submission",
+  "categoryLabel": "Submission",
+  "startingPosition": {
+    "slug": "mount",
+    "name": "Mount"
+  },
+  "gi": "gi",
+  "level": {
+    "belt": "white",
+    "label": "Fundamental"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "attack": {
+    "name": "Ezekiel choke",
+    "targets": [
+      "Carotid arteries",
+      "Neck"
+    ],
+    "mechanism": "Blood choke: the inside of your sleeve and your forearm close both sides of the neck"
+  },
+  "safety": {
+    "attacks": "The sides of the neck. Your sleeve and one forearm close one side while the other forearm closes the other. Keep the forearms on the sides of the neck, not on the windpipe.",
+    "canInjure": [
+      "Carotid arteries",
+      "Neck muscles",
+      "Trachea if the forearm presses the throat",
+      "Neck vertebrae if the neck is twisted"
+    ],
+    "tap": "Tap early — with your hand or your voice — as soon as the sleeve is set and the forearms tighten. It is a blood choke and can come on fast with little pain warning.",
+    "release": "Release at once when {partner} taps or says tap. Open the scissor of your arms, pull the sleeve away and let them breathe."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Build the sleeve grip",
+      "text": "From mount, push one hand inside the cuff of your other sleeve and grip the sleeve or your own wrist, letting the cuff wrap around your hand. Keep your weight low so {partner} cannot bridge you off."
+    },
+    {
+      "frame": null,
+      "title": "Set the forearms like scissors",
+      "text": "Bring the sleeved forearm across the front of {partner}'s neck, with the blade on one side, and your other forearm around behind the head on the other side. The cuff and your forearm form the two sides of the choke."
+    },
+    {
+      "frame": null,
+      "title": "Close the mount and lower your chest",
+      "text": "Keep your knees tight and your hips low. Put your forehead near the mat beside their head so they cannot turn into you while you set the grip."
+    },
+    {
+      "frame": null,
+      "title": "Scissor and squeeze slowly",
+      "text": "Pull the sleeve hand back toward your chest and push the other forearm forward. The arms close like scissors around both sides of the neck; keep the pressure on the sides, not the throat."
+    },
+    {
+      "frame": null,
+      "title": "Release on the tap",
+      "text": "When {partner} taps, open the scissor at once and pull your arms away. If {you} are caught, tap early — the blood choke can come quickly."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Use the sleeve, not just the wrist",
+      "text": "The cuff of your sleeve forms one side of the choke. Push the hand deep into the cuff and grip it tight before you bring the forearm across the neck."
+    },
+    {
+      "title": "Keep the mount heavy",
+      "text": "Stay low with your chest on {partner} and your knees tight. If you sit up, they can bridge and turn out before the forearms are set."
+    },
+    {
+      "title": "Scissor slowly",
+      "text": "The choke is a scissor action between your two arms. Set both forearms on the sides of the neck first, then squeeze steadily; do not jam a wrist into the throat."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Hands not linked or sleeve loose",
+      "fix": "Push the hand all the way into the cuff and grip the sleeve firmly. A loose sleeve turns the choke into a forearm across the throat."
+    },
+    {
+      "mistake": "Sitting high on the mount",
+      "fix": "Keep your hips low and your head beside theirs. Sitting up gives {partner} the space to bridge and turn."
+    },
+    {
+      "mistake": "Pushing on the windpipe",
+      "fix": "Angle both forearms onto the sides of the neck. If you feel the windpipe on the forearm, reset the grip before squeezing."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Grab the wrist and tuck the chin",
+      "text": "As soon as a hand goes to the sleeve or behind your head, grab that wrist with both hands and tuck your chin. Stop the forearm from sliding across your neck."
+    },
+    {
+      "title": "Turn to your side",
+      "text": "If the sleeve is set, turn onto your side toward their leg and bridge. A square neck is what makes the scissor tight."
+    },
+    {
+      "title": "Bridge before the mount is stable",
+      "text": "Bridge and shrimp as they build the sleeve grip so they have to post. The Ezekiel needs a steady, low mount."
+    }
+  ],
+  "related": [
+    {
+      "name": "Cross Collar Choke",
+      "slug": "cross-collar-choke",
+      "note": "The other classic gi choke from mount."
+    },
+    {
+      "name": "Arm Triangle Choke",
+      "slug": "arm-triangle-choke",
+      "note": "A no-gi friendly squeeze from mount and side control."
+    },
+    {
+      "name": "Rear Naked Choke",
+      "slug": "rear-naked-choke",
+      "note": "Another blood choke that uses the arms behind the neck."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "w-KCxVQFMOU",
+      "title": "Roger Gracie, Setting Up the Ezekiel Choke.",
+      "channel": "JiuJitsuMag",
+      "focus": "Finish detail",
+      "note": "Roger Gracie shows how he sets up the Ezekiel choke.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "QpScgbs8QP4",
+      "title": "Renzo Gracie BJJ - Ezekiel choke",
+      "channel": "The Grapple Club",
+      "focus": "Full technique",
+      "note": "Renzo Gracie's step-by-step Ezekiel choke.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "Sng3BCLKi9s",
+      "title": "EASY CHOKE! (Ezekiel Choke) - Setup Details and Defense",
+      "channel": "James Clingerman",
+      "focus": "Troubleshooting",
+      "note": "James Clingerman covers the setup details and defence of the Ezekiel.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

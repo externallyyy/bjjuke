@@ -1,0 +1,153 @@
+{
+  "slug": "anaconda-choke",
+  "title": "Anaconda Choke",
+  "summary": "How to finish the anaconda choke from the front headlock: locking the arm, rolling through, closing the figure-four and squeezing, with safety notes and mistakes.",
+  "category": "submission",
+  "categoryLabel": "Submission",
+  "startingPosition": {
+    "slug": "turtle",
+    "name": "Turtle"
+  },
+  "gi": "both",
+  "level": {
+    "belt": "blue",
+    "label": "Intermediate"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "attack": {
+    "name": "Anaconda choke",
+    "targets": [
+      "Carotid arteries",
+      "Neck"
+    ],
+    "mechanism": "Blood choke: {partner}'s shoulder and your forearm and upper arm close the neck as you roll them over"
+  },
+  "safety": {
+    "attacks": "The sides of the neck and the trapped shoulder. As you roll, your forearm and upper arm close one side of the neck and {partner}'s own shoulder closes the other.",
+    "canInjure": [
+      "Carotid arteries",
+      "Neck muscles",
+      "Trapped shoulder or elbow",
+      "Neck vertebrae if the roll twists the neck"
+    ],
+    "tap": "Tap early — with your hand or your voice — once your arm is trapped and the roll starts. It is a blood choke and can come on very quickly.",
+    "release": "Release at once when {partner} taps or says tap. Unlock the figure-four and let them roll back onto their side so they can breathe."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Lock the neck and arm",
+      "text": "From front headlock or turtle, thread your arm under {partner}'s neck and grip your own biceps, trapping their near arm against their body. Keep your chest heavy on their shoulders."
+    },
+    {
+      "frame": null,
+      "title": "Grip the trapped arm and roll",
+      "text": "Grip their trapped arm with your free hand and sit through toward the trapped-arm side, rolling them over onto their back or side. Keep the neck tight to your arm as you roll."
+    },
+    {
+      "frame": null,
+      "title": "Close the figure-four",
+      "text": "As you come around, lock your hands in a figure-four on the far side and squeeze your elbows together around the neck and trapped arm."
+    },
+    {
+      "frame": null,
+      "title": "Squeeze and walk your hips",
+      "text": "Pull your elbows toward your ribs and press your shoulder down while squeezing. The shoulder and forearm close both sides of the neck; stop if it becomes a crank."
+    },
+    {
+      "frame": null,
+      "title": "Release on the tap",
+      "text": "When {partner} taps, open the figure-four at once and let them roll out. If {you} are caught, tap early — the choke arrives fast."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Trap the arm before rolling",
+      "text": "Grip your own biceps with the trapped arm inside your armpit. Without that arm secured, the roll does not close the choke."
+    },
+    {
+      "title": "Roll through the shoulder, not the neck",
+      "text": "Sit through on the shoulder line and keep the neck locked in your arm. The roll should move {partner} around your arm, not twist their neck."
+    },
+    {
+      "title": "Finish with the elbows",
+      "text": "Lock the figure-four and pull your elbows together toward your ribs. The squeeze closes the circle; pushing the forehead only cranks the neck."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Rolling before the grip is locked",
+      "fix": "Lock your biceps grip and control the trapped arm first. Rolling early lets {partner} pull their arm out."
+    },
+    {
+      "mistake": "Twisting the neck during the roll",
+      "fix": "Keep your arm tight against their neck and roll through your shoulder. If the neck is dragged sideways, stop and reset."
+    },
+    {
+      "mistake": "Sitting too high after the roll",
+      "fix": "Stay chest-down with your elbows tight. Sitting up gives {partner} room to turn and escape."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Keep your elbows tight and hands together",
+      "text": "Do not let {partner} isolate your near arm. Keep both elbows close to your ribs so their arm cannot thread under your neck."
+    },
+    {
+      "title": "Posture up and pull your head out",
+      "text": "Before the roll, drive your head up and pull your shoulder back to free your neck from the arm. Keep your trapped arm pressed to your body."
+    },
+    {
+      "title": "Roll the other way",
+      "text": "If they start to roll you, sit your hips back and roll opposite to their roll to break the grip and come up."
+    }
+  ],
+  "related": [
+    {
+      "name": "D'Arce Choke",
+      "slug": "darce-choke",
+      "note": "The mirror-image choke finishing on the other side."
+    },
+    {
+      "name": "Peruvian Necktie",
+      "slug": "peruvian-necktie",
+      "note": "Another front-headlock choke finished by rolling through."
+    },
+    {
+      "name": "North-South Choke",
+      "slug": "north-south-choke",
+      "note": "A related choke when the arm is under the neck."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "qd9Y6HwTayk",
+      "title": "Anaconda Choke - Breaking them Down and Finishing Details - Coach Zahabi",
+      "channel": "Tristar Gym",
+      "focus": "Full technique",
+      "note": "Coach Zahabi breaks down the anaconda choke and finishing details.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "Q8KO-Ncfrfo",
+      "title": "How To Do An Anaconda Choke Without Neck Cranking",
+      "channel": "Jordan Teaches Jiujitsu",
+      "focus": "Finish detail",
+      "note": "Jordan Teaches Jiujitsu shows the anaconda without cranking the neck.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "on6Zv3uPBJY",
+      "title": "John Danaher's Devastating Anaconda",
+      "channel": "Bernardo Faria BJJ Fanatics",
+      "focus": "Long lesson",
+      "note": "John Danaher's full anaconda lesson on BJJ Fanatics.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

@@ -4,14 +4,24 @@
   "summary": "How to set up and finish the butterfly sweep from butterfly guard: numbered steps, key details, common mistakes, defences and safety notes.",
   "category": "sweep",
   "categoryLabel": "Sweep",
-  "startingPosition": { "slug": "butterfly-guard", "name": "Butterfly guard" },
+  "startingPosition": {
+    "slug": "butterfly-guard",
+    "name": "Butterfly guard"
+  },
   "gi": "both",
-  "level": { "belt": "blue", "label": "Core" },
+  "level": {
+    "belt": "blue",
+    "label": "Core"
+  },
   "reviewed": false,
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "safety": {
     "attacks": "Nothing is locked; the sweep lifts and dumps your partner on their side. The main risks are a bad landing on a shoulder or a knee bump if you lose control mid-sweep.",
-    "canInjure": ["Shoulder from an uncontrolled landing", "Knees from a twisted leg", "Head from a knee bump"],
+    "canInjure": [
+      "Shoulder from an uncontrolled landing",
+      "Knees from a twisted leg",
+      "Head from a knee bump"
+    ],
     "tap": "If the sweep turns into a scramble with a trapped limb, tap early and reset rather than twisting out.",
     "release": "Land your partner on their side under your control and come up to the top position gently. Check they are comfortable before resetting."
   },
@@ -32,12 +42,12 @@
       "text": "Lean back slightly toward the underhook side and fall onto that shoulder, lifting the butterfly hook on the same side up and across toward your opposite shoulder. Their leg rides up over your body."
     },
     {
-      "frame": null,
+      "frame": 0,
       "title": "Kick across and come on top",
       "text": "Kick the hooking leg across and follow with your torso, rolling them over their far shoulder. Keep the underhook tight as you come up on top."
     },
     {
-      "frame": null,
+      "frame": 8,
       "title": "Settle on top",
       "text": "Establish chest-to-chest pressure from the top (side control or mount depending on where they land). Release slowly and check your partner."
     }
@@ -85,9 +95,21 @@
     }
   ],
   "related": [
-    { "name": "Toreando Pass", "slug": "toreando-pass", "note": "When you stand in butterfly guard, they will look to pass around your legs." },
-    { "name": "Scissor Sweep", "slug": "scissor-sweep", "note": "A simpler closed-guard sweep with the same principle of controlling an arm and steering them over." },
-    { "name": "Arm Drag", "slug": "arm-drag", "note": "The arm drag is the usual way to get to the back when the butterfly sweep is blocked." }
+    {
+      "name": "Toreando Pass",
+      "slug": "toreando-pass",
+      "note": "When you stand in butterfly guard, they will look to pass around your legs."
+    },
+    {
+      "name": "Scissor Sweep",
+      "slug": "scissor-sweep",
+      "note": "A simpler closed-guard sweep with the same principle of controlling an arm and steering them over."
+    },
+    {
+      "name": "Arm Drag",
+      "slug": "arm-drag",
+      "note": "The arm drag is the usual way to get to the back when the butterfly sweep is blocked."
+    }
   ],
   "videos": [
     {
@@ -116,7 +138,7 @@
     }
   ],
   "credits": {
-    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
-    "viewer": "No 3D viewer on this sheet yet — text and video only"
+    "motion": "GrappleMap (public domain, https://github.com/Eelis/GrappleMap) — transition “sweep”, line 7215",
+    "viewer": "bjj3d (MIT OR Apache-2.0, https://github.com/matheusmota-dev-br/bjj3d) — vendored and restyled"
   }
 }

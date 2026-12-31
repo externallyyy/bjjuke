@@ -1,0 +1,153 @@
+{
+  "slug": "north-south-choke",
+  "title": "North-South Choke",
+  "summary": "How to finish the north-south choke from side control: trapping the arm, sliding the arm under the neck, walking around and squeezing, with safety notes and mistakes.",
+  "category": "submission",
+  "categoryLabel": "Submission",
+  "startingPosition": {
+    "slug": "north-south",
+    "name": "North-south"
+  },
+  "gi": "both",
+  "level": {
+    "belt": "white",
+    "label": "Fundamental"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "attack": {
+    "name": "North-south choke",
+    "targets": [
+      "Carotid arteries",
+      "Neck"
+    ],
+    "mechanism": "Blood choke: your upper arm and forearm close the neck as you walk toward {partner}'s head"
+  },
+  "safety": {
+    "attacks": "The sides of the neck. Your upper arm closes one carotid and your forearm closes the other as you walk around behind {partner}'s head. It is a blood choke, not a windpipe crush.",
+    "canInjure": [
+      "Carotid arteries",
+      "Neck muscles",
+      "Neck vertebrae if the head is twisted",
+      "Shoulder if the trapped arm is overextended"
+    ],
+    "tap": "Tap early — with your hand or your voice — once your arm is under their neck and they start to circle. It can put you to sleep quickly with little warning.",
+    "release": "Release at once when {partner} taps or says tap. Unlock your hands, free the shoulder pressure and move away from their neck before letting them sit up."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Trap the far arm",
+      "text": "From side control, use your shoulder and hand to push {partner}'s far arm out of the way and pin it across their body or above their head. Keep your chest heavy on them."
+    },
+    {
+      "frame": null,
+      "title": "Slide the choking arm under the neck",
+      "text": "Thread your near arm under {partner}'s neck, palm up. Your upper arm sits against one carotid and your forearm against the other, and your hand grips your own thigh or the far shoulder."
+    },
+    {
+      "frame": null,
+      "title": "Walk around to north-south",
+      "text": "Keep your head low and walk your legs toward {partner}'s head until your body is upside down over them. Keep the arm tight under the neck as you circle."
+    },
+    {
+      "frame": null,
+      "title": "Close the squeeze",
+      "text": "Lock your hands if you can, then pull your elbow toward your chest and press your shoulder down. The upper arm and forearm close both sides of the neck; squeeze slowly."
+    },
+    {
+      "frame": null,
+      "title": "Release on the tap",
+      "text": "When {partner} taps, open the grip and slide your arm out immediately. If {you} are caught, tap early — the blood choke comes fast."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Trap the far arm first",
+      "text": "If {partner}'s far arm is free, they can frame your face and stop you circling. Pin it above their head or across their chest before threading your arm under the neck."
+    },
+    {
+      "title": "Walk, do not lunge",
+      "text": "Keep your chest on them and walk your legs around their head. The choke tightens because your upper arm circles to the other side of the neck."
+    },
+    {
+      "title": "Finish with the shoulder",
+      "text": "Once in north-south, lock your hands and bring your elbow toward your ribs. The squeeze comes from the upper arm and forearm closing, not from driving the head into the mat."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Leaving the far arm free",
+      "fix": "Trap the far arm before threading under the neck. A free arm frames your jaw and keeps you from walking around."
+    },
+    {
+      "mistake": "Threading the arm too late",
+      "fix": "Slide the arm under the neck while you still have side control and weight on {partner}. If you wait until north-south, they can tuck their chin and block."
+    },
+    {
+      "mistake": "Cranking the neck",
+      "fix": "Line the upper arm and forearm up on the sides of the neck and squeeze. Twisting the head only risks the spine without finishing the choke."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Tuck the chin and turn to your side",
+      "text": "Keep your chin down and turn onto your side toward {partner} before their arm slides under your neck. A square, flat position makes the choke much easier for them."
+    },
+    {
+      "title": "Frame the far arm",
+      "text": "Keep your far arm free and frame their face or shoulder. If they pin it, bring your hand to your own hip and keep your elbow tight."
+    },
+    {
+      "title": "Bridge and walk away",
+      "text": "As they start to circle, bridge and scoot your hips away to stop them reaching north-south. Keep your shoulders off the mat."
+    }
+  ],
+  "related": [
+    {
+      "name": "Arm Triangle Choke",
+      "slug": "arm-triangle-choke",
+      "note": "A similar arm-under-neck squeeze finished from the side."
+    },
+    {
+      "name": "D'Arce Choke",
+      "slug": "darce-choke",
+      "note": "The front-headlock choke when you thread the arm through."
+    },
+    {
+      "name": "Side Control Escape",
+      "slug": "side-control-escape",
+      "note": "How to escape before the north-south choke is set."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "fyqluZ0CAXI",
+      "title": "How to Finish North South Choke (And Common Mistakes to Avoid)",
+      "channel": "Chewjitsu",
+      "focus": "Troubleshooting",
+      "note": "Chewjitsu explains how to finish the north-south choke and mistakes to avoid.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "b2aV9Fe2L3I",
+      "title": "Control based north south choke",
+      "channel": "JeanJacquesMachado",
+      "focus": "Finish detail",
+      "note": "Jean Jacques Machado's control-based north-south choke.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "VkI7wuhN2Ps",
+      "title": "How To Perfect Your North South Choke by Marcelo Garcia",
+      "channel": "Bernardo Faria BJJ Fanatics",
+      "focus": "Long lesson",
+      "note": "Marcelo Garcia's complete north-south choke lesson on BJJ Fanatics.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}
