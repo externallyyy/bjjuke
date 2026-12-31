@@ -29,3 +29,5 @@ coverage/
 /public/data/
 .impeccable/review/
 .impeccable/config.local.json
+/library/
+/start-here/
