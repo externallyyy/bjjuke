@@ -59,7 +59,8 @@ for (const group of catalog.groups) {
         vid = t.videos.length > 0;
         videos = vid ? String(t.videos.length) : "—";
         d3 = has3d(item.slug);
-        threeD = d3 ? (mapping.entries[item.slug].coverage === "full" ? "full" : "setup only") : "—";
+        const cov = mapping.entries[item.slug]?.coverage;
+        threeD = d3 ? (cov === "full" ? "full" : cov === "partial" ? "partial" : "setup only") : "—";
         rev = t.reviewed;
         reviewed = rev ? "yes" : "draft";
       }
@@ -81,7 +82,7 @@ out.push("| --- | --- | --- |");
 out.push(`| Core catalog items | ${totals.items} | 100% |`);
 out.push(`| With a technique record | ${totals.text} | ${pct(totals.text)} |`);
 out.push(`| With verified videos | ${totals.videos} | ${pct(totals.videos)} |`);
-out.push(`| With real 3D (full or setup only) | ${totals.threeD} | ${pct(totals.threeD)} |`);
+out.push(`| With real 3D (full, partial or setup only) | ${totals.threeD} | ${pct(totals.threeD)} |`);
 out.push(`| Coach-reviewed | ${totals.reviewed} | ${pct(totals.reviewed)} |`);
 out.push("");
 out.push(`All ${totals.text} shipped technique record(s) are \`reviewed: false\` until a coach reviews them.`);

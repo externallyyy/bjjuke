@@ -35,17 +35,17 @@
   },
   "steps": [
     {
-      "frame": null,
+      "frame": 0,
       "title": "Break posture and isolate one arm",
       "text": "{you} start in closed guard. Grip {partner}'s sleeve or wrist on one side and their collar or the back of the head with the other hand. Pull them forward so their posture breaks and one arm is drawn across the centre line."
     },
     {
-      "frame": 0,
+      "frame": 3,
       "title": "Climb the legs and angle off",
       "text": "Open your guard and put one leg over the top of the isolated arm's shoulder — the back of your knee sits on their shoulder, your shin on one side of their neck. Angle your body about 45 degrees off to the side so the leg closes across the neck."
     },
     {
-      "frame": 3,
+      "frame": 10,
       "title": "Lock the triangle",
       "text": "Cross your ankles so the foot of the leg on their shoulder tucks behind the knee of the other leg (the classic figure-four). Squeeze your knees together, pinch the leg across their neck to your own chest, and pull their head down with your hands."
     },

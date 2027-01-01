@@ -48,12 +48,12 @@ The core catalog follows `docs/SPEC.md` §5. A dash means the item has no techni
 
 | Item | Text | Videos | 3D | Reviewed |
 | --- | --- | --- | --- | --- |
-| Rear naked choke | yes | 3 | setup only | draft |
+| Rear naked choke | yes | 3 | partial | draft |
 | Guillotine | yes | 3 | — | draft |
-| Arm-in guillotine | yes | 3 | setup only | draft |
+| Arm-in guillotine | yes | 3 | partial | draft |
 | High-elbow guillotine | yes | 3 | — | draft |
-| Triangle | yes | 3 | setup only | draft |
-| Arm triangle | yes | 3 | setup only | draft |
+| Triangle | yes | 3 | partial | draft |
+| Arm triangle | yes | 3 | partial | draft |
 | D'Arce | yes | 3 | — | draft |
 | Anaconda | yes | 3 | — | draft |
 | North-south choke | yes | 3 | — | draft |
@@ -90,7 +90,7 @@ The core catalog follows `docs/SPEC.md` §5. A dash means the item has no techni
 | Inside heel hook | yes | 3 | — | draft |
 | Outside heel hook | yes | 3 | — | draft |
 | Kneebar | yes | 3 | — | draft |
-| Toe hold | yes | 3 | setup only | draft |
+| Toe hold | yes | 3 | partial | draft |
 | Calf slicer | yes | 3 | — | draft |
 | Estima lock | yes | 3 | — | draft |
 
@@ -99,9 +99,9 @@ The core catalog follows `docs/SPEC.md` §5. A dash means the item has no techni
 | Item | Text | Videos | 3D | Reviewed |
 | --- | --- | --- | --- | --- |
 | Scissor sweep | yes | 3 | — | draft |
-| Hip bump sweep | yes | 3 | setup only | draft |
-| Pendulum sweep | yes | 3 | setup only | draft |
-| Butterfly sweep | yes | 3 | setup only | draft |
+| Hip bump sweep | yes | 3 | partial | draft |
+| Pendulum sweep | yes | 3 | full | draft |
+| Butterfly sweep | yes | 3 | full | draft |
 | Tripod sweep | yes | 3 | — | draft |
 | Sickle sweep | yes | 3 | — | draft |
 | Elevator sweep | yes | 3 | — | draft |
@@ -114,7 +114,7 @@ The core catalog follows `docs/SPEC.md` §5. A dash means the item has no techni
 | Item | Text | Videos | 3D | Reviewed |
 | --- | --- | --- | --- | --- |
 | Toreando pass | yes | 3 | — | draft |
-| Knee cut pass | yes | 3 | setup only | draft |
+| Knee cut pass | yes | 3 | partial | draft |
 | Over-under pass | yes | 3 | — | draft |
 | Double under pass | yes | 3 | — | draft |
 | Stack pass | yes | 3 | — | draft |
@@ -139,7 +139,7 @@ The core catalog follows `docs/SPEC.md` §5. A dash means the item has no techni
 
 | Item | Text | Videos | 3D | Reviewed |
 | --- | --- | --- | --- | --- |
-| Double leg | yes | 3 | — | draft |
+| Double leg | yes | 3 | full | draft |
 | Single leg | yes | 3 | — | draft |
 | Ankle pick | yes | 3 | — | draft |
 | Collar drag | yes | 3 | — | draft |
@@ -158,7 +158,7 @@ The core catalog follows `docs/SPEC.md` §5. A dash means the item has no techni
 | Core catalog items | 99 | 100% |
 | With a technique record | 71 | 72% |
 | With verified videos | 71 | 72% |
-| With real 3D (full or setup only) | 10 | 10% |
+| With real 3D (full, partial or setup only) | 11 | 11% |
 | Coach-reviewed | 0 | 0% |
 
 All 71 shipped technique record(s) are `reviewed: false` until a coach reviews them.

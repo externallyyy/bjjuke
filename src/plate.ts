@@ -22,7 +22,16 @@ interface ClipData {
 
 export interface Frame3d extends ClipData {
   id: string;
-  source: { dataset: string; license: string; line: number; transition: string; from: string | null; to: string | null };
+  source: {
+    dataset: string;
+    license: string;
+    line: number;
+    transition: string;
+    from: string | null;
+    to: string | null;
+    segments?: { line: number; transition: string; from: string | null; to: string | null }[];
+  };
+  end?: { line: number; to: string | null };
   coverage: "setup" | "full" | "partial";
   checked: string;
   you: 0 | 1;

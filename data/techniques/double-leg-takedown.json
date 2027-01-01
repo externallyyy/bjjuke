@@ -4,40 +4,51 @@
   "summary": "How to shoot and finish a double leg takedown: numbered steps, key details, common mistakes, defences and safety notes.",
   "category": "takedown",
   "categoryLabel": "Takedown",
-  "startingPosition": { "slug": "standing", "name": "Standing" },
+  "startingPosition": {
+    "slug": "standing",
+    "name": "Standing"
+  },
   "gi": "both",
-  "level": { "belt": "white", "label": "Fundamental" },
+  "level": {
+    "belt": "white",
+    "label": "Fundamental"
+  },
   "reviewed": false,
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "safety": {
     "attacks": "Nothing is locked, but takedowns involve speed and impact. Knees and heads can collide, and your partner can hit the mat hard if the landing is not controlled.",
-    "canInjure": ["Knees from a knee drop or bad landing", "Head or neck if heads collide", "Shoulder if you land on an outstretched arm", "Ankles from a tangled leg"],
+    "canInjure": [
+      "Knees from a knee drop or bad landing",
+      "Head or neck if heads collide",
+      "Shoulder if you land on an outstretched arm",
+      "Ankles from a tangled leg"
+    ],
     "tap": "If a leg gets tangled or hurts during the shot, stop and reset rather than hopping on a caught leg. Tap early if your partner takes you down onto a trapped limb.",
     "release": "Land your partner under control, keep your weight stable on top and do not drop them or twist a trapped leg. Check they are fine before resetting."
   },
   "steps": [
     {
-      "frame": null,
+      "frame": 0,
       "title": "Take a stance and close distance",
       "text": "{you} stand with staggered feet, knees slightly bent and hands up. Step in toward {partner} as they step back, keeping your level low and your eyes on their chest or hips."
     },
     {
-      "frame": null,
+      "frame": 2,
       "title": "Change level and penetrate",
       "text": "Drop your hips and step deep between their legs, chest to chest, with your head to one side of their torso (not in front of their hips). Keep your back straight and your head up."
     },
     {
-      "frame": null,
+      "frame": 4,
       "title": "Wrap the legs and drive with your legs",
       "text": "Wrap both arms behind their knees or around their thighs, hands clasped behind their legs. Drive your head and shoulder into their stomach while your legs push you forward."
     },
     {
-      "frame": null,
+      "frame": 10,
       "title": "Cut the angle and land on top",
       "text": "As they fall back, turn your body to the side so you land across them in side control or half guard rather than underneath. Keep your hips low and your legs wide to finish on top."
     },
     {
-      "frame": null,
+      "frame": 19,
       "title": "Settle on top",
       "text": "Establish chest pressure and a wide base. Check your partner is comfortable before resetting."
     }
@@ -85,9 +96,21 @@
     }
   ],
   "related": [
-    { "name": "Single Leg Takedown", "slug": "single-leg-takedown", "note": "If they sprawl on the double leg, follow up by switching to a single leg." },
-    { "name": "Arm Drag", "slug": "arm-drag", "note": "An arm drag creates the angle to get behind them for the shot or back take." },
-    { "name": "Toreando Pass", "slug": "toreando-pass", "note": "The groundwork equivalent: get around the legs to a top position." }
+    {
+      "name": "Single Leg Takedown",
+      "slug": "single-leg-takedown",
+      "note": "If they sprawl on the double leg, follow up by switching to a single leg."
+    },
+    {
+      "name": "Arm Drag",
+      "slug": "arm-drag",
+      "note": "An arm drag creates the angle to get behind them for the shot or back take."
+    },
+    {
+      "name": "Toreando Pass",
+      "slug": "toreando-pass",
+      "note": "The groundwork equivalent: get around the legs to a top position."
+    }
   ],
   "videos": [
     {
@@ -116,7 +139,7 @@
     }
   ],
   "credits": {
-    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
-    "viewer": "No 3D viewer on this sheet yet — text and video only"
+    "motion": "GrappleMap, public domain \u2014 lines 11416, 38656, 13760 and 30164 (chained)",
+    "viewer": "bjj3d viewer by Eelis (MIT OR Apache-2.0), vendored; colour and tension changes"
   }
 }

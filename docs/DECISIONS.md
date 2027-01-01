@@ -185,3 +185,46 @@ per technique (plus index/sitemap) instead of bjj3d's single 4.47 MB `graph.json
   matching, every filter dimension and `searchTextFor`. Playwright adds a desktop text-only
   technique check, library search/filter/URL/reset check, start-here check, and phone no-overflow
   checks for library, start-here and text-only technique.
+
+## Phase 3 decisions (2026-12-31)
+
+- **All 72 technique sheets written, none reviewed:** after the first 29 sheets, 25 more
+  (sweeps, passes, escapes, takedowns, plus a summary concept page) and 18 arm/leg submissions
+  were added, each with verified oEmbed videos, safety fields, steps, mistakes, defences and
+  related links. Every record remains `reviewed: false`; every submission requires attack +
+  safety (tap early, release on tap); leg locks and neck attacks carry extra caution; no
+  competition legality claims beyond official rulebooks.
+- **3D is only genuine GrappleMap motion:** text-only sheets get no canvas, no frame buttons
+  and say "Text and video only — no 3D yet". No hand-posed or fabricated substitute motion is
+  used. Where the real clip stops before the finish or tap (for example the closed-guard armbar
+  at the locked position), those steps stay `frame: null` and the page says they are written
+  only.
+- **Chained real transitions for fuller step coverage:** GrappleMap positions link transitions
+  by shared endpoints, so adjacent verified transitions are baked into one continuous clip at
+  build time. `data/mapping.json` entries may add `before`/`after` segments (each verified by
+  line, transition name, from and to). `scripts/build-3d-data.ts` solves each transition,
+  reorients the next onto the previous final pose with `isReoriented` (failing loudly if it
+  does not connect), fades the solver join mismatch over the first keyframe, concatenates
+  poses sharing the boundary keyframe, and emits `source.segments` plus the final `end`.
+  `next` transitions now start from the true final position. `you` is XORed when a `before`
+  segment swaps the two GrappleMap players during reorientation.
+- **Actor checks:** raw GrappleMap viewer colors do not reliably identify the mover, so every
+  mapping's `you` was verified from poses/captures. `butterfly-sweep` needed a `you: 0`
+  override; its clip also uses double unders rather than the gi underhook + belt grip, so step
+  2 was reworded to mention both and the sheet says the 3D shows the double-under version.
+- **Double Leg Takedown 3D:** chain 11416 (symmetric staggered standing → wrist control to
+  double) → 38656 → 13760 (takedown → double leg takedown finish) → 30164 (finish → mount low →
+  low mount), raw player 0 attacker so `you: 0`, coverage full. The finish settles in low mount
+  rather than side control; note says so. 19 keyframes, step frames `[0,2,4,10,19]`.
+- **Chained step frames (keyframes):** triangle `[0,3,10,null,null]`; pendulum `[0,2,4,5,12]`;
+  butterfly `[0,2,4,6,12]`; knee-cut `[null,null,0,2,5]`; RNC `[0,6,7,10,null]`;
+  arm-triangle `[0,3,6,8,null]`; arm-in-guillotine `[0,1,4,6,null]`; toe-hold
+  `[0,5,7,9,null]`; hip-bump `[null,0,2,3,7]`; armbar stays `[0,2,4,6,null,null]`.
+- **Page copy and coverage:** the technique plate scope pill now counts synced written steps
+  ("3D shows all N written steps" / "M of N"); unsynced steps say "written only — not shown in
+  the 3D motion"; provenance lists chained lines and frame counts; credits list every chained
+  transition. `scripts/coverage.ts` labels 3D as full/partial/setup only and excludes the
+  `submission-defences` summary row from totals (catalog has 100 items; 72 technique records).
+- **Verification at this step:** typecheck clean, `pnpm test` 14/14, `pnpm build` OK,
+  `pnpm check-links` OK (214 videos, 296 link targets, 75 pages), `pnpm coverage` 71 counted
+  items with text / 71 videos / 11 3D / 0 reviewed; e2e updated for 11 3D rows and re-run.

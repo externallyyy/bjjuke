@@ -13,9 +13,17 @@ const base = (process.env.BASE_PATH ?? "/bjjuke/").replace(/\/?$/, "/");
 const SITE = "https://externallyyy.github.io/bjjuke/";
 const updated = "2026-12-29";
 
+interface SourceSegment {
+  line: number;
+  transition: string;
+  from: string | null;
+  to: string | null;
+}
+
 interface Frame3d {
   id: string;
-  source: { dataset: string; license: string; line: number; transition: string; from: string | null; to: string | null };
+  source: { dataset: string; license: string; line: number; transition: string; from: string | null; to: string | null; segments?: SourceSegment[] };
+  end?: { line: number; to: string | null };
   coverage: string;
   checked: string;
   you: 0 | 1;
@@ -182,7 +190,13 @@ function stageAndControls(o: PlateOpts): string {
       <li><i class="dot dot--you" aria-hidden="true"></i>You</li>
       <li><i class="dot dot--partner" aria-hidden="true"></i>Partner</li>
     </ul>
-    ${variant === "technique" ? `<p class="plate__scope">3D shows the setup only</p>` : ""}
+    ${
+      variant === "technique" && o.steps
+        ? `<p class="plate__scope">3D shows ${
+            o.stepFrames.length === o.steps.length ? `all ${o.steps.length}` : `${o.stepFrames.length} of ${o.steps.length}`
+          } written steps</p>`
+        : ""
+    }
     <p class="plate__loading" data-plate-loading>Loading 3D motion…</p>
     <div class="plate__fallback">
       <p class="plate__fallback-title">3D isn’t available here</p>
@@ -280,7 +294,7 @@ function techniquePage(t: Technique): string {
       data?.next.length
         ? `<aside class="plate__next" aria-labelledby="next-h">
       <h2 id="next-h" class="plate__aside-title">Where can I go from here?</h2>
-      <p class="plate__next-lead">From the final position (<em>${escapeHtml(data.source.to ?? "end")}</em>), GrappleMap has ${data.next.length === 1 ? "one outgoing transition" : `${data.next.length} outgoing transitions`}:</p>
+      <p class="plate__next-lead">From the final position (<em>${escapeHtml((data.end?.to ?? data.source.to) ?? "end")}</em>), GrappleMap has ${data.next.length === 1 ? "one outgoing transition" : `${data.next.length} outgoing transitions`}:</p>
       ${data.next
         .map(
           (n, i) =>
@@ -293,8 +307,12 @@ function techniquePage(t: Technique): string {
     }
     <aside class="plate__prov" aria-label="Data provenance">
       <dl>
-        <div><dt>Motion</dt><dd>GrappleMap · public domain · line ${data?.source.line ?? "—"}</dd></div>
-        <div><dt>Solved</dt><dd>${data?.frames ?? 0} frames from ${(data?.last ?? 0) + 1} stored poses</dd></div>
+        <div><dt>Motion</dt><dd>GrappleMap · public domain · ${
+          data?.source.segments
+            ? `lines ${data.source.segments.map((s) => s.line).join(" → ")} (chained)`
+            : `line ${data?.source.line ?? "—"}`
+        }</dd></div>
+        <div><dt>Solved</dt><dd>${data?.frames ?? 0} solved frames · ${(data?.last ?? 0) + 1} keyframes</dd></div>
         <div><dt>Checked</dt><dd>${escapeHtml(data?.checked ?? t.updated)}</dd></div>
       </dl>
     </aside>
@@ -413,7 +431,7 @@ ${plate}
       <h2 id="steps-title">Steps</h2>
       <p class="block__sub">${
         data
-          ? `Steps with a frame button play on the 3D plate above. ${writtenOnly ? `${writtenOnly} ${unsynced === 1 ? "is" : "are"} written only — the motion data stops before ${unsynced === 1 ? "it" : "them"}.` : ""}`
+          ? `Steps with a frame button play on the 3D plate above. ${writtenOnly ? `${writtenOnly} ${unsynced === 1 ? "is" : "are"} written only — not shown in the 3D motion.` : ""}`
           : "Every step is written out. There is no 3D plate for this technique yet."
       }</p>
     </header>
@@ -475,7 +493,13 @@ ${plate}
     <ul class="credits">
       ${
         data
-          ? `<li><span>Motion</span><p>${escapeHtml(t.credits.motion)}. The transition is stored as “${escapeHtml(data.source.transition)}” from “${escapeHtml(data.source.from ?? "")}” to “${escapeHtml(data.source.to ?? "")}”.</p></li>`
+          ? `<li><span>Motion</span><p>${escapeHtml(t.credits.motion)}. ${
+              data.source.segments
+                ? `The clip chains ${data.source.segments.length} GrappleMap transitions in order: ${data.source.segments
+                    .map((s) => `“${escapeHtml(s.transition)}” (line ${s.line}, ${escapeHtml(s.from ?? "start")} → ${escapeHtml(s.to ?? "end")})`)
+                    .join("; ")}.`
+                : `The transition is stored as “${escapeHtml(data.source.transition)}” from “${escapeHtml(data.source.from ?? "")}” to “${escapeHtml(data.source.to ?? "")}”.`
+            }</p></li>`
           : `<li><span>Motion</span><p>${escapeHtml(t.credits.motion)}.</p></li>`
       }
       <li><span>Viewer</span><p>${escapeHtml(t.credits.viewer)}.${data ? " Changes: palette, per-figure colours, tension colour." : ""}</p></li>
@@ -578,7 +602,7 @@ function homePage(): string {
           return `<li class="live-row">
         <a class="live-row__name" href="${base}techniques/${x.slug}/">${escapeHtml(x.title)}</a>
         <span class="live-row__meta">${escapeHtml(x.startingPosition.name)} · ${escapeHtml(cap(x.level.belt))} belt · ${d ? `3D covers ${x.steps.filter((s) => s.frame !== null).length} steps, ` : ""}${x.steps.filter((s) => s.frame === null).length} written steps · ${x.videos.length} videos</span>
-        <span class="live-row__tags">${d ? `<span class="tag tag--3d">Real 3D setup</span>` : `<span class="tag">Text + video</span>`}<span class="tag tag--draft">Not yet coach-reviewed</span></span>
+        <span class="live-row__tags">${d ? `<span class="tag tag--3d">Real 3D motion</span>` : `<span class="tag">Text + video</span>`}<span class="tag tag--draft">Not yet coach-reviewed</span></span>
       </li>`;
         })
         .join("\n      ")}
@@ -644,7 +668,7 @@ function libraryPage(): string {
           <p class="lib-row__summary">${escapeHtml(t.summary)}</p>
         </div>
         <div class="lib-row__tags">
-          ${d ? `<span class="tag tag--3d">Real 3D setup</span>` : `<span class="tag">Text + video</span>`}
+          ${d ? `<span class="tag tag--3d">Real 3D motion</span>` : `<span class="tag">Text + video</span>`}
           <span class="tag tag--draft">Not yet coach-reviewed</span>
         </div>
       </li>`;

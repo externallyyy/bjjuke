@@ -12,7 +12,7 @@
       "confidence": "confirmed",
       "coverage": "setup",
       "checked": "2026-12-26",
-      "viewerNote": "GrappleMap stores 7 poses for this move. The 3D stops at the locked position with the elbow still bent — the finish is in the written steps and the videos below.",
+      "viewerNote": "GrappleMap stores 7 poses for this move. The 3D stops at the locked position with the elbow still bent \u2014 the finish is in the written steps and the videos below.",
       "notes": "Unnamed transition in GrappleMap (its name is '...'), tagged [armbar], moved by the bottom player. 7 stored poses (6 gaps) -> 13 solved frames, keyframes 0-6: closed guard with the opponent at a distance -> arm controlled, hips turned, leg over the head -> arm lock position. Stops with the elbow still bent about 50 degrees: it shows the setup and the locked position, not the finish. View 6 of 7 matches the leg-over-head locked position; the release is only in the written steps."
     },
     "triangle-choke": {
@@ -25,8 +25,16 @@
       "confidence": "confirmed",
       "coverage": "partial",
       "checked": "2026-12-31",
-      "viewerNote": "GrappleMap stores 4 poses for the lock. The 3D starts from the triangle threat and ends at the locked triangle — the setup grips and the squeeze finish are in the written steps and videos below.",
-      "notes": "Viewed in the Phase 0.2 spike (docs/spike/triangle.jpg, docs/DECISIONS.md). Tagged as a choke by submissionKind; moved by the bottom player. 4 stored poses -> 7 solved frames, keyframes 0-3: triangle threat -> legs locked into triangle."
+      "viewerNote": "Two connected GrappleMap transitions: from closed guard while controlling an arm, through climbing the legs, to the locked triangle. It is a no-gi motion and starts from an arm-control/kimura threat rather than a sleeve-and-collar grip. The finish squeeze and release are in the written steps and videos below.",
+      "notes": "Confirmed 2026-12-31 after viewing frames. Chained before: line 5943 (full guard kimura threat -> triangle -> triangle threat, 8 poses, bottom mover) then main line 5336 (triangle threat -> lock -> locked triangle, 4 poses, bottom mover). Frames 0-7 = 5943 keyframes 0-7; frames 7-10 = 5336 keyframes 0-3. Player 1 is bottom/attacker throughout, you=1. No genuine finish or release transition exists from locked triangle; steps 4-5 stay written only.",
+      "before": [
+        {
+          "line": 5943,
+          "transition": "triangle",
+          "from": "full guard kimura threat",
+          "to": "triangle threat"
+        }
+      ]
     },
     "pendulum-sweep": {
       "grapplemap": {
@@ -36,10 +44,18 @@
         "to": "mount"
       },
       "confidence": "confirmed",
-      "coverage": "partial",
+      "coverage": "full",
       "checked": "2026-12-31",
-      "viewerNote": "GrappleMap stores 9 poses for the finish. The 3D starts halfway through the sweep and shows the roll to mount — the grips and the first half are in the written steps and videos below. It is a no-gi motion: collar and sleeve grips are text-only.",
-      "notes": "Viewed in the Phase 0.2 spike (docs/spike/sweep-pendulum.jpg, docs/DECISIONS.md). Tagged [sweep] in GrappleMap, moved by the bottom player. 9 stored poses -> 17 solved frames, keyframes 0-8: halfway pendulum sweep -> mount."
+      "viewerNote": "Two connected GrappleMap transitions: closed guard at a distance, the pendulum sweep start to halfway, then the roll to mount. It is a no-gi motion, so the collar and sleeve grips are in the written steps and videos below.",
+      "notes": "Confirmed 2026-12-31 after viewing frames. Chained with the genuine predecessor line 5571 (distance closed guard -> pendulum sweep start -> halfway pendulum sweep, 5 poses, bottom mover). Main line 5594 (halfway pendulum sweep -> finish -> mount, 9 poses, bottom mover). Frames 0-4 = line 5571 keyframes 0-4; frames 4-12 = line 5594 keyframes 0-8. Both actors align without a player swap; player 1 is bottom and then top, you=1. Chain covers all five written steps; no finish beyond mount is needed.",
+      "before": [
+        {
+          "line": 5571,
+          "transition": "pendulum sweep start",
+          "from": "distance closed guard",
+          "to": "halfway pendulum sweep"
+        }
+      ]
     },
     "butterfly-sweep": {
       "grapplemap": {
@@ -49,10 +65,25 @@
         "to": "mount w/ double unders"
       },
       "confidence": "confirmed",
-      "coverage": "partial",
+      "coverage": "full",
       "checked": "2026-12-31",
-      "viewerNote": "GrappleMap stores 9 poses for the sweep. The 3D starts with the butterfly hooks and double unders engaged and finishes on top — the entry and grip details are in the written steps and videos below.",
-      "notes": "Viewed in the Phase 0.2 spike (docs/DECISIONS.md, t#157). Tagged [butterfly_sweep] in GrappleMap, moved by the bottom player. 9 stored poses -> 17 solved frames, keyframes 0-8: butterflies engaged w/ double unders -> mount w/ double unders."
+      "viewerNote": "Three connected GrappleMap transitions: seated butterfly with double unders, pull forward, engage the hooks, then the sweep to mount. It is the no-gi double-under version: the clip starts already seated with the grips set, and the gi underhook and belt grip in the written steps are not shown.",
+      "notes": "Confirmed 2026-12-31 after viewing frames (raw player 0 is on the bottom with hooks and double unders and comes up on top, so you=0 override; the old bottom=1 default was wrong). Chained before: line 6866 (pull forward, 4 poses), line 7278 (knees not squeezed, 2 poses), then main line 7215 (sweep, 9 poses). Frames 0-3 = 6866 keyframes 0-3; frames 3-4 = 7278 keyframes 0-1; frames 4-12 = 7215 keyframes 0-8. Variant uses double unders rather than gi underhook/belt; clip does not show sitting down or the initial arm wrap.",
+      "you": 0,
+      "before": [
+        {
+          "line": 6866,
+          "transition": "pull forward",
+          "from": "posture broken seated butterfly w/ double unders",
+          "to": "butterfly w/ double under elevation start"
+        },
+        {
+          "line": 7278,
+          "transition": "knees not squeezed",
+          "from": "butterfly w/ double under elevation start",
+          "to": "butterflies engaged w/ double unders"
+        }
+      ]
     },
     "knee-cut-pass": {
       "grapplemap": {
@@ -64,8 +95,16 @@
       "confidence": "confirmed",
       "coverage": "partial",
       "checked": "2026-12-31",
-      "viewerNote": "GrappleMap stores 5 poses for the pass. The 3D starts with the knee inside and ends in side control — the grips and setup are in the written steps and videos below.",
-      "notes": "Viewed in the Phase 0.2 spike (docs/spike/pass-knee-slice.jpg, docs/DECISIONS.md, t#407). Tagged [pass_through,knee_slice] in GrappleMap, moved by the top player. 5 stored poses -> 9 solved frames, keyframes 0-4: knee inside pass -> side control elbow level."
+      "viewerNote": "Two connected GrappleMap transitions: from smashed half guard through the knee-inside pass to side control. It starts with the half guard already smashed, so the stand-up, grips and initial push-knee entry in the written steps are not shown.",
+      "notes": "Confirmed 2026-12-31 after viewing frames. Chained before: line 13045 (smashed traditional half -> knee inside pass, 2 poses, top mover) then main line 13057 (knee inside pass -> pass successful -> side control elbow level, 5 poses, top mover). Frames 0-1 = 13045 keyframes 0-1; frames 1-5 = 13057 keyframes 0-4. Player 0 is top throughout, you=0 (no player swap). Steps 1-2 entry are written only; step 3 starts at frame 0.",
+      "before": [
+        {
+          "line": 13045,
+          "transition": "knee inside pass",
+          "from": "smashed traditional half",
+          "to": "knee inside pass"
+        }
+      ]
     },
     "rear-naked-choke": {
       "grapplemap": {
@@ -78,8 +117,16 @@
       "coverage": "partial",
       "checked": "2026-12-31",
       "you": 1,
-      "viewerNote": "GrappleMap stores 8 poses. The 3D starts seated on the back with the seatbelt and ends with the arm trapped and the rear naked choke locked. GrappleMap labels the top player as the mover, but here the choker is the bottom player, so amber (you) is the choker. The finish detail is in the written steps and videos below.",
-      "notes": "Viewed frame-by-frame 2026-12-31 (t#636). Wrist-to-head distances prove player 1 is the choker while player 0 is the victim, so you=1 override. 8 stored poses -> 15 solved frames, keyframes 0-7: seated back w/ seatbelt -> seated rnc w/ trapped arm. Mapped to rear-naked-choke (grapplemap tag rear_naked_choke)."
+      "viewerNote": "Two connected GrappleMap transitions: a back take to the seated back with seatbelt, then the arm under the chin and the rear naked choke. The clip starts in a scramble before the back is taken and finishes at the squeeze with the arm trapped; the tap and release are in the written steps and videos below.",
+      "notes": "Confirmed 2026-12-31 after viewing frames (raw player 1 chokes player 0, you=1 override). Chained before: line 22587 (null -> backtake -> seated back w/ seatbelt, 4 poses, bottom mover) then main line 18237 (seated back w/ seatbelt -> trap arm and choke -> seated rnc w/ trapped arm, 8 poses, top mover). Frames 0-3 = 22587 keyframes 0-3; frames 3-10 = 18237 keyframes 0-7. Actor check via wrist-to-head distances; chain reorientation must not flip the choker. Release not shown.",
+      "before": [
+        {
+          "line": 22587,
+          "transition": "backtake",
+          "from": null,
+          "to": "seated back w/ seatbelt"
+        }
+      ]
     },
     "arm-triangle-choke": {
       "grapplemap": {
@@ -92,8 +139,16 @@
       "coverage": "partial",
       "checked": "2026-12-31",
       "you": 0,
-      "viewerNote": "GrappleMap stores 5 poses for the arm triangle from side control. The un-named start is a top side-control position; the 3D ends with the arm triangle locked from side control. The setup grip and the squeeze finish are in the written steps and videos below.",
-      "notes": "Viewed frame-by-frame 2026-12-31 (t#833). properties [top], player 0 is the top choker. 5 stored poses -> 9 solved frames, keyframes 0-4: unnamed side-control start -> side control arm triangle. Mapped to arm-triangle-choke."
+      "viewerNote": "Two connected GrappleMap transitions: the arm triangle from top, then mounting to finish from mount. The clip starts in a scramble rather than a settled side control and ends at the mounted arm triangle; the tap and release are in the written steps and videos below.",
+      "notes": "Confirmed 2026-12-31 after viewing frames (raw player 0 is the top choker, you=0). Main line 22861 (null -> arm triangle -> side control arm triangle, 5 poses, top mover) chained with line 9034 (side control arm triangle -> (un)mount -> mounted arm triangle, 5 poses, top+bottom bidirectional). Frames 0-4 = 22861 keyframes 0-4; frames 4-8 = 9034 keyframes 0-4. Raw line 9034 has the opposite player on top, so reorientation swaps players to continue the same physical actors; main is first so you stays 0. Tap/release not shown.",
+      "after": [
+        {
+          "line": 9034,
+          "transition": "(un)mount",
+          "from": "side control arm triangle",
+          "to": "mounted arm triangle"
+        }
+      ]
     },
     "arm-in-guillotine": {
       "grapplemap": {
@@ -106,8 +161,16 @@
       "coverage": "partial",
       "checked": "2026-12-31",
       "you": 0,
-      "viewerNote": "GrappleMap stores 5 poses. The 3D starts as the bottom player comes up into the guillotine and ends with the arm-in guillotine locked. It is a no-gi motion; the closed guard and finishing squeeze are in the written steps and videos below.",
-      "notes": "Viewed frame-by-frame 2026-12-31 (t#416). properties [top], player 0 is the choker. 5 stored poses -> 9 solved frames, keyframes 0-4: bottom coming up into guillotine -> arm-in guillotine. Mapped to arm-in-guillotine."
+      "viewerNote": "Two connected GrappleMap transitions: coming up into the arm-in guillotine, locking it, then the finish. It is a no-gi motion and ends at the finish extension; the tap and release are in the written steps and videos below.",
+      "notes": "Confirmed 2026-12-31 after viewing frames (raw player 0 is the choker in both clips, you=0). Main line 13238 (bottom coming up into guillotine -> arm-in -> arm-in guillotine, 5 poses, quoted top property but player 0 applies) chained with line 13170 (arm-in guillotine -> finish -> null, 3 poses, bottom property, same player 0). Frames 0-4 = 13238 keyframes 0-4; frames 4-6 = 13170 keyframes 0-2. Release not shown.",
+      "after": [
+        {
+          "line": 13170,
+          "transition": "finish",
+          "from": "arm-in guillotine",
+          "to": null
+        }
+      ]
     },
     "toe-hold": {
       "grapplemap": {
@@ -120,8 +183,22 @@
       "coverage": "partial",
       "checked": "2026-12-31",
       "you": 0,
-      "viewerNote": "GrappleMap stores 5 poses. The 3D starts with the toe-hold roll and ends with the toe hold applied. GrappleMap has no top/bottom property here; player 0 is the one applying the hold, so amber (you) is the attacker. The grip details are in the written steps and videos below.",
-      "notes": "Viewed frame-by-frame 2026-12-31 (t#29). No properties; hand-to-ankle distances show player 0 applies the toe hold, so you=0 override. Tagged toehold / kind kneeTwist. 5 stored poses -> 9 solved frames, keyframes 0-4: toe hold roll -> toe hold. Mapped to toe-hold."
+      "viewerNote": "Three connected GrappleMap transitions: from z-guard reaching for the foot, rolling to the toe hold, then rotating the foot. The grip details are in the written steps and videos below.",
+      "notes": "Confirmed 2026-12-31 after viewing frames (no properties; player 0 applies the hold in every segment, you=0). Chained before: line 4118 (z guard vs wrist pin -> top goes for toes -> z guard toe hold threat, 4 poses, top), line 4159 (z guard toe hold threat -> top rolls -> toe hold roll, 3 poses, top), then main line 4174 (toe hold roll -> uncountered -> toe hold, 5 poses). Frames 0-3 = 4118 keyframes 0-3; frames 3-5 = 4159 keyframes 0-2; frames 5-9 = 4174 keyframes 0-4. Release not shown.",
+      "before": [
+        {
+          "line": 4118,
+          "transition": "top goes for toes",
+          "from": "z guard vs wrist pin",
+          "to": "z guard toe hold threat"
+        },
+        {
+          "line": 4159,
+          "transition": "top rolls",
+          "from": "z guard toe hold threat",
+          "to": "toe hold roll"
+        }
+      ]
     },
     "hip-bump-sweep": {
       "grapplemap": {
@@ -134,8 +211,52 @@
       "coverage": "partial",
       "checked": "2026-12-31",
       "you": 1,
-      "viewerNote": "GrappleMap stores 4 poses starting from closed guard at a distance. The 3D shows the hip bump to the hand-post position, not the final roll to mount — use the next-move button below the player to continue to mount. Grip details are in the written steps and videos below.",
-      "notes": "Viewed frame-by-frame 2026-12-31 (t#94). properties [bottom], player 1 is the sweeper. Tagged hip_bump. 4 stored poses -> 7 solved frames, keyframes 0-3: distance closed guard -> hip bump sweep w/ hand post. The downstream GrappleMap transition 6762 (hip bump sweep w/ hand post -> sweep finish -> mount) appears in the next-move list."
+      "viewerNote": "Two connected GrappleMap transitions: the hip bump from closed guard to the hand post, then the finish to mount. The clip starts with the partner already in front of closed guard rather than showing the initial sit-up and hand post; grip details are in the written steps and videos below.",
+      "notes": "Confirmed 2026-12-31 after viewing frames (raw player 1 is the bottom sweeper and comes up to mount, you=1). Main line 5708 (distance closed guard -> hip bump -> hip bump sweep w/ hand post, 4 poses, bottom) chained with line 6762 (hip bump sweep w/ hand post -> sweep finish -> mount, 5 poses, bottom). Frames 0-3 = 5708 keyframes 0-3; frames 3-7 = 6762 keyframes 0-4. Step 1 sit-up/post entry is not separately shown; step 5 now synced at frame 7.",
+      "after": [
+        {
+          "line": 6762,
+          "transition": "sweep finish",
+          "from": "hip bump sweep w/ hand post",
+          "to": "mount"
+        }
+      ]
+    },
+    "double-leg-takedown": {
+      "grapplemap": {
+        "line": 13760,
+        "transition": "takedown",
+        "from": "low double leg",
+        "to": "double leg takedown finish"
+      },
+      "confidence": "confirmed",
+      "coverage": "full",
+      "checked": "2026-12-31",
+      "you": 0,
+      "viewerNote": "Four connected GrappleMap transitions: standing with wrist control, shooting to the low double leg, lifting and landing on top, then settling to a low mount. It shows the whole double leg; the finish is a mount rather than the side control written in step 4, and grip details are in the written steps.",
+      "notes": "Confirmed 2026-12-31 after viewing frames (detailed tags, no top/bottom properties; player 0 is the attacker throughout, so you=0; 11416 end pose matches 38656 start pose within 4 cm). Chained before: line 11416 (symmetric staggered standing -> wrist control to double -> null, 5 poses, detailed), line 38656 (null -> wrist control to double -> low double leg, 2 poses, detailed), then main line 13760 (low double leg -> takedown -> double leg takedown finish, 8 poses, detailed); chained after: line 30164 (double leg takedown finish -> mount low -> low mount, 8 poses, top). Keyframes: 11416 f0-f4 = chain 0-4; 38656 f0-f1 = chain 4-5; 13760 f0-f7 = chain 5-12; 30164 f0-f7 = chain 12-19. No release/tap shown.",
+      "before": [
+        {
+          "line": 11416,
+          "transition": "wrist control to double",
+          "from": "symmetric staggered standing",
+          "to": null
+        },
+        {
+          "line": 38656,
+          "transition": "wrist control to double",
+          "from": null,
+          "to": "low double leg"
+        }
+      ],
+      "after": [
+        {
+          "line": 30164,
+          "transition": "mount low",
+          "from": "double leg takedown finish",
+          "to": "low mount"
+        }
+      ]
     }
   }
 }

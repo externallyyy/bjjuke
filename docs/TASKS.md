@@ -81,17 +81,18 @@ verifiable step. Rules and full requirements live in `docs/SPEC.md` (copy of `PR
 
 ## Phase 3 — Full catalog, guards, positions, position map
 
-- [ ] Add catalog techniques in batches of 10 (chokes, arm/shoulder, legs, sweeps, passes,
-      escapes, takedowns, guards — full minimum list in SPEC section 5); verify each batch
-      (schema, links, safety fields, 3D mapping only where confirmed)
-- [ ] `docs/COVERAGE.md` generated from data
+- [x] Add all 72 catalog technique sheets in batches (chokes, arm/shoulder, legs, sweeps,
+      passes, escapes, takedowns — full list in SPEC section 5); verify each batch (schema,
+      links, safety fields, 3D mapping only where confirmed); 11 have real GrappleMap 3D
+      while 61 stay text + video honestly; all `reviewed:false`
+- [x] `docs/COVERAGE.md` generated from data
 - [ ] Guards pages (what it's for, goals for top/bottom, links to attacks and passes)
 - [ ] Positions pages (same structure)
 - [ ] Position map: explorable graph of positions + "all motion data" explorer for every
       GrappleMap entry, clearly labelled raw community data
-- [ ] Screenshots at 390/1440, critique, fix
-- [ ] Publish; verify live
-- [ ] Commit and push
+- [ ] Screenshots at 390/1440, critique, fix (Phase 3 pages)
+- [x] Phase 3 techniques published live (72 sheets, 11 with 3D); guards/positions/map still pending
+- [x] Commit and push
 
 ## Phase 4 — Exercises, watch/read/listen, glossary, quiz, progress
 

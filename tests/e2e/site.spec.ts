@@ -275,7 +275,8 @@ test.describe("desktop", () => {
     for (const name of ["Pendulum Sweep", "Butterfly Sweep", "Hip Bump Sweep"]) {
       expect(gi3d.join(" ")).toContain(name);
     }
-    await page.locator('select[name="category"]').selectOption("takedown");
+    // no escape sheet has real 3D yet, so this combination is empty
+    await page.locator('select[name="category"]').selectOption("escape");
     await expect(page.locator("[data-library-empty]")).toBeVisible();
     await expect(page.locator("[data-library-count]")).toHaveText(`Showing 0 of ${total} sheets`);
     await page.getByRole("button", { name: /clear filters/i }).click();
@@ -289,11 +290,12 @@ test.describe("desktop", () => {
     await expect(page.locator("[data-lib-row]:visible")).toContainText("Kimura");
     await page.goto("library/?threeD=1");
     await expect(page.locator('input[name="threeD"]')).toBeChecked();
-    await expect(page.locator("[data-library-count]")).toHaveText(new RegExp(`Showing 10 of ${total} sheets`));
-    await expect(page.locator("[data-lib-row]:visible")).toHaveCount(10);
+    await expect(page.locator("[data-library-count]")).toHaveText(new RegExp(`Showing 11 of ${total} sheets`));
+    await expect(page.locator("[data-lib-row]:visible")).toHaveCount(11);
     const threeDNames = await page.locator("[data-lib-row]:visible .lib-row__name").allTextContents();
     expect(threeDNames).toContain("Armbar from Closed Guard");
     expect(threeDNames).toContain("Triangle Choke");
+    expect(threeDNames).toContain("Double Leg Takedown");
     expect(errors).toEqual([]);
   });
 

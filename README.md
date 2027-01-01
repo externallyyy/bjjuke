@@ -8,25 +8,25 @@ A free Brazilian Jiu-Jitsu reference: real 3D from GrappleMap motion data where 
 
 ## What is built so far
 
-Phases 1 and 2 are live: the design system, home page, 20 fundamental technique sheets, a "Start here" introduction and a searchable technique library.
+Phases 1 and 2 are live, and Phase 3 now has all 72 catalog technique sheets written (11 with real 3D motion, 61 text and video only). Guard pages, position pages and the position map are still to come.
 
 - **Home** — a live 3D armbar plate you can spin and scrub, a search box that submits to the library, and what the site promises about real data.
-- **Start here** (`/start-here/`) — what BJJ is, a short sourced history, gi vs no-gi, how a round works, positions and rules, belts and stripes, etiquette, hygiene, tapping and safety, first-class kit, choosing a gym and a first-three-months roadmap linking to all 20 sheets.
-- **Technique library** (`/library/`) — all 20 sheets with filters for category, starting position, gi/no-gi, level and "has 3D motion", plus client-side search over a small prebuilt index (`/data/search-index.json`).
-- **20 fundamental techniques** (`/techniques/<slug>/`):
-  - **Armbar from Closed Guard** — the only one with a 3D plate: a real GrappleMap transition (line 5658) played through a vendored, restyled copy of [bjj3d](https://github.com/matheusmota-dev-br/bjj3d):
+- **Start here** (`/start-here/`) — what BJJ is, a short sourced history, gi vs no-gi, how a round works, positions and rules, belts and stripes, etiquette, hygiene, tapping and safety, first-class kit, choosing a gym and a first-three-months roadmap linking the technique sheets.
+- **Technique library** (`/library/`) — all 72 sheets with filters for category, starting position, gi/no-gi, level and "has 3D motion", plus client-side search over a small prebuilt index (`/data/search-index.json`).
+- **72 technique sheets** (`/techniques/<slug>/`), covering every catalog technique (all chokes, arm/shoulder locks, leg locks, sweeps, passes, escapes, takedowns):
+  - **11 with real GrappleMap 3D** — armbar from closed guard, triangle choke, pendulum sweep, butterfly sweep, knee cut pass, rear naked choke, arm-triangle choke, arm-in guillotine, toe hold, hip bump sweep and double leg takedown. Each plays real public GrappleMap motion through a vendored, restyled copy of [bjj3d](https://github.com/matheusmota-dev-br/bjj3d):
     - drag to rotate, pinch or scroll to zoom, camera presets (Auto, Drag, Side, Top, your eyes, partner's eyes)
     - play / pause, step, scrub, speed 0.25–1.5×, loop, mirror
-    - captions and numbered steps synced to the motion; amber is **you**, cobalt is **your partner**, always with the word beside the colour
-    - six written steps, key details, common mistakes, defences, related techniques, verified videos and a tap-out safety block
-  - **19 text-only sheets** — triangle choke, omoplata, kimura, americana, guillotine choke, straight ankle lock, armbar from mount, scissor sweep, hip bump sweep, pendulum sweep, butterfly sweep, toreando pass, knee cut pass, bridge-and-roll escape, elbow-knee escape, side-control escape, double-leg takedown, single-leg takedown, arm drag. Each has five written steps, key details, common mistakes, defences, related techniques, three verified videos and a safety block. None fakes a 3D plate.
+    - captions and numbered steps synced to real keyframes; amber is **you**, cobalt is **your partner**, always with the word beside the colour
+    - where GrappleMap has consecutive real transitions, the build chains them into one clip (e.g. butterfly sweep 6866→7278→7215, double leg 11416→38656→13760→30164) so more written steps can jump to their actual keyframe. Steps the motion data does not show stay written-only and say so.
+  - **61 text-only sheets** — every technique with no genuine GrappleMap match, or where the real motion does not show it (for example gi-only grips or finishes). None fakes a 3D plate.
 - **Honest limits, shown on the pages:**
-  - The 3D data stops at the locked position with the elbow still bent. The finish is written only; the page says so.
-  - All 60 YouTube videos are verified against YouTube's oEmbed API (title and channel) and embedded only after a click, from `youtube-nocookie.com`.
+  - 3D is real GrappleMap motion only. Some clips stop before the finish or tap; those written steps are marked as not shown in the motion. The armbar, for example, stops at the locked position with no fabricated finish.
+  - All 214 video embeds/links are verified against YouTube's oEmbed API (title and channel) and videos load only after a click, from `youtube-nocookie.com`.
   - `reviewed` is `false` on every record; every sheet carries a "not yet coach-reviewed" note.
   - Without WebGL the 3D page shows a real still render of the plate, the steps and the safety block, and hides the 3D controls. With reduced motion the plate loads paused. Text-only sheets never include a viewer.
 
-The planned catalog is 99 core items (positions, guards, chokes, arm and shoulder locks, leg locks, sweeps, passes, escapes, takedowns); 20 are written so far. Coverage lives in [docs/COVERAGE.md](docs/COVERAGE.md) and the full checklist in [docs/TASKS.md](docs/TASKS.md).
+The planned catalog has 100 items (9 positions, 19 guards and 72 technique sheets); all 72 technique sheets are written, while guard/position pages and the position map are not built yet. Coverage lives in [docs/COVERAGE.md](docs/COVERAGE.md) and the full checklist in [docs/TASKS.md](docs/TASKS.md).
 
 ## Run it locally
 
@@ -89,10 +89,11 @@ Generated and git-ignored: `index.html`, `start-here/`, `library/`, `techniques/
 2. Fill it in honestly. Rules the schema and tests enforce or expect:
    - `reviewed` starts `false`; only the owner or a reviewing coach changes it.
    - A `submission` needs `attack` and `safety`, and safety text must say what it attacks, what it can injure, how to tap and to release on a tap.
-   - Steps tied to the 3D clip use `frame` numbers (keyframe time; first synced step on 0, increasing); steps not in the motion data use `frame: null`.
+   - Steps tied to the 3D clip use `frame` numbers (keyframe time in the built clip; first synced step on 0, increasing); steps not shown in the motion data use `frame: null`.
+  - A mapping may add genuine connected `before`/`after` GrappleMap transitions to chain setup or finish (verify continuity and actors first); `scripts/build-3d-data.ts` reorients and smooths the join and records every line in the credits.
    - Videos need a real 11-character YouTube id; the checked title and channel are verified by `pnpm check-links` and the date is recorded in `checked`.
    - Text may use `{you}` and `{partner}`; they render as amber and cobalt word chips.
-3. 3D is opt-in: add a `data/mapping.json` entry with the GrappleMap line, transition name, from/to names, `confidence: "confirmed"` and `coverage` (`setup` / `partial` / `full`). Only add it after watching the clip yourself; if the motion is not the technique, leave it out and write `frame: null` steps instead.
+3. 3D is opt-in: add a `data/mapping.json` entry with the GrappleMap line, transition name, from/to names, `confidence: "confirmed"`, `coverage` (`setup` / `partial` / `full`) and, when GrappleMap has genuine connected transitions, `before`/`after` segments. Only add it after watching the clip yourself; if the motion is not the technique, leave it out and write `frame: null` steps instead.
 4. Run `pnpm test`, then `pnpm build`, then `pnpm coverage`.
 
 ## Deploy
