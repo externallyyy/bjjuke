@@ -1,0 +1,144 @@
+{
+  "slug": "elevator-sweep",
+  "title": "Elevator Sweep",
+  "summary": "How to sweep from closed guard when your partner stands: opening the guard, hooking behind their knee and lifting the leg across while you come up on top.",
+  "category": "sweep",
+  "categoryLabel": "Sweep",
+  "startingPosition": {
+    "slug": "closed-guard",
+    "name": "Closed guard"
+  },
+  "gi": "gi",
+  "level": {
+    "belt": "white",
+    "label": "Fundamental"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "safety": {
+    "attacks": "Nothing is locked. The risks are landing awkwardly on your shoulder as you come up, or a knee getting twisted as the hook lifts the leg.",
+    "canInjure": [
+      "Shoulder or wrist from posting on the mat",
+      "Knee if the hook twists the leg instead of lifting it",
+      "Head bump if you come up too close to your partner"
+    ],
+    "tap": "If your knee or ankle is twisted in the hook, tap early and ask to reset the position.",
+    "release": "Come up under control and release the hook and grips once {partner} is down. Offer a hand and check their knee is fine before resetting."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Break posture and grip the sleeves",
+      "text": "From closed guard, control both sleeves or a sleeve and collar and pull {partner} forward so they cannot posture tall."
+    },
+    {
+      "frame": null,
+      "title": "Open guard and place the hooks as they stand",
+      "text": "When {partner} stands, open your legs. Put one foot on their hip and the other hook behind their knee, while keeping your grips."
+    },
+    {
+      "frame": null,
+      "title": "Lift with the hook and push with the hip",
+      "text": "Drive the hooking leg up and across while pushing the hip foot. This lifts {partner}'s leg and tips them to the side."
+    },
+    {
+      "frame": null,
+      "title": "Come up on top",
+      "text": "As they fall, swing your leg through and come up to your knees or feet on top while keeping a sleeve or head control."
+    },
+    {
+      "frame": null,
+      "title": "Settle and release",
+      "text": "Take top position with your weight balanced over them, then release the grips. If {you} are swept, tuck your chin and roll to your side."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Hook behind the knee, not the thigh",
+      "text": "The hooking foot goes behind the knee so lifting your leg bends theirs and takes away their base."
+    },
+    {
+      "title": "Keep your own hip off the mat",
+      "text": "Sit up slightly or roll onto your hip as you lift. Staying flat lets them step over your hook."
+    },
+    {
+      "title": "Use both grips to steer the fall",
+      "text": "Pull the sleeve on the hook side as you lift. The grip stops them posting their hand to base out."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Hooking too shallow",
+      "fix": "Fix: push your foot deep behind the knee until your calf touches theirs."
+    },
+    {
+      "mistake": "Lifting with a straight leg",
+      "fix": "Fix: bend your knee and drive the hook up toward your chest. A straight leg lift has no power."
+    },
+    {
+      "mistake": "Coming up before they are off balance",
+      "fix": "Fix: lift and push until they tip, then come up. Standing too early lets them step out."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Keep your elbows tight and posture",
+      "text": "Do not let {partner} extend your arms. Squeeze your elbows to your ribs and keep your head up."
+    },
+    {
+      "title": "Step back as they open guard",
+      "text": "When {partner} opens their guard, step back with one leg so the hook cannot get behind your knee."
+    },
+    {
+      "title": "Crush the hook with your knee",
+      "text": "If the foot hooks behind your knee, press your knee toward the mat to pin it and circle your leg free."
+    }
+  ],
+  "related": [
+    {
+      "name": "Scissor Sweep",
+      "slug": "scissor-sweep",
+      "note": "The sweep to use before your partner stands."
+    },
+    {
+      "name": "Tripod Sweep",
+      "slug": "tripod-sweep",
+      "note": "Another sweep when they stand but you are sitting in open guard."
+    },
+    {
+      "name": "Pendulum Sweep",
+      "slug": "pendulum-sweep",
+      "note": "A bigger sweeping motion using a similar hook."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "awCHI_VFJQI",
+      "title": "How to Do the Elevator Sweep in BJJ - Step by Step Guide",
+      "channel": "Chattanooga Jiu-Jitsu Academy",
+      "focus": "Step by step",
+      "note": "Chattanooga Jiu-Jitsu Academy shows the elevator sweep step by step.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "1SHqZc_PEOw",
+      "title": "Gracie Insider June 2007 - Elevator Hook Sweep",
+      "channel": "Gracie Jiu-jitsu Academy",
+      "focus": "Classic detail",
+      "note": "Gracie Jiu-Jitsu Academy explains the elevator hook sweep.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "Xxp-riIBtfg",
+      "title": "Cross-Choke / Elevator Sweep - Attacking with a Dilemma (BJJ)",
+      "channel": "Brian Glick",
+      "focus": "Dilemma",
+      "note": "Brian Glick shows how the elevator sweep pairs with a cross choke.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

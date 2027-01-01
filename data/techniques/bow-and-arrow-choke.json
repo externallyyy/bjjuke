@@ -1,0 +1,153 @@
+{
+  "slug": "bow-and-arrow-choke",
+  "title": "Bow and Arrow Choke",
+  "summary": "How to finish the bow and arrow choke from back control: collar and pants grips, the roll to the side, and the leg extension that finishes it, with safety notes.",
+  "category": "submission",
+  "categoryLabel": "Submission",
+  "startingPosition": {
+    "slug": "back-control",
+    "name": "Back control"
+  },
+  "gi": "gi",
+  "level": {
+    "belt": "blue",
+    "label": "Intermediate"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "attack": {
+    "name": "Bow and arrow choke",
+    "targets": [
+      "Carotid arteries",
+      "Neck"
+    ],
+    "mechanism": "Blood choke: {partner}'s own shoulder and your collar grip close one side of the neck while your forearm/thumb closes the other as you extend your leg like drawing a bow"
+  },
+  "safety": {
+    "attacks": "The sides of the neck. {partner}'s own shoulder and your collar grip close the neck from each side; the choke is tight before it hurts, so it can put them to sleep quickly.",
+    "canInjure": [
+      "Carotid arteries",
+      "Neck muscles",
+      "Knee or ankle of the leg you control if you twist it",
+      "Neck if the collar is pulled with a jerk"
+    ],
+    "tap": "Tap early — with your hand or your voice — once the collar is set and your leg is captured. It is a blood choke and comes on fast.",
+    "release": "Release at once when {partner} taps. Let go of the pants leg and collar, lower your hooks and let them roll onto their side to breathe."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Take the back and secure the seatbelt",
+      "text": "{you} start on {partner}'s back with the seatbelt grip and at least one hook. Keep your chest tight to their back and your head on the choking-arm side."
+    },
+    {
+      "frame": null,
+      "title": "Feed the collar grip",
+      "text": "Take the collar behind the neck with your palm facing up, four fingers deep inside the collar. Your elbow stays close to their shoulder so they cannot turn into you."
+    },
+    {
+      "frame": null,
+      "title": "Grab the pants leg and kick the hook through",
+      "text": "With your other hand grab {partner}'s pants at the knee of the same-side leg. Kick your own hook through on that side and start to roll onto your side, taking them with you."
+    },
+    {
+      "frame": null,
+      "title": "Extend the leg and draw the bow",
+      "text": "Straighten your leg against theirs while pulling the collar toward your chest and keeping your chest glued to their back. The leg extension and the collar grip squeeze the neck from both sides."
+    },
+    {
+      "frame": null,
+      "title": "Release on the tap",
+      "text": "When {partner} taps, open the collar and leg grips immediately. If {you} are caught, tap early and protect your neck as you roll to your side."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "The pants grip is your bow",
+      "text": "The collar is the string and their leg is the bow. If you never grab the pants at the knee, there is nothing to extend against and the choke stays loose."
+    },
+    {
+      "title": "Palm up, deep in the collar",
+      "text": "Slide four fingers deep behind the neck with the palm up before rolling. A shallow grip lets them strip it or turn their chin away."
+    },
+    {
+      "title": "Chest glued to the back",
+      "text": "Stay tight on {partner}'s back as you roll to your side. Space between your chest and their back lets them turn and slip out."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Grabbing the collar shallow",
+      "fix": "Fix: feed the grip deeper behind the neck until your thumb is by their ear. If the grip is shallow, reset and re-grip before rolling."
+    },
+    {
+      "mistake": "Rolling flat without the leg grip",
+      "fix": "Fix: grab the pants at the knee first and use that grip to extend their leg as you roll. Do not just roll to your side."
+    },
+    {
+      "mistake": "Lifting your chest off their back",
+      "fix": "Fix: keep your chest on {partner} as you angle off. Use your hooks and shoulder pressure to stay attached."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Two hands on the choking wrist",
+      "text": "Grab {partner}'s collar hand with both hands and pin it to your chest before they can establish the pants grip."
+    },
+    {
+      "title": "Kick your leg free early",
+      "text": "As soon as a hand grabs your pants at the knee, kick your leg straight and clear. Deny the bow before they roll."
+    },
+    {
+      "title": "Turn into them and recover guard",
+      "text": "If the collar is not deep yet, turn toward the choking arm, tuck your chin and swing your legs around to recover guard."
+    }
+  ],
+  "related": [
+    {
+      "name": "Rear Naked Choke",
+      "slug": "rear-naked-choke",
+      "note": "The no-gi version of the back choke, finished with a rear-naked grip."
+    },
+    {
+      "name": "Cross Collar Choke",
+      "slug": "cross-collar-choke",
+      "note": "Another gi collar choke that finishes from mount."
+    },
+    {
+      "name": "Baseball Bat Choke",
+      "slug": "baseball-bat-choke",
+      "note": "A collar choke using two lapel grips instead of a back take."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "M-tP5I6fwvs",
+      "title": "How To Do A Bow & Arrow Choke | BJJ Fundamentals",
+      "channel": "Jordan Teaches Jiujitsu",
+      "focus": "Fundamentals",
+      "note": "Jordan Teaches Jiujitsu breaks the bow and arrow down from the back.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "yrUXIujVGTM",
+      "title": "Bow and Arrow Choke (Lachlan Giles)",
+      "channel": "Absolute MMA St Kilda - Melbourne",
+      "focus": "Full technique",
+      "note": "Lachlan Giles shows the entry, grips and finish from back control.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "_CAPhaAMm1U",
+      "title": "How to Make the Bow and Arrow Choke As Powerful as Possible!",
+      "channel": "Stephan Kesting",
+      "focus": "Finish detail",
+      "note": "Stephan Kesting explains how to make the bow and arrow as powerful as possible.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

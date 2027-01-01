@@ -1,0 +1,144 @@
+{
+  "slug": "sickle-sweep",
+  "title": "Sickle Sweep",
+  "summary": "How to finish the sickle sweep from seated open guard: gripping the ankle and sleeve, hooking the far knee with your shin and cutting it out while you come up on top.",
+  "category": "sweep",
+  "categoryLabel": "Sweep",
+  "startingPosition": {
+    "slug": "seated-guard",
+    "name": "Seated guard"
+  },
+  "gi": "gi",
+  "level": {
+    "belt": "white",
+    "label": "Fundamental"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "safety": {
+    "attacks": "Nothing is locked. The main risks are a hard fall onto the hip or shoulder and knees knocking together as the legs cross.",
+    "canInjure": [
+      "Hip or shoulder from a hard side fall",
+      "Knees if the shin makes hard contact with the knee",
+      "Ankles if a foot is trapped under the falling partner"
+    ],
+    "tap": "If your leg gets jammed under {partner} as they fall, tap early and reset. Do not try to pull a pinned knee free.",
+    "release": "Release the ankle and sleeve as soon as {partner} is down. Come up slowly, check they are okay and keep your knees off their face."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Sit up and grip ankle and sleeve",
+      "text": "From seated guard, control {partner}'s ankle with one hand and their sleeve or trouser leg with the other. Sit on your hip with your chest up."
+    },
+    {
+      "frame": null,
+      "title": "Place the sickle hook behind the far knee",
+      "text": "Put one foot on {partner}'s hip and swing your other shin behind their far knee, hooking the calf against the back of the knee."
+    },
+    {
+      "frame": null,
+      "title": "Push the hip and cut the knee across",
+      "text": "Push their hip with your foot while your shin pulls their far knee across the centre line. Their leg is cut out from under them."
+    },
+    {
+      "frame": null,
+      "title": "Come up over the top",
+      "text": "As {partner} falls to their side, post your hand, lift your hips and come up on top or to your feet, keeping the leg controlled."
+    },
+    {
+      "frame": null,
+      "title": "Settle and release",
+      "text": "Take top position with your weight over them and let the grips go. If {you} are swept, tuck your elbow and roll with the fall."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Hook the knee, not the thigh",
+      "text": "The lower leg hooks behind the knee so the shin can cut the leg across. Placing the foot on the thigh has no leverage."
+    },
+    {
+      "title": "Angle your body off the centre line",
+      "text": "Shift your hips slightly to the side as you cut the knee. Moving off the line lets the leg fold across instead of forcing against their base."
+    },
+    {
+      "title": "Lead with the hip push",
+      "text": "The foot on the hip starts the fall and the shin finishes it. Push first, then cut the knee."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Keeping your back flat on the mat",
+      "fix": "Fix: sit up on one hip so your legs have room to push and hook. Lying flat kills the angle."
+    },
+    {
+      "mistake": "Trying to kick the leg sideways",
+      "fix": "Fix: push the hip and pull the knee across with your shin. A straight-leg kick just lets them step over."
+    },
+    {
+      "mistake": "Leaving the sleeve grip loose",
+      "fix": "Fix: keep the sleeve or pant grip tight to your ribs so {partner} cannot post their hand and base out."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Keep your far knee away from the hook",
+      "text": "Stand with a wide base and do not let {partner}'s shin slip behind your far knee. Step back and strip the foot off your hip."
+    },
+    {
+      "title": "Post on the sleeve side",
+      "text": "If your far leg is cut, post your hand on the mat and sit your hip back to stop the tip."
+    },
+    {
+      "title": "Drop your knee onto their hook",
+      "text": "Pin their shin to the mat with your knee to stop the cut, then circle your foot free."
+    }
+  ],
+  "related": [
+    {
+      "name": "Tripod Sweep",
+      "slug": "tripod-sweep",
+      "note": "The pair sweep: push the hip instead of cutting the knee."
+    },
+    {
+      "name": "Scissor Sweep",
+      "slug": "scissor-sweep",
+      "note": "The closed-guard version of the same cutting-leg idea."
+    },
+    {
+      "name": "Butterfly Sweep",
+      "slug": "butterfly-sweep",
+      "note": "Another seated-guard sweep when both hooks are in."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "WryGCOlJMZ4",
+      "title": "Sickle Sweep by Erika Dawn",
+      "channel": "BJJ Fanatics",
+      "focus": "Full technique",
+      "note": "Erika Dawn teaches the sickle sweep on BJJ Fanatics.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "IQoEx62ERRw",
+      "title": "Sickle Sweep Jiu Jitsu Move by Chad Lyman",
+      "channel": "BJJ Fanatics",
+      "focus": "Step by step",
+      "note": "Chad Lyman breaks down the sickle sweep on BJJ Fanatics.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "MV0iZDE1izc",
+      "title": "Emily Kwok - Sickle Sweep from Open Guard - BJJ Weekly #056",
+      "channel": "bjjweekly",
+      "focus": "Open guard detail",
+      "note": "Emily Kwok shows the sickle sweep from open guard for BJJ Weekly.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

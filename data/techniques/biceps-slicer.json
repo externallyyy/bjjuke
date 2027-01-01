@@ -1,0 +1,153 @@
+{
+  "slug": "biceps-slicer",
+  "title": "Biceps Slicer",
+  "summary": "How to use the biceps slicer when a partner defends an armbar by clasping their hands: threading the forearm, locking the grip and extending slowly, with safety notes.",
+  "category": "submission",
+  "categoryLabel": "Submission",
+  "startingPosition": {
+    "slug": "side-control",
+    "name": "Side control"
+  },
+  "gi": "both",
+  "level": {
+    "belt": "purple",
+    "label": "Advanced"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "attack": {
+    "name": "Biceps slicer",
+    "targets": [
+      "Biceps muscle",
+      "Elbow joint"
+    ],
+    "mechanism": "Compression lock: your forearm or shin wedges into the crook of {partner}'s elbow and you pull their wrist away, crushing the biceps against your bone"
+  },
+  "safety": {
+    "attacks": "The biceps muscle and the elbow joint. The pressure comes from a hard bone wedged into the soft muscle, so it is very painful and can tear tissue.",
+    "canInjure": [
+      "Biceps muscle tear",
+      "Elbow ligaments",
+      "Brachialis muscle",
+      "Nerve compression"
+    ],
+    "tap": "Tap early and clearly as soon as the forearm is wedged in. Do not wait for the pain to build, and never let it be applied fast.",
+    "release": "Release at once when {partner} taps. Slide your forearm out slowly and let them straighten their arm at their own pace."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Recognise the clasped-hands defence",
+      "text": "When {partner} defends an armbar by clasping their hands, do not force the arm. Keep your leg control and look for the gap at their elbow."
+    },
+    {
+      "frame": null,
+      "title": "Thread your forearm into the elbow crook",
+      "text": "Slide your forearm under their wrist and into the crook of their elbow, palm toward your own face. Your forearm should sit against the biceps."
+    },
+    {
+      "frame": null,
+      "title": "Lock your grip",
+      "text": "Grab your own wrist or forearm with your other hand (or grab their wrist) so your forearm stays wedged in the elbow. Keep your elbow tight to your ribs."
+    },
+    {
+      "frame": null,
+      "title": "Extend your body slowly",
+      "text": "Lean back or push off your legs while keeping the wedge in place. The pull on their wrist compresses the biceps against your forearm."
+    },
+    {
+      "frame": null,
+      "title": "Release on the tap",
+      "text": "When {partner} taps, stop extending and slide your forearm out slowly. If {you} are caught, tap immediately — this lock hurts before it does."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Look for the gap",
+      "text": "The slicer is available when your partner clasps their hands and their elbow opens slightly. If their arm is completely tight, improve your angle first."
+    },
+    {
+      "title": "Bone on muscle",
+      "text": "Your forearm bone should press into the biceps belly, not the elbow tip. Adjust your depth before you pull."
+    },
+    {
+      "title": "Slow is safe",
+      "text": "Apply the pressure over several seconds so your partner can tap in time. A fast biceps slicer is how people get torn muscles."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Forcing the wrist free",
+      "fix": "Fix: stop fighting the clasped hands and thread your forearm into the elbow instead. The slicer works because they are holding on."
+    },
+    {
+      "mistake": "Wedge too shallow",
+      "fix": "Fix: slide your forearm all the way to the crook of the elbow before you pull. A shallow wedge just slips off."
+    },
+    {
+      "mistake": "Cranking fast",
+      "fix": "Fix: extend slowly and watch for the tap. This is a compression lock on muscle tissue, not a submission to rip on."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Let go early",
+      "text": "Open your clasped hands as soon as you feel a forearm sliding into your elbow. Holding the grip is what gives them the slicer."
+    },
+    {
+      "title": "Keep your elbow tight and stacked",
+      "text": "Keep your elbow glued to your ribs and stack {partner} so they cannot thread their arm through."
+    },
+    {
+      "title": "Tap immediately",
+      "text": "The biceps slicer is painful early. Tap as soon as your forearm is wedged, then reset."
+    }
+  ],
+  "related": [
+    {
+      "name": "Armbar from Side Control",
+      "slug": "armbar-from-side-control",
+      "note": "The armbar the slicer is usually combined with."
+    },
+    {
+      "name": "Straight Armlock",
+      "slug": "straight-armlock",
+      "note": "Another elbow attack when the arm is straight."
+    },
+    {
+      "name": "Calf Slicer",
+      "slug": "calf-slicer",
+      "note": "The same compression-lock principle applied to the leg."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "he0KL-uMHmM",
+      "title": "Biceps Slicer from Armbar - Crush the biceps if you can't break Grip - advanced BJJ for MMA",
+      "channel": "Peter Mettler Martial Arts",
+      "focus": "From the armbar",
+      "note": "Peter Mettler shows the biceps slicer when the armbar grip is defended.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "eMCjH0yGuug",
+      "title": "Aggressive Bottom Side Bicep Slicer - ZombieProofBJJ (NoGi)",
+      "channel": "ZombieProofBJJ",
+      "focus": "Variations",
+      "note": "ZombieProofBJJ demonstrates the bottom-side biceps slicer.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "cT1DXGE8CsI",
+      "title": "Bicep Slicer by Daniel Wanderley",
+      "channel": "BJJ Fanatics",
+      "focus": "Full technique",
+      "note": "Daniel Wanderley teaches the bicep slicer on BJJ Fanatics.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

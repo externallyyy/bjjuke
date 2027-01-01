@@ -1,0 +1,144 @@
+{
+  "slug": "osoto-gari",
+  "title": "Osoto Gari",
+  "summary": "How to throw with osoto-gari: gripping the collar and sleeve, breaking posture and reaping the far leg while you drive forward to land in top position.",
+  "category": "takedown",
+  "categoryLabel": "Takedown",
+  "startingPosition": {
+    "slug": "standing",
+    "name": "Standing"
+  },
+  "gi": "gi",
+  "level": {
+    "belt": "blue",
+    "label": "Intermediate"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "safety": {
+    "attacks": "A major reap throw. The risks are a hard backward fall onto the head or neck and a knee collision if the reaping leg is done carelessly.",
+    "canInjure": [
+      "Head or neck from a hard backwards fall",
+      "Knees if legs collide",
+      "Shoulder or wrist from posting on the mat"
+    ],
+    "tap": "If your neck or knee is at risk during the throw, tap early. Ask to drill it on crash mats first.",
+    "release": "After the throw, release the collar and sleeve, check {partner} is okay and make sure your weight is not on their neck or head."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Grip the collar and sleeve",
+      "text": "Take a deep collar grip with your right hand and control {partner}'s left sleeve with your left, below their elbow, and set a staggered stance."
+    },
+    {
+      "frame": null,
+      "title": "Step outside and reap the far leg",
+      "text": "Step your left foot forward and swing your right leg behind {partner}'s far (right) leg, keeping their leg close to your body."
+    },
+    {
+      "frame": null,
+      "title": "Break posture and drive forward",
+      "text": "Pull the collar down and toward your chest while pressing {partner}'s sleeve across. Drive your chest and shoulder forward so they fall onto their back corner."
+    },
+    {
+      "frame": null,
+      "title": "Sweep the support leg out",
+      "text": "Reap their far leg backward with your calf and thigh, keeping your head over theirs as they fall."
+    },
+    {
+      "frame": null,
+      "title": "Land in top position and release",
+      "text": "Follow them down into a top position, keep your balance and release your grips once you are settled."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Leg close to theirs",
+      "text": "The reaping leg must touch the back of their leg; a loose swing has no leverage."
+    },
+    {
+      "title": "Head over their head",
+      "text": "Lean your head and chest forward over {partner}'s shoulder to drive their posture back."
+    },
+    {
+      "title": "Sleeve pull controls the fall",
+      "text": "Pull their sleeve down and across so they cannot post their hand behind them."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Throwing with your hips too far forward",
+      "fix": "Fix: keep your head over theirs and drive forward as a unit."
+    },
+    {
+      "mistake": "Reaping too far from their leg",
+      "fix": "Fix: close the gap before the reap; the leg has to be right behind theirs."
+    },
+    {
+      "mistake": "No kuzushi before the reap",
+      "fix": "Fix: break their posture back first, then reap. Otherwise they step out."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Step around the reaping leg",
+      "text": "As soon as you feel the leg swing behind, step your far leg back and turn out."
+    },
+    {
+      "title": "Posture and stiff arm",
+      "text": "Stand tall, push {partner}'s shoulder back and strip the sleeve grip before they break your posture."
+    },
+    {
+      "title": "Counter-reap or square the hips",
+      "text": "If they get the collars, turn your hips square and step around to avoid the backward angle."
+    }
+  ],
+  "related": [
+    {
+      "name": "Uchi Mata",
+      "slug": "uchi-mata",
+      "note": "The inner-leg throw that pairs with osoto."
+    },
+    {
+      "name": "Seoi Nage",
+      "slug": "seoi-nage",
+      "note": "The shoulder throw off the same grips."
+    },
+    {
+      "name": "Collar Drag",
+      "slug": "collar-drag",
+      "note": "A low-risk gi takedown off the same collar grip."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "ommBYBxcCuE",
+      "title": "Osoto Gari's Most Important Detail",
+      "channel": "Shintaro Higashi",
+      "focus": "Key detail",
+      "note": "Shintaro Higashi explains the most important detail in osoto gari.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "c-A_nP7mKAc",
+      "title": "大外刈 / O-soto-gari",
+      "channel": "KODOKAN",
+      "focus": "Classic form",
+      "note": "Kodokan demonstrates the traditional osoto-gari throw.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "f9urF0uIYi8",
+      "title": "Osoto Gari by Travis Stevens & Jimmy Pedro",
+      "channel": "JudoFanatics",
+      "focus": "Full breakdown",
+      "note": "Travis Stevens and Jimmy Pedro teach osoto gari on JudoFanatics.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

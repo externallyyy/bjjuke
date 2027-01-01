@@ -1,0 +1,144 @@
+{
+  "slug": "back-escape",
+  "title": "Back Escape",
+  "summary": "How to escape back control before the choke: protecting your neck, clearing the hooks and hip-escaping to your shoulder to recover half guard or closed guard.",
+  "category": "escape",
+  "categoryLabel": "Escape",
+  "startingPosition": {
+    "slug": "back-control",
+    "name": "Back control"
+  },
+  "gi": "both",
+  "level": {
+    "belt": "white",
+    "label": "Fundamental"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "safety": {
+    "attacks": "A blood choke from behind. The grips can put you to sleep very fast and you may not feel pain before it happens.",
+    "canInjure": [
+      "Carotid arteries",
+      "Neck if the choke is cranked rather than squeezed",
+      "Jaw if the forearm digs under the chin"
+    ],
+    "tap": "Tap early — with your hand or your voice — the moment the choke locks. Do not try to fight through a locked rear naked choke.",
+    "release": "Release the choke the instant {partner} taps, open your hooks and let them turn to their side to breathe. Never sink a choke when their hands are trapped."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Tuck your chin and fight the hands",
+      "text": "Pull your chin down toward your chest and grip {partner}'s choking wrist with both hands. Keep their arm at chest height so it cannot slide under your chin."
+    },
+    {
+      "frame": null,
+      "title": "Clear the hooks from your thighs",
+      "text": "Kick your legs free, one hook at a time. Stay long and heavy in your hips so {partner} cannot roll you flat."
+    },
+    {
+      "frame": null,
+      "title": "Slide your shoulders to the mat on the choking-arm side",
+      "text": "Move your hips down toward the mat and put your shoulder on the floor on the side of their choking arm. That opens an angle to turn into them."
+    },
+    {
+      "frame": null,
+      "title": "Turn into your partner and recover guard",
+      "text": "Hip-escape and turn toward the choking arm, bringing your knees between you and {partner}. Even recovering half guard or a knee shield ends the back exposure and the choke."
+    },
+    {
+      "frame": null,
+      "title": "Settle and reset",
+      "text": "Once you are facing {partner}, keep your elbows tight and your chin protected. If {you} are caught with the choke locked, tap early and reset."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Chin down and hands on the wrist first",
+      "text": "The choke is the first danger, the hooks are second. Stop the choking arm before you worry about the legs."
+    },
+    {
+      "title": "Shoulder to the mat on the choking-arm side",
+      "text": "You escape to the side of the choking arm, because that is the only direction the arm lets you turn without giving them more leverage."
+    },
+    {
+      "title": "Clear hips, not shoulders",
+      "text": "Slide your hips down toward the mat before you turn. If your hips stay high, {partner} follows your back and re-takes the position."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Fighting the hooks before the hands",
+      "fix": "Fix: defend the neck first. Hooks alone do not finish you; the choke does."
+    },
+    {
+      "mistake": "Turning away from the choking arm",
+      "fix": "Fix: turn toward the choking arm and get your shoulder to the mat on that side."
+    },
+    {
+      "mistake": "Arching your neck",
+      "fix": "Fix: tuck your chin and keep your neck long and neutral; arching pushes your neck into the forearm."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Keep your hooks tight and chest glued to their back",
+      "text": "If {partner} tries to slide down, follow them with your chest and hooks so the back stays attached."
+    },
+    {
+      "title": "Stay on top and never let them turn in",
+      "text": "When they start to turn, put your shoulder into them and re-flatten them before they can face you."
+    },
+    {
+      "title": "Re-take the seatbelt and switch to the choke",
+      "text": "If they turn and clear a hook, immediately re-punch your arm under their armpit and lock the choke again."
+    }
+  ],
+  "related": [
+    {
+      "name": "Rear Naked Choke",
+      "slug": "rear-naked-choke",
+      "note": "The choke this escape defends against."
+    },
+    {
+      "name": "Bridge and Roll Escape",
+      "slug": "bridge-and-roll-escape",
+      "note": "The basic escape when you are under mount instead of behind."
+    },
+    {
+      "name": "Side Control Escape",
+      "slug": "side-control-escape",
+      "note": "The next escape to know once you are on your back."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "N6lKNqUOZoY",
+      "title": "How to Escape the Back EVERY TIME | Jiu Jitsu Back Escape System",
+      "channel": "Matt Arroyo Jiu Jitsu ",
+      "focus": "Full system",
+      "note": "Matt Arroyo shows his complete back escape system.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "3Jd2llamfl8",
+      "title": "Explain back control escape like I'm 5 years old",
+      "channel": "JeanJacquesMachado",
+      "focus": "Simple breakdown",
+      "note": "Jean Jacques Machado explains back control escapes simply.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "Y113xweZTWo",
+      "title": "3 Ways To Defend Your Back No Gi by ADCC Champion Matheus Diniz",
+      "channel": "Bernardo Faria BJJ Fanatics",
+      "focus": "No-gi defence",
+      "note": "Matheus Diniz shows three ways to defend your back in no-gi.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "slug": "loop-choke",
+  "title": "Loop Choke",
+  "summary": "How to set up and finish the loop choke from closed guard: the deep collar grip, breaking posture, climbing the legs and rolling to close the loop, with safety notes.",
+  "category": "submission",
+  "categoryLabel": "Submission",
+  "startingPosition": {
+    "slug": "closed-guard",
+    "name": "Closed guard"
+  },
+  "gi": "gi",
+  "level": {
+    "belt": "blue",
+    "label": "Intermediate"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "attack": {
+    "name": "Loop choke",
+    "targets": [
+      "Carotid arteries",
+      "Neck"
+    ],
+    "mechanism": "Blood choke: a deep collar grip loops around the neck while you turn onto your side, using the collar and their own shoulder to close one side while your forearm closes the other"
+  },
+  "safety": {
+    "attacks": "The sides of the neck through the collar, with extra pressure from your forearm. The finish can be tight and sudden once you turn onto your side.",
+    "canInjure": [
+      "Carotid arteries",
+      "Neck muscles",
+      "Neck if the grip is applied as a crank rather than a squeeze"
+    ],
+    "tap": "Tap early once the collar is deep and your partner starts climbing their legs. Do not wait to see if you can ride it out.",
+    "release": "Release at once when {partner} taps. Open the collar grip, unwind onto your back and let them breathe."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Get a deep cross-collar grip",
+      "text": "From closed guard, feed one hand palm-up deep behind {partner}'s neck, four fingers in the collar. Keep your elbow tight so the grip cannot be stripped."
+    },
+    {
+      "frame": null,
+      "title": "Break posture and close the loop",
+      "text": "With your other hand grip their far collar or your own wrist and pull them forward. Close your guard and pull their head down and to the side of your choking arm."
+    },
+    {
+      "frame": null,
+      "title": "Climb your legs toward their back",
+      "text": "Shift your hips to one side and walk your legs up {partner}'s back or shoulder, keeping their posture broken the whole time."
+    },
+    {
+      "frame": null,
+      "title": "Turn onto your side and drop the elbow",
+      "text": "Turn onto your side or knee and bring the gripping elbow down toward the mat. That closes the loop around their neck and squeezes."
+    },
+    {
+      "frame": null,
+      "title": "Release on the tap",
+      "text": "When {partner} taps, open your collar grip and lower your legs at once. If {you} are caught, tap early and keep your chin tucked."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Deep grip before anything else",
+      "text": "The loop choke lives or dies on the first collar grip. Get four fingers deep behind the neck before you try to pull them down."
+    },
+    {
+      "title": "Climb the legs to keep them trapped",
+      "text": "Walking your legs up their back stops them from posturing out and lets you turn onto your side with their head still trapped."
+    },
+    {
+      "title": "Turn your body, not your wrist",
+      "text": "The finish comes from turning your body onto your side and dropping the elbow, not from twisting your wrist against their neck."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Shallow collar grip",
+      "fix": "Fix: re-grip deeper or switch hands. A shallow grip slides off as soon as you climb your legs."
+    },
+    {
+      "mistake": "Staying flat on your back",
+      "fix": "Fix: turn onto your side or knee as you finish. Staying flat gives {partner} room to posture and stack you."
+    },
+    {
+      "mistake": "Not breaking posture first",
+      "fix": "Fix: pull {partner} forward with the second hand before closing the loop. If they sit up, the choke is not there."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Posture up before the grip is deep",
+      "text": "Keep your hands on {partner}'s hips or chest and sit up before they seat the collar grip."
+    },
+    {
+      "title": "Strip the collar grip with two hands",
+      "text": "Grab their wrist with both hands and peel the grip off your neck before they can break your posture."
+    },
+    {
+      "title": "Keep your elbow tight and circle away",
+      "text": "Do not let them climb your back. Keep your elbows in, posture to the side away from the choking arm and recover a safe base."
+    }
+  ],
+  "related": [
+    {
+      "name": "Cross Collar Choke",
+      "slug": "cross-collar-choke",
+      "note": "The simpler collar choke from mount."
+    },
+    {
+      "name": "Bow and Arrow Choke",
+      "slug": "bow-and-arrow-choke",
+      "note": "Another gi collar choke finished by rolling to the side."
+    },
+    {
+      "name": "Guillotine Choke",
+      "slug": "guillotine-choke",
+      "note": "A front headlock choke that also works from closed guard."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "SNASDxyjcAA",
+      "title": "Loop Chokes Please! (Basics on How the BJJ Loop Choke Works)",
+      "channel": "Chewjitsu",
+      "focus": "Fundamentals",
+      "note": "Chewjitsu explains the basics of how the loop choke works.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "ruk0kdlr-Qw",
+      "title": "Alexandre Vieira Shows His Famous Loop Choke",
+      "channel": "FloGrappling",
+      "focus": "Finish detail",
+      "note": "Alexandre Vieira shows his loop choke in action on FloGrappling.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "YI9o3-UIAOo",
+      "title": "The Easiest Way to Submit Strong Stalling Opponents",
+      "channel": "JonThomasBJJ",
+      "focus": "Setup detail",
+      "note": "JonThomasBJJ shares the easiest way to submit stalling opponents with the loop choke.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

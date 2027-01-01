@@ -1,0 +1,144 @@
+{
+  "slug": "knee-on-belly-escape",
+  "title": "Knee on Belly Escape",
+  "summary": "How to escape knee on belly: framing the knee and hip, hip-escaping to create space and turning in to recover half guard or closed guard.",
+  "category": "escape",
+  "categoryLabel": "Escape",
+  "startingPosition": {
+    "slug": "knee-on-belly",
+    "name": "Knee on belly"
+  },
+  "gi": "both",
+  "level": {
+    "belt": "white",
+    "label": "Fundamental"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "safety": {
+    "attacks": "Heavy pressure on your ribs and abdomen. The knee can be hard to breathe under and the position puts you at risk of armbars if you push straight out.",
+    "canInjure": [
+      "Ribs from the knee or body weight",
+      "Neck if the crossface is driven hard",
+      "Arms if you push out straight and get armbarred"
+    ],
+    "tap": "If you cannot breathe or feel pressure on your ribs, tap early and reset. It is a position, not a submission, but you still tap to a crushing knee.",
+    "release": "If {you} are on top, take your weight off the knee the moment {partner} taps and let them turn to their side."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Protect your neck and frame the knee",
+      "text": "Turn your head away from the pressure, tuck your chin and frame {partner}'s knee and hip with both forearms. Do not push straight up with stiff arms."
+    },
+    {
+      "frame": null,
+      "title": "Hip escape away from the knee",
+      "text": "Use your feet and hips to slide your hips back and away from the knee. That creates space under the knee and lets your arms relax."
+    },
+    {
+      "frame": null,
+      "title": "Slide your knee inside",
+      "text": "Once there is space, bring your near knee across and inside {partner}'s leg, turning toward them as you do."
+    },
+    {
+      "frame": null,
+      "title": "Turn in and recover guard",
+      "text": "Use your knee and elbow to turn into {partner} and recover half guard or closed guard. Keep your elbow tight so you do not get armbarred."
+    },
+    {
+      "frame": null,
+      "title": "Settle and reset",
+      "text": "Close your guard or keep a knee shield with your elbows tight. If {you} are on top, re-establish your base slowly and check your partner."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Frame the hip as well as the knee",
+      "text": "Pushing the hip moves {partner}'s whole base. Pushing only the knee just lets them drive it back into you."
+    },
+    {
+      "title": "Hip escape first, push second",
+      "text": "Move your hips away before you try to lift the knee. The space comes from your hips, not your arms."
+    },
+    {
+      "title": "Elbows tight, never straight",
+      "text": "Frames with straight arms invite armbars and let them kill your grip. Keep your elbows bent and by your ribs."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Pushing the knee straight up with both hands",
+      "fix": "Fix: frame knee and hip, hip escape and slide your knee inside instead."
+    },
+    {
+      "mistake": "Turning away and giving up the back",
+      "fix": "Fix: turn in toward {partner}, not away. Turning away lets them take back control."
+    },
+    {
+      "mistake": "Waiting and hoping they move",
+      "fix": "Fix: start hip-escaping immediately. The longer they settle, the heavier the knee gets."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Keep your knee re-established and base wide",
+      "text": "If {partner} hip-escapes, follow their hips and keep your knee on their belly or switch to mount."
+    },
+    {
+      "title": "Stay off the mat with your hands",
+      "text": "Keep your hands posting wide so you do not get rolled when they turn in."
+    },
+    {
+      "title": "Take the armbar when they push out",
+      "text": "If they frame straight out, switch your base and attack the straight armbar."
+    }
+  ],
+  "related": [
+    {
+      "name": "Side Control Escape",
+      "slug": "side-control-escape",
+      "note": "Recover guard from the position knee on belly comes from."
+    },
+    {
+      "name": "Back Escape",
+      "slug": "back-escape",
+      "note": "What to do if the escape turns into back exposure."
+    },
+    {
+      "name": "Bridge and Roll Escape",
+      "slug": "bridge-and-roll-escape",
+      "note": "The bridge-and-roll mechanics used to create space."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "xTzRfbkFnfU",
+      "title": "Knee on Belly Escape against Tight Top Pressure in BJJ",
+      "channel": "Chewjitsu",
+      "focus": "Full technique",
+      "note": "Chewjitsu shows how to escape knee on belly against tight pressure.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "1OF4B02CnSM",
+      "title": "The Best Way to Escape Knee on Belly in Jiu Jitsu",
+      "channel": "JonThomasBJJ Plus",
+      "focus": "Step by step",
+      "note": "Jon Thomas breaks down the best knee-on-belly escape.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "XdK0fI48r3I",
+      "title": "Knee on Belly Escape: 2 Ways Out",
+      "channel": "ROYDEAN",
+      "focus": "Two escapes",
+      "note": "Roy Dean shows two ways out of knee on belly.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

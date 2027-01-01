@@ -1,0 +1,144 @@
+{
+  "slug": "collar-drag",
+  "title": "Collar Drag",
+  "summary": "How to do the collar drag takedown: cross-gripping the collar, pulling your partner down and past you while you circle to the back.",
+  "category": "takedown",
+  "categoryLabel": "Takedown",
+  "startingPosition": {
+    "slug": "standing",
+    "name": "Standing"
+  },
+  "gi": "gi",
+  "level": {
+    "belt": "white",
+    "label": "Fundamental"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "safety": {
+    "attacks": "A pull-and-circle takedown. The risks are fingers getting caught in the collar, a partner falling forward onto their head and a collision as you circle behind.",
+    "canInjure": [
+      "Fingers caught in the collar",
+      "Neck or head if {partner} falls forward hard",
+      "Head bump as you circle behind"
+    ],
+    "tap": "If your fingers are trapped or your neck is twisted in the fall, tap early and reset.",
+    "release": "Once behind or on top, release the collar and let {partner} turn and stand up slowly."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Take a cross collar grip",
+      "text": "Grip {partner}'s collar deeply with your thumb inside or your fingers deep, and control their other sleeve so they cannot circle away."
+    },
+    {
+      "frame": null,
+      "title": "Pull down and across",
+      "text": "Pull the collar down and slightly across {partner}'s body while stepping back at an angle. This breaks their posture and pulls their head past their knees."
+    },
+    {
+      "frame": null,
+      "title": "Circle around the head",
+      "text": "As they post their hands or bend forward, circle your hips around toward their back while keeping the collar grip."
+    },
+    {
+      "frame": null,
+      "title": "Take the back or the top",
+      "text": "If they post, take the back with a seatbelt. If they keep their base, pull them down into top position."
+    },
+    {
+      "frame": null,
+      "title": "Settle and release",
+      "text": "Stabilise the back or top position and release the collar grip. If {you} are being dragged, tuck your chin and sit your hips back."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Pull their head past their knees",
+      "text": "The drag works when their head goes below their hips. Pull down to your own hip, not toward yourself at chest height."
+    },
+    {
+      "title": "Circle behind, not in front",
+      "text": "Move around their head to the back. Stepping in front leaves you in a clinch."
+    },
+    {
+      "title": "Use your body weight",
+      "text": "Drop your hips as you pull. The drag is a whole-body pull, not an arm exercise."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Pulling straight back",
+      "fix": "Fix: pull down and across to one side so their balance breaks."
+    },
+    {
+      "mistake": "Staying in front of them",
+      "fix": "Fix: circle around behind their head as they bend forward."
+    },
+    {
+      "mistake": "Letting them grip your collar back",
+      "fix": "Fix: control their other sleeve so they cannot counter-grip and drag you."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Posture up and strip the grip",
+      "text": "Stand tall and peel the collar grip off your neck before they can pull you down."
+    },
+    {
+      "title": "Hip in and press forward",
+      "text": "As they pull, step forward into them and put your hip against theirs to stop the drag."
+    },
+    {
+      "title": "Turn and take the top",
+      "text": "If they circle behind, turn with them and face them instead of giving your back."
+    }
+  ],
+  "related": [
+    {
+      "name": "Arm Drag",
+      "slug": "arm-drag",
+      "note": "A similar pull-and-circle takedown off an arm."
+    },
+    {
+      "name": "Ankle Pick",
+      "slug": "ankle-pick",
+      "note": "Off the same collar grip."
+    },
+    {
+      "name": "Single Leg Takedown",
+      "slug": "single-leg-takedown",
+      "note": "A follow-up when they pull away from the collar drag."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "aO_A3Tq22m8",
+      "title": "Collar Drag - BJJ Techniques by Marcus \"Buchecha\" Almeida",
+      "channel": "BJJ Fanatics",
+      "focus": "Full technique",
+      "note": "Marcus Buchecha Almeida teaches the collar drag on BJJ Fanatics.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "jhvUH1fXZQk",
+      "title": "Super Simple Takedown - The Collar Drag",
+      "channel": "Knight Jiu-Jitsu",
+      "focus": "Simple breakdown",
+      "note": "Knight Jiu-Jitsu shows a simple collar drag takedown.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "DrACRjoe4-c",
+      "title": "3 BJJ Gi Takedowns Using the Same Cross Collar Grips",
+      "channel": "Chewjitsu",
+      "focus": "Gi options",
+      "note": "Chewjitsu shows three gi takedowns from the same cross collar grip.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

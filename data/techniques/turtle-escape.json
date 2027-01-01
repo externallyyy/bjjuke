@@ -1,0 +1,144 @@
+{
+  "slug": "turtle-escape",
+  "title": "Turtle Escape",
+  "summary": "How to escape the turtle position safely: protecting your neck, building your base and recovering guard or standing up before your partner can take the back.",
+  "category": "escape",
+  "categoryLabel": "Escape",
+  "startingPosition": {
+    "slug": "turtle",
+    "name": "Turtle"
+  },
+  "gi": "both",
+  "level": {
+    "belt": "blue",
+    "label": "Intermediate"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "safety": {
+    "attacks": "Your neck is exposed to chokes and cranks while you are curled up. Letting someone take a front headlock on your neck is the main danger.",
+    "canInjure": [
+      "Neck from chokes or cranks",
+      "Shoulders if your arms are trapped under you",
+      "Head from bumping into your partner as you sit back"
+    ],
+    "tap": "Tap early if {partner}'s arm wraps your neck or the choke locks. Do not try to stand up through a locked choke.",
+    "release": "If {you} are attacking the turtle, release the choke or headlock the moment {partner} taps and keep their neck supported as they sit up."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Tuck your chin and protect your neck",
+      "text": "Pull your chin to your chest, keep your elbows tight and grab {partner}'s wrists to stop the front headlock. Do not let your head hang forward."
+    },
+    {
+      "frame": null,
+      "title": "Build your base with your hands and knees",
+      "text": "Plant your hands under your shoulders, keep your knees under your hips and lift your chest slightly off your thighs. A strong base stops you being rolled."
+    },
+    {
+      "frame": null,
+      "title": "Sit back to open guard or stand up",
+      "text": "Choose a direction: sit your hips back to open guard while sweeping the arm, or post a foot, scoop the near leg and stand up into a base."
+    },
+    {
+      "frame": null,
+      "title": "Recover guard or standing position",
+      "text": "Bring your knees between you and {partner} or get to your feet facing them. Do not turn your back to circle away."
+    },
+    {
+      "frame": null,
+      "title": "Settle and reset",
+      "text": "Once you are safe, get your grips and posture. If {you} are the attacker and they escape, disengage rather than chasing the neck."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Chin down, elbows in",
+      "text": "Your neck is safest when your chin is tucked and your elbows close your shoulders around it."
+    },
+    {
+      "title": "Hands under your shoulders, not behind your head",
+      "text": "A strong base with hands under your shoulders lets you sit back or stand; covering the head leaves your arms trapped."
+    },
+    {
+      "title": "Pick a clear exit",
+      "text": "Decide early whether you are sitting back to guard or standing, and commit. Halfway positions let your partner take the back."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Leaving your neck hanging forward",
+      "fix": "Fix: tuck your chin to your chest and hand-fight the headlock before it locks."
+    },
+    {
+      "mistake": "Staying curled in a tight ball",
+      "fix": "Fix: build a base with your hands and lift your chest. A flat, curled turtle is easy to roll and choke."
+    },
+    {
+      "mistake": "Standing up with your head low",
+      "fix": "Fix: lift your head and keep your chest over your knees as you stand, or sit back to guard instead."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Keep the seatbelt and chest on their back",
+      "text": "If {partner} tries to sit back, keep your chest attached and your hooks ready to stop them facing you."
+    },
+    {
+      "title": "Sprawl and heavy hips",
+      "text": "If they start to stand, sprawl your hips back and keep your shoulder heavy on the back of their neck (not cranking the neck)."
+    },
+    {
+      "title": "Circle to the back or take the front headlock",
+      "text": "If they expose their neck to sit up, circle behind them or stay ahead of their shoulders with the headlock."
+    }
+  ],
+  "related": [
+    {
+      "name": "Back Escape",
+      "slug": "back-escape",
+      "note": "What to do if the turtle turns into back control."
+    },
+    {
+      "name": "Rear Naked Choke",
+      "slug": "rear-naked-choke",
+      "note": "The choke that punishes a loose turtle."
+    },
+    {
+      "name": "Side Control Escape",
+      "slug": "side-control-escape",
+      "note": "Recover guard when flattened from the side."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "JX0HL0WpYPs",
+      "title": "How To Do The Perfect Front Headlock And Turtle Escapes by Gordon Ryan",
+      "channel": "Bernardo Faria BJJ Fanatics",
+      "focus": "Full system",
+      "note": "Gordon Ryan teaches the front headlock and turtle escapes on BJJ Fanatics.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "61unSJ7vu4I",
+      "title": "Recovering from the Turtle (Lachlan Giles)",
+      "channel": "Absolute MMA St Kilda - Melbourne",
+      "focus": "Step by step",
+      "note": "Lachlan Giles shows how to recover from turtle.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "-BYPW3FwG7I",
+      "title": "Getting Out of Turtle Postion | Jiu-Jitsu Transitions",
+      "channel": "Knight Jiu-Jitsu",
+      "focus": "Transitions",
+      "note": "Knight Jiu-Jitsu covers getting out of turtle position.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

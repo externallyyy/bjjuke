@@ -1,0 +1,144 @@
+{
+  "slug": "ankle-pick",
+  "title": "Ankle Pick",
+  "summary": "How to hit the ankle pick takedown: gripping the collar and ankle, off-balancing your partner to the corner and scooping the ankle while you drive through.",
+  "category": "takedown",
+  "categoryLabel": "Takedown",
+  "startingPosition": {
+    "slug": "standing",
+    "name": "Standing"
+  },
+  "gi": "both",
+  "level": {
+    "belt": "white",
+    "label": "Fundamental"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "safety": {
+    "attacks": "A takedown with a fall on the mat. The risks are a knee or ankle twisting as the leg is picked and a head bump as you come down.",
+    "canInjure": [
+      "Knee or ankle of the picked leg",
+      "Head or face from a knee or head bump",
+      "Wrist or shoulder from posting on the mat"
+    ],
+    "tap": "If your knee or ankle gets twisted as you go down, tap early and reset.",
+    "release": "Once on top, keep control but ease off the ankle or knee grip and check {partner} is comfortable before resetting."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Get your grips",
+      "text": "Control the back of {partner}'s head or collar with one hand and reach for the same-side ankle with the other. Stand in a staggered stance with your head under their chin."
+    },
+    {
+      "frame": null,
+      "title": "Pull the head down and across",
+      "text": "Pull their head down toward the ankle you are attacking. The head goes one way and the ankle goes the other, turning their balance to a corner."
+    },
+    {
+      "frame": null,
+      "title": "Scoop the ankle and lift",
+      "text": "Cup the back of the ankle with your grip and lift it toward you while driving your shoulder and head across their thigh."
+    },
+    {
+      "frame": null,
+      "title": "Drive through to the mat",
+      "text": "Keep driving forward as they fall to their side or back. Land in side control or over their chest."
+    },
+    {
+      "frame": null,
+      "title": "Settle and release",
+      "text": "Take side control or top position with your weight balanced, then release the ankle grip and let {partner} sit up."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Head down, hip low",
+      "text": "Lower your level and keep your head under their chin. Reaching from tall lets them sprawl out of the pick."
+    },
+    {
+      "title": "Move head and ankle in opposite directions",
+      "text": "The ankle pick is a corner turn: pull the head toward the ankle side so their weight has nowhere to go."
+    },
+    {
+      "title": "Drive with your legs",
+      "text": "Step through with your legs as you scoop; your arms only hold the ankle."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Reaching for the ankle from too far away",
+      "fix": "Fix: close the distance with your grips first, then change level and pick the ankle."
+    },
+    {
+      "mistake": "Trying to lift with your arms",
+      "fix": "Fix: drive with your legs and shoulder. The ankle is a hook, not a deadlift."
+    },
+    {
+      "mistake": "Standing tall",
+      "fix": "Fix: keep your head lower than theirs and your chest over your knee."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Sprawl your hips back",
+      "text": "As soon as you feel a hand on your ankle, kick your leg back and drive your hips down."
+    },
+    {
+      "title": "Push their head down and circle away",
+      "text": "Post on {partner}'s head to break their posture and circle the grabbed foot free."
+    },
+    {
+      "title": "Step your leg back and lower your stance",
+      "text": "Keep your feet moving and your stance wide so they cannot reach the ankle."
+    }
+  ],
+  "related": [
+    {
+      "name": "Double Leg Takedown",
+      "slug": "double-leg-takedown",
+      "note": "The classic shot when they stand tall."
+    },
+    {
+      "name": "Single Leg Takedown",
+      "slug": "single-leg-takedown",
+      "note": "Another low attack when the ankle is covered."
+    },
+    {
+      "name": "Collar Drag",
+      "slug": "collar-drag",
+      "note": "A gi grip takedown off the same collar control."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "scSz133WGyA",
+      "title": "The ANKLE PICK Explained | Easy BJJ Takedowns for all levels",
+      "channel": "Energia Martial Arts",
+      "focus": "Step by step",
+      "note": "Energia Martial Arts explains the ankle pick for all levels.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "KzEoF49h-Ic",
+      "title": "Ankle Pick Takedown for No Gi BJJ",
+      "channel": "Chewjitsu",
+      "focus": "No-gi version",
+      "note": "Chewjitsu teaches the ankle pick takedown for no-gi.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "lDg8iQrR-0g",
+      "title": "Ankle Pick Breakdown: EASY & LOW RISK Takedown For Grappling",
+      "channel": "Giancarlo Bodoni",
+      "focus": "Breakdown",
+      "note": "Giancarlo Bodoni breaks down the ankle pick as a low-risk takedown.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

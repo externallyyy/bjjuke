@@ -1,0 +1,153 @@
+{
+  "slug": "peruvian-necktie",
+  "title": "Peruvian Necktie",
+  "summary": "How to finish the Peruvian necktie from a front headlock: the collar grip, trapping the arm and sitting through to tighten it, with safety notes and mistakes.",
+  "category": "submission",
+  "categoryLabel": "Submission",
+  "startingPosition": {
+    "slug": "turtle",
+    "name": "Turtle"
+  },
+  "gi": "both",
+  "level": {
+    "belt": "blue",
+    "label": "Intermediate"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "attack": {
+    "name": "Peruvian necktie",
+    "targets": [
+      "Carotid arteries",
+      "Neck"
+    ],
+    "mechanism": "Blood choke: one hand grips the collar behind the neck while your leg/shin passes over the head and your body sits through, trapping the neck between the collar, your arm and your leg"
+  },
+  "safety": {
+    "attacks": "The side of the neck and throat. The collar and your leg close around the neck as you sit through; the pressure can come on fast and feels like a crank.",
+    "canInjure": [
+      "Carotid arteries",
+      "Neck muscles",
+      "Neck vertebrae if the position cranks",
+      "Trachea if the forearm/leg presses the throat"
+    ],
+    "tap": "Tap early and clearly once your head is trapped and {partner} starts to sit through. It can put you to sleep quickly.",
+    "release": "Release at once when {partner} taps. Open the collar grip, lower your leg and let them roll to their side to breathe."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Take the front headlock and collar grip",
+      "text": "With {partner} turtled, control their head with a front headlock and take a deep palm-up grip on the near collar behind the neck."
+    },
+    {
+      "frame": null,
+      "title": "Trap their near arm",
+      "text": "With your other hand grab {partner}'s near wrist or triceps and pull it across behind your own knee or thigh, trapping the arm against your leg."
+    },
+    {
+      "frame": null,
+      "title": "Step your leg over the head",
+      "text": "Step your near leg over {partner}'s head or shoulder while keeping the collar grip and the trapped arm. Your aim is to sit through to your hip."
+    },
+    {
+      "frame": null,
+      "title": "Sit through and extend",
+      "text": "Sit through to your hip or side and extend your leg. The collar and your leg tighten around the neck, finishing the choke."
+    },
+    {
+      "frame": null,
+      "title": "Release on the tap",
+      "text": "When {partner} taps, open the collar and lower your leg at once. If {you} are caught, tap early before they sit through."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Trap the arm before stepping over",
+      "text": "The arm trap stops {partner} from posting or sitting up while you step over. Without it, they escape as soon as you lift your leg."
+    },
+    {
+      "title": "Sit through, do not just lean",
+      "text": "The finish comes from sitting your hips through and extending your leg. Leaning forward with your arms alone rarely finishes."
+    },
+    {
+      "title": "Keep the collar grip deep",
+      "text": "A deep palm-up collar grip is what makes the necktie work. If the grip is shallow, re-grip before stepping over."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Stepping over before the arm is trapped",
+      "fix": "Fix: grab the wrist or triceps and pull it behind your knee first. The step-over only works once they cannot post."
+    },
+    {
+      "mistake": "Cranking the neck instead of choking",
+      "fix": "Fix: keep the collar deep and sit through; extend your leg steadily instead of twisting. If it feels like a crank, adjust your angle."
+    },
+    {
+      "mistake": "Leaving space under the neck",
+      "fix": "Fix: keep your chest tight on their shoulder and take the slack out of the collar before sitting through."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Keep your elbows tight and chin tucked",
+      "text": "Do not let {partner} get a deep collar grip. Keep your elbows in and your chin tucked toward your chest."
+    },
+    {
+      "title": "Post and sit up before the leg comes over",
+      "text": "As soon as you feel the leg lifting, post your hand and sit up or turn away before they can sit through."
+    },
+    {
+      "title": "Keep your near arm free",
+      "text": "Do not let {partner} trap your wrist behind their knee. Keep your hands active and pull your arm out early."
+    }
+  ],
+  "related": [
+    {
+      "name": "Guillotine Choke",
+      "slug": "guillotine-choke",
+      "note": "The front headlock choke the necktie builds from."
+    },
+    {
+      "name": "D'Arce Choke",
+      "slug": "darce-choke",
+      "note": "Another front headlock choke with the arm trapped."
+    },
+    {
+      "name": "Anaconda Choke",
+      "slug": "anaconda-choke",
+      "note": "A front headlock choke that also traps the arm."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "ZG4nalSL6kw",
+      "title": "How to Do a Peruvian Necktie | MMA Submissions",
+      "channel": "Howcast",
+      "focus": "Full technique",
+      "note": "Howcast shows the Peruvian necktie step by step.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "LbsApu-yVRE",
+      "title": "Peruvian necktie",
+      "channel": "Energia Martial Arts",
+      "focus": "Detail",
+      "note": "Energia Martial Arts covers the Peruvian necktie in detail.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "5-Hoy4WV7bI",
+      "title": "Peruvian Necktie BJJ Submission",
+      "channel": "BJJ Fanatics",
+      "focus": "Finish detail",
+      "note": "BJJ Fanatics shows the Peruvian necktie finish.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

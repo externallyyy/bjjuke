@@ -1,0 +1,144 @@
+{
+  "slug": "waiter-sweep",
+  "title": "Waiter Sweep",
+  "summary": "How to sweep with the waiter sweep: hooking behind your partner's ankle as they stand, sitting underneath them and driving them over with a hip twist.",
+  "category": "sweep",
+  "categoryLabel": "Sweep",
+  "startingPosition": {
+    "slug": "closed-guard",
+    "name": "Closed guard"
+  },
+  "gi": "gi",
+  "level": {
+    "belt": "white",
+    "label": "Fundamental"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "safety": {
+    "attacks": "Nothing is locked. The risks are a partner falling on their head or shoulder if the hook lifts them too fast, and your own neck if you roll under without space.",
+    "canInjure": [
+      "Head or shoulder from a sudden fall",
+      "Neck if you roll under with your head on the mat",
+      "Knees if they get caught under the falling partner"
+    ],
+    "tap": "If your knee or ankle is trapped under {partner} in the twist, tap early and reset.",
+    "release": "Release the ankle hook and sleeve as soon as the sweep is done. Come up under control and check {partner} before resetting."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Grip the sleeve and make them stand",
+      "text": "From closed guard, control one sleeve and pull {partner} forward. When they stand to posture, keep the sleeve pulled tight to your ribs."
+    },
+    {
+      "frame": null,
+      "title": "Hook behind the ankle with your foot",
+      "text": "Open your guard and swing one foot deep behind {partner}'s ankle, with your shin against the back of their calf. The foot acts as a waiter's hook."
+    },
+    {
+      "frame": null,
+      "title": "Sit under them and turn your hips",
+      "text": "Drop your shoulder and hip to the mat, slide underneath {partner} and turn your hips toward the hooked leg. Your body twists like a waiter carrying a tray."
+    },
+    {
+      "frame": null,
+      "title": "Drive the hips and lift the hook",
+      "text": "Push your hips into their knee and lift the hooked ankle while pulling the sleeve. They roll over the hook onto their side or back."
+    },
+    {
+      "frame": null,
+      "title": "Come up and release",
+      "text": "Follow them over and come up to top position or mount. Release the ankle hook and sleeve once you are stable. If {you} are swept, roll onto your shoulder."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Hook deep behind the ankle",
+      "text": "The foot goes right behind the heel so the calf acts as a lever. A foot on the shin has no lifting power."
+    },
+    {
+      "title": "Keep your hips moving, not your arms",
+      "text": "The sweep comes from your hips twisting under {partner}. Your arms only hold the sleeve and steer."
+    },
+    {
+      "title": "Pull the sleeve to your ribs",
+      "text": "Keep the sleeve grip tight to your body so {partner} cannot post their hand and stop the roll."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Hooking too shallow and letting the foot slip",
+      "fix": "Fix: push the foot deep behind the ankle before you sit under."
+    },
+    {
+      "mistake": "Lifting with your back instead of your hips",
+      "fix": "Fix: sit under and drive the hip toward the hook. The legs and hips do the lifting."
+    },
+    {
+      "mistake": "Letting go of the sleeve",
+      "fix": "Fix: keep the sleeve tight to your ribs throughout the sweep."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Keep your weight back and wide",
+      "text": "Do not lean forward as you stand. Sit your weight over your heels and step your feet wide."
+    },
+    {
+      "title": "Strip the sleeve and step over the hook",
+      "text": "Break the sleeve grip, then step your hooked leg back over their foot to free the ankle."
+    },
+    {
+      "title": "Drop your knee onto their shin",
+      "text": "Pin their hooking foot to the mat with your knee and circle your ankle free."
+    }
+  ],
+  "related": [
+    {
+      "name": "Elevator Sweep",
+      "slug": "elevator-sweep",
+      "note": "Another sweep when your partner stands up."
+    },
+    {
+      "name": "Scissor Sweep",
+      "slug": "scissor-sweep",
+      "note": "The closed-guard sweep before they stand."
+    },
+    {
+      "name": "Old-School Sweep",
+      "slug": "old-school-sweep",
+      "note": "A half-guard sweep that also uses an ankle hook."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "R789_EonVW4",
+      "title": "Waiter Sweep from Closed Guard",
+      "channel": "Everyone BJJ",
+      "focus": "Full technique",
+      "note": "Everyone BJJ shows the waiter sweep from closed guard.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "bsHKEdoO3bs",
+      "title": "Rafael Mendes | Backtake Variation from Waiter Sweep | artofjiujitsu.com",
+      "channel": "ART OF JIU JITSU",
+      "focus": "Variation",
+      "note": "Rafael Mendes shows a back-take variation from the waiter sweep at Art of Jiu Jitsu.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "Q_0EmjkLS0A",
+      "title": "You Need To Be Playing Waiter Guard",
+      "channel": "Jake Nicholls",
+      "focus": "Guard detail",
+      "note": "Jake Nicholls explains the waiter guard position that sets up the sweep.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

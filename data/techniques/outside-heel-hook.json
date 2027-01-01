@@ -1,0 +1,154 @@
+{
+  "slug": "outside-heel-hook",
+  "title": "Outside Heel Hook",
+  "summary": "How to finish the outside heel hook from a leg entanglement: controlling the heel, keeping your knee outside theirs and rotating slowly, with leg-lock safety warnings.",
+  "category": "submission",
+  "categoryLabel": "Submission",
+  "startingPosition": {
+    "slug": "fifty-fifty-guard",
+    "name": "Fifty-fifty guard"
+  },
+  "gi": "nogi",
+  "level": {
+    "belt": "blue",
+    "label": "Intermediate"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "attack": {
+    "name": "Outside heel hook",
+    "targets": [
+      "Knee ligaments",
+      "Ankle",
+      "Foot"
+    ],
+    "mechanism": "Rotational joint lock: your knee is outside theirs and you turn their captured heel outward to torque the ankle and knee ligaments"
+  },
+  "safety": {
+    "attacks": "The knee ligaments and the ankle. Like all heel hooks, it can damage the knee silently and quickly, especially when applied fast.",
+    "canInjure": [
+      "ACL and MCL knee ligaments",
+      "Meniscus",
+      "Ankle ligaments",
+      "Foot and lower-leg bones"
+    ],
+    "tap": "Tap early and clearly — with your hand, your voice or a slap — as soon as your heel is caught and starts turning. Do not try to spin out late.",
+    "release": "Release at once when {partner} taps. Stop rotating, let go of the heel and let them move their leg gently. In training, apply this slowly and only with a training partner who knows the tap rules."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Get the outside leg entanglement",
+      "text": "From 50-50 or outside ashi, trap {partner}'s leg and place your knee on the outside of their knee. Keep their leg bent and controlled."
+    },
+    {
+      "frame": null,
+      "title": "Expose and secure the heel",
+      "text": "Cup their heel against your ribs or hip and keep their toes pointing away from their free leg. Use your shin or arm to stop them pulling the heel back."
+    },
+    {
+      "frame": null,
+      "title": "Pin their knee and hip",
+      "text": "Squeeze your knees together around their leg and block their hip so they cannot sit up or turn their knee to relieve the pressure."
+    },
+    {
+      "frame": null,
+      "title": "Rotate the heel outward slowly",
+      "text": "Turn your hips and shoulders together to rotate their heel outward. The torque travels through the ankle into the knee. Apply it gradually."
+    },
+    {
+      "frame": null,
+      "title": "Release on the tap",
+      "text": "When {partner} taps, stop at once and open your grip on the heel. If {you} are caught, tap early — heel hook pain can lag behind the injury."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Knee outside theirs",
+      "text": "The outside heel hook needs your knee outside theirs, which makes it a different attack from the inside heel hook."
+    },
+    {
+      "title": "Keep the heel close",
+      "text": "Pull their heel tight into your ribs or hip before rotating. Space lets them straighten their foot and escape."
+    },
+    {
+      "title": "Block the hip and knee",
+      "text": "They need to be able to turn their knee or sit up to escape. Pin both before you start the rotation."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Rotating the foot instead of the body",
+      "fix": "Fix: turn your whole upper body and hips like a steering wheel. Twisting with your hands only is weak and unsafe."
+    },
+    {
+      "mistake": "Not controlling the knee",
+      "fix": "Fix: squeeze your knees around their leg and pin their knee. Without control, the rotational force escapes."
+    },
+    {
+      "mistake": "Applying it fast",
+      "fix": "Fix: slow down. In training, a heel hook should be applied over several seconds so your partner can tap."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Tap early",
+      "text": "Tap as soon as your heel is captured and the rotation begins. Your knee is more important than the round."
+    },
+    {
+      "title": "Pull your heel back",
+      "text": "Tuck your heel toward your butt and straighten your leg before they can lock the position."
+    },
+    {
+      "title": "Turn your knee inside",
+      "text": "Deny them the outside knee position by turning your knee inside before they settle their entanglement."
+    }
+  ],
+  "related": [
+    {
+      "name": "Inside Heel Hook",
+      "slug": "inside-heel-hook",
+      "note": "The heel hook from the inside knee position."
+    },
+    {
+      "name": "Toe Hold",
+      "slug": "toe-hold",
+      "note": "A foot lock that also twists the ankle and knee."
+    },
+    {
+      "name": "Fifty-fifty Guard",
+      "slug": "fifty-fifty-guard",
+      "note": "A common entry into both heel hooks."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "zQ-FNH5a01k",
+      "title": "How to Perfect the Outside Heel Hook Finish by Jason Rau",
+      "channel": "Bernardo Faria BJJ Fanatics",
+      "focus": "Finish detail",
+      "note": "Jason Rau shows how to perfect the outside heel hook finish on BJJ Fanatics.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "2WGoiVMGvrQ",
+      "title": "Outside Heel Hook Mechanics with Dr Lachlan Giles",
+      "channel": "Absolute MMA St Kilda - Melbourne",
+      "focus": "Mechanics",
+      "note": "Lachlan Giles explains the mechanics of the outside heel hook.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "0ebVXri6VmM",
+      "title": "THE BASIC OUTSIDE HEEL HOOK EXPLAINED - Ross Nicholls BJJ",
+      "channel": "The Grapple Club",
+      "focus": "Fundamentals",
+      "note": "Ross Nicholls explains the basic outside heel hook on The Grapple Club.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

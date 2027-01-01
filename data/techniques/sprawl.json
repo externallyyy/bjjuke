@@ -1,0 +1,144 @@
+{
+  "slug": "sprawl",
+  "title": "Sprawl",
+  "summary": "How to sprawl to defend a takedown: dropping your hips and driving your partner into the mat, then circling out and recovering your stance.",
+  "category": "escape",
+  "categoryLabel": "Takedown defence",
+  "startingPosition": {
+    "slug": "standing",
+    "name": "Standing"
+  },
+  "gi": "both",
+  "level": {
+    "belt": "white",
+    "label": "Fundamental"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "safety": {
+    "attacks": "A defensive drop. The risks are knee impact on the mat, head contact if you drop onto your partner's head, and neck strain if they hold your head down.",
+    "canInjure": [
+      "Knees or elbows from hitting the mat",
+      "Head or neck if you drop directly onto your partner",
+      "Groin if your partner shoots into it"
+    ],
+    "tap": "If {partner} has your neck in a headlock during the scramble, tap early and reset standing.",
+    "release": "Once {partner} is flat or has stopped the shot, ease your weight off their back, let them get up and check they are okay before resetting."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "React and kick your legs back",
+      "text": "As soon as {partner} shoots and gets their hands on your legs, kick your feet back behind you and drop your hips quickly."
+    },
+    {
+      "frame": null,
+      "title": "Drive your hips down onto their shoulders",
+      "text": "Sprawl your hips and chest onto {partner}'s upper back and shoulders, driving their head down toward the mat. Keep your toes on the mat and your legs wide."
+    },
+    {
+      "frame": null,
+      "title": "Keep your weight heavy and hands busy",
+      "text": "Do not let {partner} lift you. Spread your legs wide, keep your hips low and use your hands to control their head or free your leg."
+    },
+    {
+      "frame": null,
+      "title": "Circle or limp-leg out",
+      "text": "Move your hips to one side or limp your leg free from their grip, stepping your foot back to face them."
+    },
+    {
+      "frame": null,
+      "title": "Recover your stance and reset",
+      "text": "Stand back up in a wide, balanced stance with your hands ready. Keep your head high and your feet under you."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Hips down fast",
+      "text": "The sprawl works because your hips drop faster than they can lift. React on their first contact with your leg."
+    },
+    {
+      "title": "Legs wide, chest on their back",
+      "text": "Wide legs stop you being rolled and let you drive your weight onto them."
+    },
+    {
+      "title": "Keep your head out of their grip",
+      "text": "Do not let {partner} clasp their hands behind your head or neck; keep your posture and peel their grips."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Sprawling too late",
+      "fix": "Fix: react the moment their hands touch your legs, not after they have clasped."
+    },
+    {
+      "mistake": "Dropping straight onto your knees",
+      "fix": "Fix: kick your legs back and land on your chest and hips, with your toes pushing into the mat."
+    },
+    {
+      "mistake": "Standing up with your weight forward",
+      "fix": "Fix: circle away and regain your stance before standing; standing straight lets them re-shoot."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Circle to a new angle before the sprawl",
+      "text": "Change your angle as you shoot so {partner}'s hips cannot come straight down on your shoulders."
+    },
+    {
+      "title": "Keep driving through their hips",
+      "text": "Keep your head up and your hips tight to theirs so you take away the space they need to sprawl."
+    },
+    {
+      "title": "Switch to a low single or ankle pick",
+      "text": "If they sprawl hard, work your way around the leg to a low single or switch to an ankle pick."
+    }
+  ],
+  "related": [
+    {
+      "name": "Double Leg Takedown",
+      "slug": "double-leg-takedown",
+      "note": "The shot this defence is designed to stop."
+    },
+    {
+      "name": "Single Leg Takedown",
+      "slug": "single-leg-takedown",
+      "note": "Another shot that a good sprawl defends."
+    },
+    {
+      "name": "Ankle Pick",
+      "slug": "ankle-pick",
+      "note": "A low-risk attack when your partner sits back to avoid your shot."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "J0kcsLXX1Ms",
+      "title": "Wrestling Moves - Sprawl by Ben Askren",
+      "channel": "BJJ Fanatics",
+      "focus": "Full technique",
+      "note": "Ben Askren teaches the sprawl on BJJ Fanatics.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "Zmealzdnit4",
+      "title": "How to do a BASIC Sprawl for BJJ or Wrestling!",
+      "channel": "TeachMeGrappling Coach Brian",
+      "focus": "Basic form",
+      "note": "Coach Brian shows a basic sprawl for BJJ or wrestling.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "NmqVOswRpW4",
+      "title": "BJJ Beginners Tutorial - How to Sprawl",
+      "channel": "Chess Club Jiu-Jitsu",
+      "focus": "Beginner guide",
+      "note": "Chess Club Jiu-Jitsu shows how to sprawl for beginners.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

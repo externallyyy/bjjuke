@@ -1,0 +1,144 @@
+{
+  "slug": "submission-defences",
+  "title": "Submission Defences",
+  "summary": "A summary of every defence in one place: how to protect your neck and limbs, hand-fight early, recognize the attack and tap in time.",
+  "category": "concept",
+  "categoryLabel": "Concept",
+  "startingPosition": {
+    "slug": "any-position",
+    "name": "Any position"
+  },
+  "gi": "both",
+  "level": {
+    "belt": "white",
+    "label": "Fundamental"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "safety": {
+    "attacks": "This page is about staying safe under any submission. Chokes can put you to sleep quickly and joint locks can tear ligaments before pain arrives.",
+    "canInjure": [
+      "Neck and carotid arteries from chokes",
+      "Elbows, shoulders, knees and ankles from joint locks",
+      "Fingers and wrists from grip breaks"
+    ],
+    "tap": "Tap early and clearly — with your hand, your foot or your voice — as soon as a submission is locked. A tap is not a loss in training, it is how you train again tomorrow.",
+    "release": "Release every submission the instant {partner} taps. Open the grip, lower the limb slowly and let them sit up before you reset."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Hand-fight before the lock is closed",
+      "text": "Grip the attacking wrist or hand with both hands and keep it away from your neck or limb. Almost every submission is easiest to stop before the hands lock."
+    },
+    {
+      "frame": null,
+      "title": "Protect the targets: neck, elbows, shoulders, knees",
+      "text": "Tuck your chin, keep your elbows tight and never let a limb go straight and isolated. Keep your hands near your neck when the choke comes."
+    },
+    {
+      "frame": null,
+      "title": "Address the mechanics, not just the grip",
+      "text": "For a choke, turn your chin and create an angle. For a joint lock, turn the arm or leg so the joint is no longer aligned and slide your elbow or knee free."
+    },
+    {
+      "frame": null,
+      "title": "Move your hips and face your partner",
+      "text": "Most escapes start with a hip escape toward a safe angle. Turning onto your side faces the attack and stops you being pinned flat."
+    },
+    {
+      "frame": null,
+      "title": "Tap early, release the instant it is over",
+      "text": "If the lock is tight and you cannot escape, tap. Then reset calmly and check your partner is okay."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Defend before the position is set",
+      "text": "Fixing an arm or neck before they lock their hands is far easier than escaping afterward. Fight the entry, then the finish."
+    },
+    {
+      "title": "Escape to the side, not straight back",
+      "text": "Pulling straight back gives the attacker leverage. Turn onto your shoulder or hip and move at an angle."
+    },
+    {
+      "title": "Keep your breathing calm",
+      "text": "Panic burns energy and makes you hold on too long. Exhale, make a small escape and repeat."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Fighting with straight arms",
+      "fix": "Fix: keep your elbows bent and close to your body so your arms cannot be isolated."
+    },
+    {
+      "mistake": "Ignoring the neck while focusing on the limbs",
+      "fix": "Fix: if a choke is tightening, defend the neck first — a joint injury heals faster than a lost choke in a real fight."
+    },
+    {
+      "mistake": "Holding on past the tap",
+      "fix": "Fix: tap early. Training partners should never have to choose between their safety and your pride."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Keep your grips closed and your weight heavy",
+      "text": "If {partner} is defending your submission, do not force it. Change the angle or move to a better position."
+    },
+    {
+      "title": "Chain attacks off their escape",
+      "text": "When they turn or pull the arm out, follow to the back, mount or a new choke instead of holding the failed grip."
+    },
+    {
+      "title": "Watch for their counter-attack",
+      "text": "Many escapes open a counter. Keep your base and do not overextend as you attack."
+    }
+  ],
+  "related": [
+    {
+      "name": "Rear Naked Choke",
+      "slug": "rear-naked-choke",
+      "note": "The choke to defend first from behind."
+    },
+    {
+      "name": "Triangle Choke",
+      "slug": "triangle-choke",
+      "note": "A guard choke with clear early defences."
+    },
+    {
+      "name": "Armbar from Closed Guard",
+      "slug": "armbar-from-closed-guard",
+      "note": "The classic joint lock that rewards early hand defence."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "Aju4Y_3L0JA",
+      "title": "How to Escape Most Submissions | Jiu-Jitsu Principles",
+      "channel": "Knight Jiu-Jitsu",
+      "focus": "Principles",
+      "note": "Knight Jiu-Jitsu covers the principles for escaping most submissions.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "09WKJb8adxw",
+      "title": "29 BJJ Submission Escapes and Defenses in Just 8 Min - Jason Scully",
+      "channel": "The Grapplers Guide by Jason Scully",
+      "focus": "Quick reference",
+      "note": "Jason Scully shows 29 submission escapes in eight minutes.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "775gXyYzB08",
+      "title": "First Five Escapes You Need to Know | Jiu-Jitsu Basics",
+      "channel": "Knight Jiu-Jitsu",
+      "focus": "Basics",
+      "note": "Knight Jiu-Jitsu teaches the first five escapes every beginner needs.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

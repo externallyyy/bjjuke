@@ -1,0 +1,135 @@
+{
+  "slug": "x-pass",
+  "title": "X-Pass",
+  "summary": "How to pass open guard with the X-pass: controlling both legs, pushing them across into an X shape and stepping around to the other side into side control.",
+  "category": "pass",
+  "categoryLabel": "Guard pass",
+  "startingPosition": {
+    "slug": "seated-guard",
+    "name": "Seated guard"
+  },
+  "gi": "both",
+  "level": {
+    "belt": "blue",
+    "label": "Intermediate"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "safety": {
+    "attacks": "A fast passing motion across the legs. The risks are knee or ankle strain and bumping heads as you step around.",
+    "canInjure": [
+      "Knees or ankles if the legs are pushed across quickly",
+      "Head bump when stepping around"
+    ],
+    "tap": "If your knee is twisted in the pass, tap early and reset.",
+    "release": "Settle in side control and let go of the leg grips, then let {partner} turn back to guard slowly."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Grip the knees or trousers",
+      "text": "From standing or combat base against seated guard, control both of {partner}'s knees or trouser legs with your hands."
+    },
+    {
+      "frame": null,
+      "title": "Push both legs across to one side",
+      "text": "Push their legs toward one side of their body so their ankles cross into an X shape and their hips turn away."
+    },
+    {
+      "frame": null,
+      "title": "Step around to the opposite side",
+      "text": "Keep the legs shifted and step your near foot around behind their hips, moving toward the opposite side from where the legs are pinned."
+    },
+    {
+      "frame": null,
+      "title": "Take side control",
+      "text": "Bring your chest over theirs and slide your knee into side control before they can turn back into you."
+    },
+    {
+      "frame": null,
+      "title": "Ease and release",
+      "text": "Ease your weight and release the legs once side control is stable. If {you} are being passed, bring your knees to your chest and hip escape."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Push the legs, not the sleeves",
+      "text": "Control the knees or trousers so the legs move as a pair. Sleeve grips leave the legs free."
+    },
+    {
+      "title": "Move your hips fast",
+      "text": "The pass is a race: the legs only stay crossed while you step around, so move your hips quickly."
+    },
+    {
+      "title": "Keep the legs off your hips",
+      "text": "Angle the legs to the side, not straight back into your own hips, or they will push you away."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Pushing the legs straight down",
+      "fix": "Fix: push them across to one side so the hips turn and the legs cannot recover."
+    },
+    {
+      "mistake": "Stepping to the same side as the legs",
+      "fix": "Fix: circle to the opposite side from the direction you pushed the legs."
+    },
+    {
+      "mistake": "Stopping halfway around",
+      "fix": "Fix: keep your hips moving until your chest is over theirs."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Keep your feet on their hips",
+      "text": "Frame your feet on {partner}'s hips to keep them at distance so they cannot grab your knees."
+    },
+    {
+      "title": "Sit up and turn toward them",
+      "text": "As they push your legs across, sit up and turn toward them to square back up before they can step around."
+    },
+    {
+      "title": "Keep your knees wide and bent",
+      "text": "Do not let them corral both knees together. Keep your knees wide so the X is hard to make."
+    }
+  ],
+  "related": [
+    {
+      "name": "Leg Drag Pass",
+      "slug": "leg-drag-pass",
+      "note": "Another pass that redirects the legs across."
+    },
+    {
+      "name": "Toreando Pass",
+      "slug": "toreando-pass",
+      "note": "The classic side-to-side open guard pass."
+    },
+    {
+      "name": "Long Step Pass",
+      "slug": "long-step-pass",
+      "note": "A bigger step around the guard."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "h83sMRZKQyM",
+      "title": "How to Beat Open Guard with the X Pass | Live Class",
+      "channel": "BIG OSS Jiu-Jitsu Channel",
+      "focus": "Full class",
+      "note": "Big OSS Jiu-Jitsu shows how to beat open guard with the X-pass.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "6MoDWYj-Uko",
+      "title": "How I use X-Pass to crush my opponent's guard",
+      "channel": "Tristar Gym",
+      "focus": "Coach breakdown",
+      "note": "Coach Zahabi at Tristar explains how he uses the X-pass.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

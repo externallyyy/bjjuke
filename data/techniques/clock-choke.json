@@ -1,0 +1,152 @@
+{
+  "slug": "clock-choke",
+  "title": "Clock Choke",
+  "summary": "How to finish the clock choke from turtle: the collar grips, circling around the head and winding the forearm across the neck, with common mistakes and safety notes.",
+  "category": "submission",
+  "categoryLabel": "Submission",
+  "startingPosition": {
+    "slug": "turtle",
+    "name": "Turtle"
+  },
+  "gi": "gi",
+  "level": {
+    "belt": "blue",
+    "label": "Intermediate"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "attack": {
+    "name": "Clock choke",
+    "targets": [
+      "Carotid arteries",
+      "Neck"
+    ],
+    "mechanism": "Blood choke: a deep collar grip behind the neck and a second grip on the far collar wind around the neck as you circle and drop your weight, closing the collar like a clock hand"
+  },
+  "safety": {
+    "attacks": "The sides of the neck through the collar, with your forearm winding across one side. The pressure builds as you circle and drop, so it can come on fast.",
+    "canInjure": [
+      "Carotid arteries",
+      "Neck muscles",
+      "Neck if the grip cranks instead of squeezes"
+    ],
+    "tap": "Tap early once {partner} has the deep collar grip and starts to circle. Do not wait to see if you can sit out of it.",
+    "release": "Release at once when {partner} taps. Open the collar grip, stop circling and let them sit up or roll to their back to breathe."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Take the collar grip on the turtle",
+      "text": "With {partner} turtled, take a deep palm-up collar grip behind their neck with one hand. Keep your chest on their upper back so they cannot sit up."
+    },
+    {
+      "frame": null,
+      "title": "Add the second collar grip",
+      "text": "Slide your other hand in palm-down on the far collar, close to the first. Both hands should be in front of their chest, gripping the gi."
+    },
+    {
+      "frame": null,
+      "title": "Circle around their head",
+      "text": "Kick your leg over and step around {partner}'s head toward the near side while keeping your chest pressure and grips. Do not let them sit to guard."
+    },
+    {
+      "frame": null,
+      "title": "Drop your hip and wind the clock",
+      "text": "Sit through to your hip and bring the gripping elbow down toward the mat. Your forearm circles across the neck like a clock hand and squeezes."
+    },
+    {
+      "frame": null,
+      "title": "Release on the tap",
+      "text": "When {partner} taps, open your hands and stop the wind at once. If {you} are caught, tap early before they circle around."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Chest on the back first",
+      "text": "Before circling, settle your chest on {partner}'s upper back. If they can sit up or turn, the collar grips never tighten."
+    },
+    {
+      "title": "Deep grips change everything",
+      "text": "Both hands need to be deep in the collars, close together. A shallow grip turns the finish into a hard squeeze with your arms."
+    },
+    {
+      "title": "Circle and drop",
+      "text": "The clock choke is a body technique. Step around the head and drop your hip; the collar does the work as you turn."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Circling without the collar grips",
+      "fix": "Fix: set both grips deep before you move your hips. If you have to circle first, stop and re-grip."
+    },
+    {
+      "mistake": "Letting the opponent sit to guard",
+      "fix": "Fix: keep your chest heavy on their back and your legs wide as you circle. Block their hips with your near leg."
+    },
+    {
+      "mistake": "Lifting your chest to reach",
+      "fix": "Fix: stay low over {partner}'s upper back. Reaching high lets them sit up and strip the grips."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Deny the collar grips early",
+      "text": "Keep your hands on {partner}'s wrists and elbows tight. If they cannot get both hands in the collar, the clock choke is not there."
+    },
+    {
+      "title": "Sit to guard before they circle",
+      "text": "As soon as you feel them set the grips, sit your hips and turn into them to recover guard or half guard."
+    },
+    {
+      "title": "Tuck your chin and pin the elbow",
+      "text": "Tuck your chin and grab their wrist to stop them winding the forearm. Do not let them drop their elbow across your neck."
+    }
+  ],
+  "related": [
+    {
+      "name": "Bow and Arrow Choke",
+      "slug": "bow-and-arrow-choke",
+      "note": "A rolling collar choke that uses similar deep grips."
+    },
+    {
+      "name": "Rear Naked Choke",
+      "slug": "rear-naked-choke",
+      "note": "The no-gi back choke when you have hooks instead of a collar."
+    },
+    {
+      "name": "Turtle Escape",
+      "slug": "turtle-escape",
+      "note": "How to get out of turtle before the grips are set."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "jAGbvarXopw",
+      "title": "How to Do the Clock Choke in 5 Easy Steps",
+      "channel": "Stephan Kesting",
+      "focus": "Five easy steps",
+      "note": "Stephan Kesting breaks the clock choke into five simple steps.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "a_Nq0B02uGc",
+      "title": "JT Torres teaches the clock choke he used to win gold at the 2014 American Nationals",
+      "channel": "GRACIEMAG - The original BJJ magazine. ",
+      "focus": "Full technique",
+      "note": "JT Torres teaches the clock choke he used to win the 2014 American Nationals.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "xb3ZRDYxfbA",
+      "title": "Clock Strangle - Strangle Without Hooks by John Danaher",
+      "channel": "BJJ Fanatics",
+      "focus": "Full technique",
+      "note": "John Danaher covers the clock strangle on BJJ Fanatics.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

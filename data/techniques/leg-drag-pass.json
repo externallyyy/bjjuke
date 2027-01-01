@@ -1,0 +1,144 @@
+{
+  "slug": "leg-drag-pass",
+  "title": "Leg Drag Pass",
+  "summary": "How to finish the leg drag pass: cutting your partner's leg across your body, pinning it to the mat and stepping your hips around to side control or the back.",
+  "category": "pass",
+  "categoryLabel": "Guard pass",
+  "startingPosition": {
+    "slug": "seated-guard",
+    "name": "Seated guard"
+  },
+  "gi": "both",
+  "level": {
+    "belt": "blue",
+    "label": "Intermediate"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "safety": {
+    "attacks": "A fast pass that drags the leg across the hips. The risks are knee or ankle strain if the leg is twisted and head bumps when you circle.",
+    "canInjure": [
+      "Knee or ankle from twisting the leg",
+      "Hip strain if the leg is dragged too far",
+      "Head bump when stepping around"
+    ],
+    "tap": "If your knee or ankle is twisted in the drag, tap early and reset.",
+    "release": "Once in side control or the back, release the leg grip and let {partner} turn back to guard slowly."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Grip the sleeve and the trouser leg",
+      "text": "Control {partner}'s sleeve with one hand and their trouser leg at the knee with the other while they are seated or playing open guard."
+    },
+    {
+      "frame": null,
+      "title": "Drag the knee across your body",
+      "text": "Pull their knee across your centre line and push it toward the mat on your other side, turning their hips away from you."
+    },
+    {
+      "frame": null,
+      "title": "Pin the leg with your hip and shin",
+      "text": "Step your near leg over and pin their thigh to the mat with your hip and shin. Keep your chest over their knee."
+    },
+    {
+      "frame": null,
+      "title": "Step around to the back or side control",
+      "text": "Step your far leg around behind their hips while keeping the leg pinned, and take side control or insert a hook for the back."
+    },
+    {
+      "frame": null,
+      "title": "Settle and release",
+      "text": "Take side control or the back with your weight balanced, then release the leg grip. If {you} are being dragged, keep your knee bent and turn toward them."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Pin the knee to the mat",
+      "text": "The drag only works once their knee is pinned with your hip and shin. Floating above the leg lets them pull it free."
+    },
+    {
+      "title": "Lead with your hips",
+      "text": "Step your hips around toward the back; your arms only keep the leg pinned."
+    },
+    {
+      "title": "Keep your head over their knee",
+      "text": "Head over the pinned knee keeps your weight on them and stops them turning into you."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Dragging the leg with your arms only",
+      "fix": "Fix: step your hip into the pin. The hips keep the leg down, not your arms."
+    },
+    {
+      "mistake": "Leaving the knee loose",
+      "fix": "Fix: keep your shin tight against their thigh so they cannot pull the leg out."
+    },
+    {
+      "mistake": "Diving over the leg",
+      "fix": "Fix: stay balanced and step around. Diving puts you in a scramble."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Keep your knee bent and pointed up",
+      "text": "Do not let {partner} flatten your leg to the mat. Keep your knee bent and your foot planted."
+    },
+    {
+      "title": "Turn your knee toward them",
+      "text": "As they drag, turn your knee back toward their centre line and sit up to stop the pin."
+    },
+    {
+      "title": "Grip their sleeves and frame",
+      "text": "Control their sleeves and frame at their shoulder so they cannot settle their hip on your leg."
+    }
+  ],
+  "related": [
+    {
+      "name": "Knee Cut Pass",
+      "slug": "knee-cut-pass",
+      "note": "The leg drag often follows a knee cut."
+    },
+    {
+      "name": "X-Pass",
+      "slug": "x-pass",
+      "note": "Another pass that moves the legs across."
+    },
+    {
+      "name": "Over-Under Pass",
+      "slug": "over-under-pass",
+      "note": "A pressure pass alternative to the faster leg drag."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "n596l_pJi-E",
+      "title": "How To Do the Leg Drag Pass, Theory and Practice",
+      "channel": "Stephan Kesting",
+      "focus": "Theory and practice",
+      "note": "Stephan Kesting teaches the leg drag pass in theory and practice.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "KEEW-vicUcE",
+      "title": "Finish Every Leg Drag Pass With These Details From Isaac Doederlein",
+      "channel": "FloGrappling",
+      "focus": "Finish details",
+      "note": "Isaac Doederlein shares leg drag finishing details for FloGrappling.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "4c-v1OEPukc",
+      "title": "Knee Cut to Leg Drag with Levi Jones Leary and Lachlan Giles",
+      "channel": "Absolute MMA St Kilda - Melbourne",
+      "focus": "Entry",
+      "note": "Levi Jones-Leary and Lachlan Giles show the knee cut to leg drag at Absolute MMA.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

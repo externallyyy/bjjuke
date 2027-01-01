@@ -1,0 +1,154 @@
+{
+  "slug": "calf-slicer",
+  "title": "Calf Slicer",
+  "summary": "How to apply the calf slicer: wedging the shin behind the knee, locking the foot and flexing the leg to compress the calf, with safety warnings and mistakes.",
+  "category": "submission",
+  "categoryLabel": "Submission",
+  "startingPosition": {
+    "slug": "lockdown",
+    "name": "Lockdown"
+  },
+  "gi": "both",
+  "level": {
+    "belt": "blue",
+    "label": "Intermediate"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "attack": {
+    "name": "Calf slicer",
+    "targets": [
+      "Calf muscle",
+      "Knee joint",
+      "Achilles tendon"
+    ],
+    "mechanism": "Compression lock: your shin wedges behind {partner}'s knee and you flex the leg, crushing the calf muscle between your shin bone and their hamstring"
+  },
+  "safety": {
+    "attacks": "The calf muscle and the back of the knee. The shin bone crushes soft tissue against the hamstring, so it is very painful quickly.",
+    "canInjure": [
+      "Calf muscle tear",
+      "Knee joint and ligaments",
+      "Achilles tendon",
+      "Nerve compression behind the knee"
+    ],
+    "tap": "Tap early and clearly as soon as your leg is locked and the shin is behind your knee. Do not wait for the pain to peak.",
+    "release": "Release at once when {partner} taps. Unlock the figure-four and let them straighten their leg slowly. Do not pull on the foot as you let go."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Trap the leg and place your shin behind the knee",
+      "text": "From lockdown or half guard, trap {partner}'s leg and wedge your shin into the back of their knee, with your foot behind their calf."
+    },
+    {
+      "frame": null,
+      "title": "Lock the figure-four",
+      "text": "Bring your foot behind your own knee (or grab your own shin) so your shin forms a fixed wedge behind their knee. Your knee stays tight to their leg."
+    },
+    {
+      "frame": null,
+      "title": "Grab their foot",
+      "text": "With your hands, hold {partner}'s foot or toes and control it so they cannot pull the leg out. Keep their knee pinned to your shin."
+    },
+    {
+      "frame": null,
+      "title": "Flex the leg and push your shin forward",
+      "text": "Pull their foot toward their butt while pushing your shin into the back of their knee. The calf is compressed against your shin bone. Go slowly."
+    },
+    {
+      "frame": null,
+      "title": "Release on the tap",
+      "text": "When {partner} taps, unlock your figure-four and let their leg straighten. If {you} are caught, tap early before they flex the knee."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Shin deep behind the knee",
+      "text": "Your shin must sit deep in the crook of the knee. If it is on the calf only, you just push the leg without compressing it."
+    },
+    {
+      "title": "Make your leg a wedge",
+      "text": "Lock your foot behind your own knee so your shin cannot slide out. The tighter the figure-four, the stronger the compression."
+    },
+    {
+      "title": "Control the foot",
+      "text": "Hold their foot with your hands so they cannot straighten the leg and relieve the pressure."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Shin too shallow",
+      "fix": "Fix: slide your shin deeper behind the knee before locking the figure-four."
+    },
+    {
+      "mistake": "Not locking the foot",
+      "fix": "Fix: hold the foot and toes tight. A free foot lets them kick straight and escape."
+    },
+    {
+      "mistake": "Applying it fast",
+      "fix": "Fix: flex the leg slowly. This lock hurts quickly and can tear the calf if rushed."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Straighten your leg before the lock",
+      "text": "As soon as you feel a shin going behind your knee, straighten your leg and pull your heel back."
+    },
+    {
+      "title": "Turn your knee out",
+      "text": "Turn your knee outward and clear your leg before they can lock the figure-four."
+    },
+    {
+      "title": "Tap early",
+      "text": "If the shin is locked behind your knee and they start to flex the leg, tap before the calf is compressed."
+    }
+  ],
+  "related": [
+    {
+      "name": "Kneebar",
+      "slug": "kneebar",
+      "note": "The other leg lock from lockdown and half guard."
+    },
+    {
+      "name": "Toe Hold",
+      "slug": "toe-hold",
+      "note": "A rotational foot lock that also attacks the leg."
+    },
+    {
+      "name": "Lockdown",
+      "slug": "lockdown",
+      "note": "The half-guard position the calf slicer is often hit from."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "2ZLh7ETdDAU",
+      "title": "Calf Slicer / Calf Crusher / Leg Slicer | MMA Submissions",
+      "channel": "Howcast",
+      "focus": "Fundamentals",
+      "note": "Howcast demonstrates the calf slicer step by step.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "RXe0VGfv5FI",
+      "title": "Calf Slicers from Everywhere | Jiu-Jitsu Submissions",
+      "channel": "Knight Jiu-Jitsu",
+      "focus": "Variations",
+      "note": "Knight Jiu-Jitsu covers calf slicers from everywhere.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "N9xurSOxy9E",
+      "title": "Lockdown To Calf Slicer by Tom DeBlass",
+      "channel": "BJJ Fanatics",
+      "focus": "From lockdown",
+      "note": "Tom DeBlass teaches the lockdown to calf slicer on BJJ Fanatics.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

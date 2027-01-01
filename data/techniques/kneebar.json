@@ -1,0 +1,152 @@
+{
+  "slug": "kneebar",
+  "title": "Kneebar",
+  "summary": "How to finish the kneebar from half guard: trapping the leg, sitting under the knee and lifting the hips to straighten the joint, with safety notes and common mistakes.",
+  "category": "submission",
+  "categoryLabel": "Submission",
+  "startingPosition": {
+    "slug": "half-guard",
+    "name": "Half guard"
+  },
+  "gi": "both",
+  "level": {
+    "belt": "blue",
+    "label": "Intermediate"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "attack": {
+    "name": "Kneebar",
+    "targets": [
+      "Knee joint",
+      "Knee ligaments"
+    ],
+    "mechanism": "Joint lock: you sit under {partner}'s knee, trap their leg to your body and lift your hips to hyperextend the knee"
+  },
+  "safety": {
+    "attacks": "The knee joint and the ligaments behind it. The kneebar can tear ligaments quickly, sometimes with less pain than expected before the injury.",
+    "canInjure": [
+      "Knee ligaments (ACL, PCL, MCL)",
+      "Meniscus",
+      "Nerves and blood vessels behind the knee"
+    ],
+    "tap": "Tap early and clearly as soon as your leg is trapped and your partner starts to lift their hips. Do not wait for the pain.",
+    "release": "Release at once when {partner} taps. Lower their leg slowly and let them straighten their knee in their own time."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Trap the leg from half guard",
+      "text": "From half guard, isolate {partner}'s near leg and pull their knee toward your chest. Keep their foot trapped between your legs so they cannot pull it out."
+    },
+    {
+      "frame": null,
+      "title": "Sit under the knee",
+      "text": "Slide your hips under their knee so your body sits behind the joint. Your calf or thigh should be on top of their shin or foot to stop them extending."
+    },
+    {
+      "frame": null,
+      "title": "Trap the leg to your body",
+      "text": "Wrap one arm over their shin/tibia and keep their heel pinned to your chest or armpit. Squeeze your knees together to hold the leg."
+    },
+    {
+      "frame": null,
+      "title": "Lift your hips and lean back",
+      "text": "Lift your hips toward the ceiling and press your hips into the back of their knee while pulling their heel down. The knee straightens against your hips."
+    },
+    {
+      "frame": null,
+      "title": "Release on the tap",
+      "text": "When {partner} taps, lower their leg slowly and open your grip. If {you} are caught, tap early before they lift their hips."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Hips under the knee",
+      "text": "Your hips must sit right behind {partner}'s knee joint. If your hips are at their calf, you are just pushing their leg."
+    },
+    {
+      "title": "Pin the heel to your chest",
+      "text": "Keep their heel tight to your chest or armpit. If their foot is free, they can straighten the leg and spin out."
+    },
+    {
+      "title": "Squeeze your knees",
+      "text": "Clamp your knees around their leg so they cannot pull it out while you lift your hips."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Lifting before the leg is trapped",
+      "fix": "Fix: secure the heel and wrap the shin first. Lifting early lets them pull their leg free."
+    },
+    {
+      "mistake": "Hips too far from the knee",
+      "fix": "Fix: sit your hips right under their knee joint before extending."
+    },
+    {
+      "mistake": "Bridging too high or fast",
+      "fix": "Fix: lift smoothly and watch for the tap. A sudden bridge can injure the knee before they can tap."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Straighten your leg early",
+      "text": "As soon as {partner} starts to sit under your knee, straighten your leg and pull your knee back to your chest."
+    },
+    {
+      "title": "Turn your knee in",
+      "text": "Do not let them sit squarely under your knee. Turn your knee outward and free your foot before they trap it."
+    },
+    {
+      "title": "Hide your heel and keep your base",
+      "text": "Keep your foot hidden between your legs and stay heavy on top so they cannot sit under you."
+    }
+  ],
+  "related": [
+    {
+      "name": "Straight Ankle Lock",
+      "slug": "straight-ankle-lock",
+      "note": "The simpler foot lock from the same leg-control position."
+    },
+    {
+      "name": "Inside Heel Hook",
+      "slug": "inside-heel-hook",
+      "note": "A rotational leg lock from the 50-50 position."
+    },
+    {
+      "name": "Toe Hold",
+      "slug": "toe-hold",
+      "note": "Another leg lock that attacks the foot and ankle."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "tHjS-zBYNsE",
+      "title": "Buchecha's Signature Kneebar From Half Guard",
+      "channel": "Buchecha Online",
+      "focus": "From half guard",
+      "note": "Buchecha teaches his signature kneebar from half guard.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "oBlMI4iKm3c",
+      "title": "The First Kneebar You Should Learn - BJJ Leglock Submission",
+      "channel": "MMA Leech",
+      "focus": "Fundamentals",
+      "note": "MMA Leech covers the first kneebar you should learn.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "-uKV_QWA1IA",
+      "title": "How To Do The Most Powerful BJJ Kneebar by Victor Hugo",
+      "channel": "Bernardo Faria BJJ Fanatics",
+      "focus": "Finish detail",
+      "note": "Victor Hugo teaches his most powerful kneebar on BJJ Fanatics.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

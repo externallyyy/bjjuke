@@ -1,0 +1,153 @@
+{
+  "slug": "baseball-bat-choke",
+  "title": "Baseball Bat Choke",
+  "summary": "How to hit the baseball bat collar choke from side control: the two-lapel grip, circling to north-south and squeezing with the elbows, plus common mistakes and safety.",
+  "category": "submission",
+  "categoryLabel": "Submission",
+  "startingPosition": {
+    "slug": "side-control",
+    "name": "Side control"
+  },
+  "gi": "gi",
+  "level": {
+    "belt": "blue",
+    "label": "Intermediate"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "attack": {
+    "name": "Baseball bat choke",
+    "targets": [
+      "Carotid arteries",
+      "Neck"
+    ],
+    "mechanism": "Blood choke: both lapels cross the neck with the hands close together like a bat grip; circling to north-south and driving the elbows apart closes the collar around the neck"
+  },
+  "safety": {
+    "attacks": "The sides of the neck through the collar. The choke tightens as you circle and drop your weight, so it can arrive before it feels painful.",
+    "canInjure": [
+      "Carotid arteries",
+      "Neck muscles",
+      "Neck if the choke is applied with a sudden jerk",
+      "Fingers if they are caught in the collar as you drop"
+    ],
+    "tap": "Tap early once both lapel grips are set and your partner starts circling. It is a blood choke, not a neck crank.",
+    "release": "Release at once when {partner} taps. Take your hands out of the collar, stop circling and let them turn to their side to breathe."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Take a deep collar grip from side control",
+      "text": "From side control, feed your near hand palm-up behind {partner}'s neck, four fingers deep in the collar. Keep your chest heavy on them."
+    },
+    {
+      "frame": null,
+      "title": "Thread the second hand through",
+      "text": "Slide your other hand under their far arm and take a palm-down grip on the opposite lapel, right next to your first hand. This is the two-handed baseball bat grip."
+    },
+    {
+      "frame": null,
+      "title": "Circle toward north-south",
+      "text": "Keep your grips and chest pressure while you walk your hips around toward {partner}'s head and north-south. Block their hips with your legs so they cannot turn in."
+    },
+    {
+      "frame": null,
+      "title": "Spread the elbows and drop your weight",
+      "text": "Once you are at north-south, widen your elbows apart and let your chest drop. The collar crosses the neck from both sides and tightens."
+    },
+    {
+      "frame": null,
+      "title": "Release on the tap",
+      "text": "When {partner} taps, open your hands and lift your chest at once. If {you} are caught, tap early before they circle around."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Hands together like a bat",
+      "text": "The two hands must sit close together on the lapels. If they slide apart, the choke turns into a loose collar hold."
+    },
+    {
+      "title": "Circle, do not squeeze first",
+      "text": "The power comes from changing your angle to north-south while keeping the grips. Squeezing with your arms alone rarely finishes it."
+    },
+    {
+      "title": "Keep the hips blocked",
+      "text": "Ride {partner}'s hips with your legs or sprawl them flat. If they can turn into you, the grips loosen and they recover guard."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Hands too far apart on the lapels",
+      "fix": "Fix: slide the second hand in next to the first before circling. Keep the knuckles touching if you can."
+    },
+    {
+      "mistake": "Squeezing without moving your hips",
+      "fix": "Fix: keep your grips and circle your body to north-south. The angle change does most of the work."
+    },
+    {
+      "mistake": "Letting the opponent turn in",
+      "fix": "Fix: block their hips with your legs and keep your chest low. If they turn, stop the choke and re-establish side control."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Do not let them get the second grip",
+      "text": "Two-hand the first collar grip as soon as it lands. If you control their wrist, they cannot thread the second hand through."
+    },
+    {
+      "title": "Turn in before they circle",
+      "text": "Keep your elbow tight and turn toward {partner} early to recover guard. Once they reach north-south, the choke is hard to stop."
+    },
+    {
+      "title": "Keep your chin tucked and hands inside",
+      "text": "Tuck your chin and keep your hands in front of your neck. Fight the grip before it is deep rather than after both hands are set."
+    }
+  ],
+  "related": [
+    {
+      "name": "Paper Cutter Choke",
+      "slug": "paper-cutter-choke",
+      "note": "A similar two-lapel choke with the hands close together."
+    },
+    {
+      "name": "Cross Collar Choke",
+      "slug": "cross-collar-choke",
+      "note": "The classic collar choke finished from mount or guard."
+    },
+    {
+      "name": "Ezekiel Choke",
+      "slug": "ezekiel-choke",
+      "note": "Another gi choke that uses a sleeve grip to finish from side control."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "k3GN886_CYE",
+      "title": "The Best Jiu Jitsu Baseball Choke In The World by Magid Hage (\"The Gorilla Hands\")",
+      "channel": "Bernardo Faria BJJ Fanatics",
+      "focus": "Full technique",
+      "note": "Magid Hage shows his detailed baseball bat choke setup on BJJ Fanatics.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "77nO2Pf4lMU",
+      "title": "Baseball Bat Choke From Bottom Side - ZombieProofBJJ (Gi)",
+      "channel": "ZombieProofBJJ",
+      "focus": "From side control",
+      "note": "ZombieProofBJJ demonstrates the gi baseball bat choke.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "dBTW4qXA3PI",
+      "title": "The No Gi Baseball Bat Choke Complete Guide",
+      "channel": "Knight Jiu-Jitsu",
+      "focus": "Variations",
+      "note": "Knight Jiu-Jitsu covers the no-gi baseball bat choke.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

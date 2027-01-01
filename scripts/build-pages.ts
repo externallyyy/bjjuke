@@ -284,7 +284,7 @@ function techniquePage(t: Technique): string {
       ${data.next
         .map(
           (n, i) =>
-            `<button class="nextmove" type="button" data-show-next="${i}"><span class="nextmove__name">${escapeHtml(cap(n.name))} → ${escapeHtml(n.to ?? "next position")}</span><span class="nextmove__meta">line ${n.line} · moved by ${n.mover === "top" ? "your partner (top)" : n.mover === "bottom" ? "you (bottom)" : "the mover"}</span></button>`,
+            `<button class="nextmove" type="button" data-show-next="${i}"><span class="nextmove__name">${escapeHtml(cap(n.name))} → ${escapeHtml(n.to ?? "next position")}</span><span class="nextmove__meta">line ${n.line} · moved by ${n.mover ? `${(n.mover === "top") === (data.you === 0) ? "you" : "your partner"} (${n.mover})` : "the mover"}</span></button>`,
         )
         .join("\n      ")}
       <p class="plate__fine">Raw community data, not yet checked as a lesson. It plays in the plate above.</p>

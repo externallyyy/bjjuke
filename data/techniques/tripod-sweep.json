@@ -1,0 +1,144 @@
+{
+  "slug": "tripod-sweep",
+  "title": "Tripod Sweep",
+  "summary": "How to finish the tripod sweep from seated open guard: gripping the ankle and sleeve, placing your foot on the hip and tipping a standing partner while you come up on top.",
+  "category": "sweep",
+  "categoryLabel": "Sweep",
+  "startingPosition": {
+    "slug": "seated-guard",
+    "name": "Seated guard"
+  },
+  "gi": "gi",
+  "level": {
+    "belt": "white",
+    "label": "Fundamental"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "safety": {
+    "attacks": "Nothing is locked in this sweep. The risks are a partner falling awkwardly onto their shoulder or head, or a leg getting caught under them as you come up.",
+    "canInjure": [
+      "Head or shoulder from a hard backward fall",
+      "Knees or ankles if a leg is trapped during the sweep",
+      "Wrists if you hold a grip too long while falling"
+    ],
+    "tap": "If a leg or arm gets trapped under your partner as they fall or stand up, tap early and reset rather than fighting through it.",
+    "release": "Let go of the sleeve and ankle once {partner} is down, come up under control and check they are comfortable before resetting."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Sit up and take two points of control",
+      "text": "From seated open guard, grip {partner}'s ankle with one hand and their sleeve or trouser leg with the other. Keep your elbows tight and your back rounded, not flat on the mat."
+    },
+    {
+      "frame": null,
+      "title": "Place your foot on the hip and the other by the ankle",
+      "text": "Put one foot on {partner}'s hip and the other foot on their ankle or just behind their heel. Your feet act as hooks while your hands hold the same side."
+    },
+    {
+      "frame": null,
+      "title": "Push the hip and pull the ankle together",
+      "text": "Push with the leg on the hip while pulling their ankle toward you and out to the side. The two forces tip them backward onto their back or side."
+    },
+    {
+      "frame": null,
+      "title": "Come up on top with a technical stand-up",
+      "text": "As they fall, post one hand behind you, kick your hips up and come to your feet or a top position while keeping your grips until you are clear."
+    },
+    {
+      "frame": null,
+      "title": "Settle and release",
+      "text": "Establish top position or side control with your weight over them, then release the grips. If {you} are swept, tuck your chin and fall onto your side."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Push and pull in opposite directions",
+      "text": "The sweep works when the hip push and ankle pull happen together. Pushing the hip alone just slides them forward; pulling the ankle alone just straightens your own leg."
+    },
+    {
+      "title": "Foot on the hip, not the knee",
+      "text": "Place the foot high on the hip so your leg can push their centre of mass. A foot on the knee slips off and cannot tip them."
+    },
+    {
+      "title": "Technical stand-up base",
+      "text": "Post your hand wide behind your hip and look over your shoulder as you come up. Getting your hips above your shoulders turns the tip into a stable top position."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Lying flat on your back",
+      "fix": "Fix: sit up onto your hip and keep your torso off the mat. Flat on your back, you cannot push the hip or come up."
+    },
+    {
+      "mistake": "Holding the ankle with a straight arm",
+      "fix": "Fix: keep your elbow tight to your ribs and pull the ankle toward your hip. A straight arm lets them kick free."
+    },
+    {
+      "mistake": "Trying to stand before they fall",
+      "fix": "Fix: push and pull until they are off balance, then stand. Standing early lets them step out of the sweep."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Step back and strip the foot",
+      "text": "Keep your weight back over your heels and use your hand to push {partner}'s foot off your hip before they set the pull."
+    },
+    {
+      "title": "Knee down and drop your weight",
+      "text": "If they have your ankle, bend your knee and sit your weight down toward the trap rather than pulling straight back."
+    },
+    {
+      "title": "Grip break the sleeve",
+      "text": "Peel their sleeve grip and break posture by pushing their shoulder back. Without the sleeve grip they cannot tip you."
+    }
+  ],
+  "related": [
+    {
+      "name": "Sickle Sweep",
+      "slug": "sickle-sweep",
+      "note": "The brother sweep: cut the far knee instead of pushing the hip."
+    },
+    {
+      "name": "Elevator Sweep",
+      "slug": "elevator-sweep",
+      "note": "Another open-guard sweep when your partner stands up."
+    },
+    {
+      "name": "Scissor Sweep",
+      "slug": "scissor-sweep",
+      "note": "The sweep from closed guard when they stay on their knees."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "iGhMeN3TUPM",
+      "title": "Hidden Details In The BJJ Tripod Sweep (Open Guard) That You Have Never Seen Before by Gordon Ryan",
+      "channel": "Bernardo Faria BJJ Fanatics",
+      "focus": "Full technique",
+      "note": "Gordon Ryan breaks down the tripod sweep from open guard on BJJ Fanatics.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "L0m6JT2WEkE",
+      "title": "Understand The BJJ Tripod Sweep",
+      "channel": "Giancarlo Bodoni",
+      "focus": "Key details",
+      "note": "Giancarlo Bodoni explains the mechanics of the tripod sweep.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "J_IlvN8dAww",
+      "title": "Tripod Sweeps from Everywhere (a BJJ Concept)",
+      "channel": "Stephan Kesting",
+      "focus": "Variations",
+      "note": "Stephan Kesting shows how the tripod sweep fits into a wider open-guard system.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

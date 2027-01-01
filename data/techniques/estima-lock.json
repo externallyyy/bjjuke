@@ -1,0 +1,153 @@
+{
+  "slug": "estima-lock",
+  "title": "Estima Lock",
+  "summary": "How to apply the Estima lock: trapping the foot in a leg drag, pinning the knee and twisting the forefoot, with safety notes and common mistakes.",
+  "category": "submission",
+  "categoryLabel": "Submission",
+  "startingPosition": {
+    "slug": "fifty-fifty-guard",
+    "name": "Fifty-fifty guard"
+  },
+  "gi": "both",
+  "level": {
+    "belt": "blue",
+    "label": "Intermediate"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "attack": {
+    "name": "Estima lock",
+    "targets": [
+      "Ankle",
+      "Foot",
+      "Knee ligaments"
+    ],
+    "mechanism": "Rotational foot lock: the foot is trapped against your body and your shin/arm pins the knee, then you twist the forefoot to torque the ankle and knee"
+  },
+  "safety": {
+    "attacks": "The ankle, foot and knee. The foot is trapped so it cannot move with the twist, and the pressure can build very quickly.",
+    "canInjure": [
+      "Ankle ligaments",
+      "Foot and toe bones",
+      "Knee ligaments if the leg is pinned"
+    ],
+    "tap": "Tap early as soon as your foot is trapped and starts to turn. Do not wait to see if you can pull it out.",
+    "release": "Release at once when {partner} taps. Let go of the foot and let them move their ankle slowly. Do not twist it back."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Trap the foot in a leg drag",
+      "text": "From a leg drag or 50-50, capture {partner}'s foot and pin it against your hip or shin so their knee is bent and controlled."
+    },
+    {
+      "frame": null,
+      "title": "Pin the knee and shin",
+      "text": "Use your other hand or your leg to block their knee so they cannot pull the foot free or straighten their leg."
+    },
+    {
+      "frame": null,
+      "title": "Grip the ball of the foot",
+      "text": "Cup the ball of their foot or their toes with your palm, keeping their ankle locked between your forearm and body. Their foot should not be able to rotate with you."
+    },
+    {
+      "frame": null,
+      "title": "Twist the forefoot slowly",
+      "text": "Turn their foot away from their body by rotating your forearm and leaning your shoulder or hip over their shin. The twist torques the ankle and knee."
+    },
+    {
+      "frame": null,
+      "title": "Release on the tap",
+      "text": "When {partner} taps, let go at once and let their foot return naturally. If {you} are caught, tap early — this lock can go on suddenly."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Trap the foot tight",
+      "text": "The Estima lock works because the foot cannot move with your twist. Pin it against your body before turning."
+    },
+    {
+      "title": "Pin the knee",
+      "text": "If their knee is free, they can roll with the twist. Block the shin so the leg stays bent and controlled."
+    },
+    {
+      "title": "Small, slow turns",
+      "text": "The lock does not need a big rotation. Turn slowly so your partner has time to tap before the ankle is injured."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Loose grip on the foot",
+      "fix": "Fix: pull their foot tight into your body before twisting. A loose foot slips out and relieves the pressure."
+    },
+    {
+      "mistake": "Forgetting the knee",
+      "fix": "Fix: pin the shin or knee with your other hand or leg. Without it, they can straighten the leg."
+    },
+    {
+      "mistake": "Twisting fast",
+      "fix": "Fix: apply steadily and watch for the tap. Foot locks can injure the ankle quickly."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Keep your foot free",
+      "text": "Withdraw your foot as soon as {partner} tries to trap it in a leg drag. Do not let them pin it to their body."
+    },
+    {
+      "title": "Straighten your leg",
+      "text": "Straighten your knee and pull your foot back before they can pin the shin."
+    },
+    {
+      "title": "Tap early",
+      "text": "If the foot is trapped and they start to twist, tap before the ankle is compromised."
+    }
+  ],
+  "related": [
+    {
+      "name": "Straight Ankle Lock",
+      "slug": "straight-ankle-lock",
+      "note": "Another foot lock from the same leg-control positions."
+    },
+    {
+      "name": "Toe Hold",
+      "slug": "toe-hold",
+      "note": "A similar rotational attack on the foot."
+    },
+    {
+      "name": "Leg Drag Pass",
+      "slug": "leg-drag-pass",
+      "note": "A common position to enter the Estima lock from."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "dwoUiTFBEaM",
+      "title": "How To Do The Estima Lock by Braulio Estima (The Creator Of The Estima Lock)",
+      "channel": "Bernardo Faria BJJ Fanatics",
+      "focus": "From the creator",
+      "note": "Braulio Estima teaches the Estima lock on BJJ Fanatics.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "HGcuPltPc6g",
+      "title": "Understanding The Estima Lock ( w Adam Benayoun",
+      "channel": "JonThomasBJJ",
+      "focus": "Concepts",
+      "note": "JonThomasBJJ and Adam Benayoun explain the Estima lock.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "IUvAh6G3IG8",
+      "title": "Estima Lock BJJ",
+      "channel": "Energia Martial Arts",
+      "focus": "Full technique",
+      "note": "Energia Martial Arts demonstrates the Estima lock.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

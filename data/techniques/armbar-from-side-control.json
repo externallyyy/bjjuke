@@ -1,0 +1,152 @@
+{
+  "slug": "armbar-from-side-control",
+  "title": "Armbar from Side Control",
+  "summary": "How to finish the straight armbar from side control: isolating the far arm, stepping over the head, pinching the knees and lifting the hips, with safety notes.",
+  "category": "submission",
+  "categoryLabel": "Submission",
+  "startingPosition": {
+    "slug": "side-control",
+    "name": "Side control"
+  },
+  "gi": "both",
+  "level": {
+    "belt": "white",
+    "label": "Fundamental"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "attack": {
+    "name": "Straight armbar",
+    "targets": [
+      "Elbow joint",
+      "Shoulder"
+    ],
+    "mechanism": "Joint lock: your hips act as a fulcrum under {partner}'s elbow while your legs pin their shoulder, and you extend your hips to hyperextend the elbow"
+  },
+  "safety": {
+    "attacks": "The elbow joint. Your hips push against the back of the elbow while your hands pull the wrist, so the ligament can tear quickly if you lift fast.",
+    "canInjure": [
+      "Elbow ligaments",
+      "Shoulder",
+      "Wrist if you grip too high on the hand"
+    ],
+    "tap": "Tap early with your free hand or your voice as soon as your arm is straightened and your partner starts lifting their hips. Do not wait for the pain.",
+    "release": "Release at once and lower {partner}'s arm slowly when they tap. Do not drop the arm or jerk it back into place."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Isolate the far arm",
+      "text": "From side control, control {partner}'s far wrist or forearm with your near hand. Keep your chest heavy on their shoulder so they cannot turn in."
+    },
+    {
+      "frame": null,
+      "title": "Step over the head",
+      "text": "Pop your hips up and swing your far leg over their head, sliding your knee in behind their far shoulder. Keep their arm trapped against your chest."
+    },
+    {
+      "frame": null,
+      "title": "Sit back and pinch the knees",
+      "text": "Sit your weight back onto their shoulder with their wrist pinned between your thighs and chest. Squeeze your knees together and keep their thumb pointing up."
+    },
+    {
+      "frame": null,
+      "title": "Lift the hips to finish",
+      "text": "Lean back slightly and lift your hips toward the ceiling. The hips push into the back of their elbow while your hands pull the wrist, straightening the arm."
+    },
+    {
+      "frame": null,
+      "title": "Release on the tap",
+      "text": "When {partner} taps, lower their arm slowly and free your leg at once. If {you} are caught, tap early before your partner lifts their hips."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Pinch your knees",
+      "text": "Keep your knees tight together around {partner}'s shoulder. If your knees are wide, they can sit up and stack you."
+    },
+    {
+      "title": "Thumb up",
+      "text": "Keep their thumb pointing toward the ceiling as you finish. That lines up the elbow so the lock is straight instead of twisting the shoulder."
+    },
+    {
+      "title": "Hips close to the elbow",
+      "text": "Your hips should sit right under the back of their elbow, not at their wrist. If there is a gap, lift your hips until the elbow is on your hip line."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Leaving your hips low",
+      "fix": "Fix: lift your hips toward the ceiling as you lean back. Arm strength alone will not finish a bigger opponent."
+    },
+    {
+      "mistake": "Knees too wide",
+      "fix": "Fix: squeeze your knees together around their shoulder before you finish. Wide knees let them sit up."
+    },
+    {
+      "mistake": "Pulling down on the wrist",
+      "fix": "Fix: pull the wrist toward your chest while lifting your hips. Pulling down with your arms just makes the arm bend."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Clasp your hands",
+      "text": "Clasp your hands together tight to your chest as soon as {partner} isolates the arm. It buys time to pull the elbow free."
+    },
+    {
+      "title": "Keep your elbow tight to your ribs",
+      "text": "Do not let them lift your arm away from your body. Keep your elbow glued to your ribs and turn into them."
+    },
+    {
+      "title": "Stack before the legs cross",
+      "text": "If {partner} starts to step over your head, come up onto your knees and stack them before they can sit back with the arm."
+    }
+  ],
+  "related": [
+    {
+      "name": "Armbar from Mount",
+      "slug": "armbar-from-mount",
+      "note": "The same armbar finished from the mounted position."
+    },
+    {
+      "name": "Straight Armlock",
+      "slug": "straight-armlock",
+      "note": "The core straight-armbar mechanics with finishing details."
+    },
+    {
+      "name": "Kimura",
+      "slug": "kimura",
+      "note": "A shoulder lock that works when the arm is bent."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "YNNUdHshLEM",
+      "title": "BJJ | How To Do A Basic Armbar From Side Control",
+      "channel": "Evolve Mixed Martial Arts",
+      "focus": "Full technique",
+      "note": "Evolve Mixed Martial Arts shows the basic armbar from side control.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "iPnQx-6RYpU",
+      "title": "Straight Armlock From Side Control: I Get Everyone With This!",
+      "channel": "Roger Gracie TV",
+      "focus": "Finish detail",
+      "note": "Roger Gracie shares his straight armlock from side control.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "Zd7mlya1vgU",
+      "title": "Far armbar from side control (Lachlan Giles)",
+      "channel": "Absolute MMA St Kilda - Melbourne",
+      "focus": "Variations",
+      "note": "Lachlan Giles covers the far-arm armbar from side control.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

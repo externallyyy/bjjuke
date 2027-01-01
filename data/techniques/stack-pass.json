@@ -1,0 +1,144 @@
+{
+  "slug": "stack-pass",
+  "title": "Stack Pass",
+  "summary": "How to stack pass closed guard: controlling the legs, folding your partner's hips over their head and circling around to side control while their shoulders stay pinned.",
+  "category": "pass",
+  "categoryLabel": "Guard pass",
+  "startingPosition": {
+    "slug": "closed-guard",
+    "name": "Closed guard"
+  },
+  "gi": "both",
+  "level": {
+    "belt": "blue",
+    "label": "Intermediate"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "safety": {
+    "attacks": "A stack that puts {partner}'s neck and spine under load. The pressure must be slow and controlled.",
+    "canInjure": [
+      "Neck and spine from a deep stack",
+      "Shoulders from pinned arms",
+      "Head from bumping when you circle"
+    ],
+    "tap": "Tap early if your neck or spine is compressed. Everyone should also tell their partner before drilling stacks.",
+    "release": "Lower {partner}'s legs and hips slowly back to the mat before releasing your grips, and check they are okay."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Grip the legs and stand",
+      "text": "From inside {partner}'s closed guard, control their sleeves or hips, stand and open the guard while keeping their knees together."
+    },
+    {
+      "frame": null,
+      "title": "Drive the knees toward their face",
+      "text": "Push their knees back over their shoulders and lift their hips. Your chest pins their thighs against their chest."
+    },
+    {
+      "frame": null,
+      "title": "Keep the stack tight and circle your legs",
+      "text": "Walk your feet around to one side while maintaining the fold. Keep your head tight to their ribs so they cannot turn out."
+    },
+    {
+      "frame": null,
+      "title": "Take side control and settle",
+      "text": "Once your hips clear their legs, slide your knee in to side control and spread your base."
+    },
+    {
+      "frame": null,
+      "title": "Lower and release",
+      "text": "Slowly lower their hips back to the mat and let go. If {you} are stacked, tuck your chin and press your hands into the mat beside your head."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Stack the hips, not just the legs",
+      "text": "Lift the hips toward the ceiling so their whole lower body folds. Pushing only the knees lets them sit up."
+    },
+    {
+      "title": "Keep your head on the ribs",
+      "text": "Head position stops them from turning into you and recovering guard."
+    },
+    {
+      "title": "Circle slowly",
+      "text": "A slow walk around keeps the stack controlled and safe for your partner's neck."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Stacking fast",
+      "fix": "Fix: apply the stack gradually. Speed causes neck injuries and loses the position."
+    },
+    {
+      "mistake": "Turning away from the stack",
+      "fix": "Fix: keep your chest facing their hips and circle with your feet."
+    },
+    {
+      "mistake": "Releasing the legs early",
+      "fix": "Fix: keep the knees pinned to their chest until your hips have cleared their legs."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Grip their sleeves and sit up",
+      "text": "Do not let {partner} stand with your knees together. Control their sleeves and pull yourself up."
+    },
+    {
+      "title": "Turn onto your side",
+      "text": "As they start to stack, turn toward them onto your hip so your spine is not flat under the stack."
+    },
+    {
+      "title": "Walk your shoulders back",
+      "text": "Scoot your shoulders away from their knees to stop the fold before it gets tight."
+    }
+  ],
+  "related": [
+    {
+      "name": "Double Under Pass",
+      "slug": "double-under-pass",
+      "note": "A stack pass from double underhooks."
+    },
+    {
+      "name": "Over-Under Pass",
+      "slug": "over-under-pass",
+      "note": "Another controlled pressure pass."
+    },
+    {
+      "name": "Smash Pass",
+      "slug": "smash-pass",
+      "note": "Flattening half guard with a similar pressure idea."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "i29jJKrK29M",
+      "title": "How to Do the Stack Pass, by 4x  World Champion Fabio Gurgel",
+      "channel": "Stephan Kesting",
+      "focus": "Full technique",
+      "note": "Fabio Gurgel teaches the stack pass with Stephan Kesting.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "sOOO060LuRw",
+      "title": "Basic Stack Pass to Flow Pass - Andre Galvao",
+      "channel": "Atos Jiu-Jitsu HQ | World's Best BJJ Academy - Home Page",
+      "focus": "Basic to flow",
+      "note": "Andre Galvao shows the basic stack pass and a flow pass at Atos.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "8WIRtTQxfy4",
+      "title": "Stack Pass: Using The Plow To Pass a Flexible Guard in No Gi BJJ, Jiu Jitsu and MMA",
+      "channel": "Brian Glick",
+      "focus": "Flexible guard",
+      "note": "Brian Glick shows how to use the plow to stack a flexible guard.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

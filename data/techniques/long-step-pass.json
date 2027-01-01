@@ -1,0 +1,144 @@
+{
+  "slug": "long-step-pass",
+  "title": "Long Step Pass",
+  "summary": "How to pass De La Riva guard with the long step: clearing the hook by stepping your leg long and back, pinning the ankle and cutting through to side control.",
+  "category": "pass",
+  "categoryLabel": "Guard pass",
+  "startingPosition": {
+    "slug": "de-la-riva-guard",
+    "name": "De La Riva guard"
+  },
+  "gi": "both",
+  "level": {
+    "belt": "purple",
+    "label": "Advanced"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "safety": {
+    "attacks": "A wide stepping pass across De La Riva guard. The risks are knee strain if the hook is cleared awkwardly and falling backward if you lose balance.",
+    "canInjure": [
+      "Knee or ankle from the hook",
+      "Hip from a wide step",
+      "Head or shoulder from a fall backward"
+    ],
+    "tap": "If your knee or ankle is twisted in the hook, tap early and reset.",
+    "release": "Once in side control, release the ankle grip and let {partner} recover guard slowly."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Establish grips and base",
+      "text": "Control {partner}'s sleeve and De La Riva ankle or trouser leg while keeping your base wide and your head up."
+    },
+    {
+      "frame": null,
+      "title": "Step the trapped leg long and back",
+      "text": "Step your De La Riva-trapped leg far back and straight to clear the hook, keeping your weight over the other foot."
+    },
+    {
+      "frame": null,
+      "title": "Pin the ankle and turn your hips",
+      "text": "Pin their ankle or shin to the mat and turn your hips toward the cleared leg so your knee points across their body."
+    },
+    {
+      "frame": null,
+      "title": "Cut the knee through to side control",
+      "text": "Drive your knee across their thigh into side control while keeping their shoulder pinned."
+    },
+    {
+      "frame": null,
+      "title": "Settle and release",
+      "text": "Take side control with a wide base and release the grips. If {you} are being long-stepped, keep your hook tight and hip escape back."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Step long, not short",
+      "text": "The step must be long enough to pull your leg completely out of the De La Riva hook."
+    },
+    {
+      "title": "Keep your weight over your base foot",
+      "text": "Balancing over the other foot stops {partner} from tipping you backward during the step."
+    },
+    {
+      "title": "Pin the ankle before you cut through",
+      "text": "Pinning the ankle stops them from hooking you again as you circle."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Stepping too short",
+      "fix": "Fix: take a long step back so the hook clears completely."
+    },
+    {
+      "mistake": "Leaning back during the step",
+      "fix": "Fix: keep your head over your base foot and your hips forward."
+    },
+    {
+      "mistake": "Cutting before the ankle is pinned",
+      "fix": "Fix: pin the ankle first, then turn your hips and cut the knee through."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Keep the De La Riva hook tight",
+      "text": "If {partner} steps long, follow with your hook and keep it behind their thigh."
+    },
+    {
+      "title": "Push their hip to tip them back",
+      "text": "As they step long, push their hip with your foot to knock them off balance."
+    },
+    {
+      "title": "Sit up and grab their ankle",
+      "text": "Sit up and control their stepping leg to stop them from settling their weight."
+    }
+  ],
+  "related": [
+    {
+      "name": "Knee Cut Pass",
+      "slug": "knee-cut-pass",
+      "note": "The long step usually finishes with a knee cut."
+    },
+    {
+      "name": "Leg Drag Pass",
+      "slug": "leg-drag-pass",
+      "note": "Another way to redirect the guard."
+    },
+    {
+      "name": "X-Pass",
+      "slug": "x-pass",
+      "note": "A fast side-to-side pass."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "dq4IEWbTJLg",
+      "title": "Excerpt: Positioning & Posture | Longstep Masterclass | Tainan Dalpra | AOJ+",
+      "channel": "ART OF JIU JITSU",
+      "focus": "Positioning",
+      "note": "Tainan Dalpra covers positioning and posture in this long step excerpt from AOJ.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "9QuRpaS7inQ",
+      "title": "Long Step Guard Pass",
+      "channel": "Gracie Barra HQ - California",
+      "focus": "Full technique",
+      "note": "Gracie Barra HQ teaches the long step guard pass.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "cs84OhtG3Mw",
+      "title": "The early 2000's revolutionized jiu-jitsu with The Longstep Pass. Lets find out how it works.",
+      "channel": "Keenan Cornelius",
+      "focus": "History and mechanics",
+      "note": "Keenan Cornelius breaks down how the long step pass works.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

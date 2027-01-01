@@ -1,0 +1,144 @@
+{
+  "slug": "tomoe-nage",
+  "title": "Tomoe Nage",
+  "summary": "How to throw with tomoe-nage (sacrifice throw): pulling your partner forward, planting a foot on their hip and rolling onto your back to flip them over you.",
+  "category": "takedown",
+  "categoryLabel": "Takedown",
+  "startingPosition": {
+    "slug": "standing",
+    "name": "Standing"
+  },
+  "gi": "gi",
+  "level": {
+    "belt": "blue",
+    "label": "Intermediate"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "safety": {
+    "attacks": "A sacrifice throw where you go to your back. The risks are landing on your own head, {partner} landing hard on their head or shoulder and knees colliding.",
+    "canInjure": [
+      "Head or neck for either partner",
+      "Shoulder or collarbone from the fall",
+      "Knees if they collide during the foot placement"
+    ],
+    "tap": "If your neck or head is in a bad spot during the throw, tap early; drill it on crash mats with a coach first.",
+    "release": "After the throw, release the grips once {partner} is on the mat and give them time to breathe and sit up."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Grip the collar and sleeve",
+      "text": "Take a collar grip and a sleeve grip, set a staggered stance and keep your arms relaxed."
+    },
+    {
+      "frame": null,
+      "title": "Pull them forward and place your foot on their hip",
+      "text": "Pull {partner} forward and down so they step toward you. Place the sole of your foot on their hip or lower belly and drop your hips straight down."
+    },
+    {
+      "frame": null,
+      "title": "Roll onto your back",
+      "text": "Sit back and roll onto your back, tucking your head to one side so you land on your shoulder blade. Keep your foot on their hip and your grip on their sleeve."
+    },
+    {
+      "frame": null,
+      "title": "Lift with the leg and pull the sleeve",
+      "text": "Extend your leg to push their hip over your head while pulling the sleeve down toward your chest. {partner} rolls over you onto their back."
+    },
+    {
+      "frame": null,
+      "title": "Come up on top and release",
+      "text": "As they land, roll up to top position or side control and settle before releasing your grips."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Break their posture first",
+      "text": "Pull {partner}'s head forward and down before you sit. A partner standing upright cannot be thrown by a sacrifice."
+    },
+    {
+      "title": "Foot on the hip, not the knee",
+      "text": "Place your foot high on the hip or lower belly so the leg can push their centre over you."
+    },
+    {
+      "title": "Tuck your head to the side",
+      "text": "As you sit back, turn your head to one side so you roll on your shoulder, not the back of your head."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Sitting down without pulling them forward",
+      "fix": "Fix: break their posture first, then drop; otherwise they just step over you."
+    },
+    {
+      "mistake": "Foot too low on the knee",
+      "fix": "Fix: place the foot on the hip or belly. A foot on the knee slips off."
+    },
+    {
+      "mistake": "Round back and lose the grip",
+      "fix": "Fix: keep your chin tucked, your back rounded and the sleeve grip tight to your chest."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Step back and push their hip down",
+      "text": "As they sit, step back, strip the foot off your hip and drop your weight onto their chest."
+    },
+    {
+      "title": "Keep your posture up",
+      "text": "Do not let them pull you forward. Stand tall and strip the collar and sleeve grips."
+    },
+    {
+      "title": "Circle away from the foot",
+      "text": "Step around their foot so it slides off your hip before they roll back."
+    }
+  ],
+  "related": [
+    {
+      "name": "Uchi Mata",
+      "slug": "uchi-mata",
+      "note": "A standing throw that can set up the tomoe nage."
+    },
+    {
+      "name": "Seoi Nage",
+      "slug": "seoi-nage",
+      "note": "The forward shoulder throw when they stay upright."
+    },
+    {
+      "name": "Osoto Gari",
+      "slug": "osoto-gari",
+      "note": "The backward throw that pairs with sacrifice throws."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "bOCHpINOE68",
+      "title": "Three Tomoe Nages You Must Know",
+      "channel": "Shintaro Higashi",
+      "focus": "Three versions",
+      "note": "Shintaro Higashi teaches three tomoe nages you should know.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "KBDJ5tqHA7M",
+      "title": "Tomoe-Nage Tips | Riki Judo Dojo",
+      "channel": "Riki Judo Dojo",
+      "focus": "Tips",
+      "note": "Riki Judo Dojo covers tomoe-nage tips.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "17POlYeUXvg",
+      "title": "Tomoe Nage the fundamental judo throw.",
+      "channel": "FLUID JUDO JAPAN",
+      "focus": "Fundamentals",
+      "note": "Fluid Judo Japan shows the fundamental judo throw.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

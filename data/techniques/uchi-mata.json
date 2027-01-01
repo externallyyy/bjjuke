@@ -1,0 +1,144 @@
+{
+  "slug": "uchi-mata",
+  "title": "Uchi Mata",
+  "summary": "How to throw with uchi-mata: pulling the sleeve high, pivoting under your partner's centre and swinging your inner leg between theirs to throw them over your hip.",
+  "category": "takedown",
+  "categoryLabel": "Takedown",
+  "startingPosition": {
+    "slug": "standing",
+    "name": "Standing"
+  },
+  "gi": "gi",
+  "level": {
+    "belt": "blue",
+    "label": "Intermediate"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "safety": {
+    "attacks": "A big inner-thigh throw. The risks are a hard fall on the head or shoulder for {partner} and groin or knee strain for the thrower.",
+    "canInjure": [
+      "Neck, shoulder or collarbone from a hard fall",
+      "Groin or inner thigh strain",
+      "Knee if the support leg twists badly"
+    ],
+    "tap": "If your leg or neck is in a bad position during the throw, tap early; learn breakfalls first.",
+    "release": "After the throw, release your grips, check {partner} is breathing comfortably and avoid landing your full weight on them."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Grip sleeve and collar and break posture",
+      "text": "Control {partner}'s sleeve with one hand and the collar with the other, then pull the sleeve up and step into them."
+    },
+    {
+      "frame": null,
+      "title": "Pivot underneath their centre",
+      "text": "Step your sleeve-side foot deep between their legs and pivot your back toward them, keeping your head up and your chest against theirs."
+    },
+    {
+      "frame": null,
+      "title": "Swing your inner leg high between theirs",
+      "text": "Extend your free leg back and swing it up inside their thigh as high as their groin line, keeping the sole of your foot pointing away."
+    },
+    {
+      "frame": null,
+      "title": "Turn your hips and throw",
+      "text": "Drive your hips up and rotate toward the sleeve side, pulling the sleeve down while your inner leg sweeps upward. {partner} rolls over your hip to the mat."
+    },
+    {
+      "frame": null,
+      "title": "Follow to top and release",
+      "text": "Land on top, keep your balance and release the collar and sleeve."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Sleeve grip high and tight",
+      "text": "Pull their sleeve up toward your shoulder so their posture bends. A low grip does not break them down."
+    },
+    {
+      "title": "Head over your base foot",
+      "text": "Keep your head over the support leg so you stay balanced while pivoting."
+    },
+    {
+      "title": "Leg swings through, not up and back",
+      "text": "The inner leg sweeps diagonally through the middle of their legs, not straight up into them."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Attacking with your back too far away",
+      "fix": "Fix: step in close so your chest touches theirs before you swing the leg."
+    },
+    {
+      "mistake": "Reaping the knee instead of the inner thigh",
+      "fix": "Fix: aim the sweeping leg at the inside of the thigh, not the side of their knee."
+    },
+    {
+      "mistake": "No sleeve pull",
+      "fix": "Fix: pull the sleeve down hard as you turn; the arm controls their fall."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Step back and push their head down",
+      "text": "As they turn in, step back and push their head toward the mat to stop them getting under your centre."
+    },
+    {
+      "title": "Sprawl your weight onto their back",
+      "text": "Kick your free leg back and drop your hips so they cannot lift you."
+    },
+    {
+      "title": "Turn your knee in to block the inner leg",
+      "text": "Close your thigh to their sweeping leg and circle away from the throw."
+    }
+  ],
+  "related": [
+    {
+      "name": "Osoto Gari",
+      "slug": "osoto-gari",
+      "note": "The outer reap that sets up the inside reap."
+    },
+    {
+      "name": "Seoi Nage",
+      "slug": "seoi-nage",
+      "note": "The shoulder throw off the same grips."
+    },
+    {
+      "name": "Tomoe Nage",
+      "slug": "tomoe-nage",
+      "note": "A sacrifice throw when they step around your turn."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "uliAqzasG4g",
+      "title": "1-Step, 2-Step & 3-Step Uchimata",
+      "channel": "Shintaro Higashi",
+      "focus": "Footwork",
+      "note": "Shintaro Higashi shows one-, two- and three-step uchimata.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "N9lpgFLKqvE",
+      "title": "Uchi-mata - Basic principles",
+      "channel": "Efficient Judo",
+      "focus": "Basic principles",
+      "note": "Efficient Judo covers the basic principles of uchi-mata.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "XBYFsesDNm4",
+      "title": "How to do Uchi Mata",
+      "channel": "Sampson Judo",
+      "focus": "How to",
+      "note": "Sampson Judo teaches how to do uchi mata.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

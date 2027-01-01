@@ -1,0 +1,144 @@
+{
+  "slug": "smash-pass",
+  "title": "Smash Pass",
+  "summary": "How to pass half guard with the smash pass: crossfacing and flattening your partner, pinning their hips and driving your knee through to side control.",
+  "category": "pass",
+  "categoryLabel": "Guard pass",
+  "startingPosition": {
+    "slug": "half-guard",
+    "name": "Half guard"
+  },
+  "gi": "both",
+  "level": {
+    "belt": "purple",
+    "label": "Advanced"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "safety": {
+    "attacks": "A heavy pressure pass across {partner}'s face and hips. The risks are neck or shoulder pressure from the crossface and knee strain from being flattened.",
+    "canInjure": [
+      "Neck from the crossface",
+      "Shoulder or ribs from heavy pressure",
+      "Knee if the half guard leg is crushed"
+    ],
+    "tap": "If your neck is being crushed or your knee is trapped, tap early and reset.",
+    "release": "Once in side control, ease the crossface pressure and let {partner} turn back into half guard slowly."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Win the crossface",
+      "text": "From top half guard, slide your arm across {partner}'s face to turn their head away and keep their near shoulder pinned."
+    },
+    {
+      "frame": null,
+      "title": "Pin the hips and free your leg",
+      "text": "Spread your base wide and shove their hip with your free hand, pulling your trapped leg back until it is free."
+    },
+    {
+      "frame": null,
+      "title": "Drive your knee through",
+      "text": "Once the leg is free, drive your knee diagonally across their thigh into side control while keeping the crossface."
+    },
+    {
+      "frame": null,
+      "title": "Settle with heavy hips",
+      "text": "Put your hips heavy into side control, base wide and keep their shoulder pinned to the mat."
+    },
+    {
+      "frame": null,
+      "title": "Ease and release",
+      "text": "Ease the crossface and release once side control is stable. If {you} are being smashed, get onto your side and fight for the underhook."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Crossface first",
+      "text": "Nothing works until their head is turned away and their near shoulder is pinned."
+    },
+    {
+      "title": "Shove the hip, not the leg",
+      "text": "Pushing their hip back is what frees your trapped leg."
+    },
+    {
+      "title": "Wide base",
+      "text": "A wide base keeps you from getting rolled while your leg is trapped."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Leaning forward into the half guard",
+      "fix": "Fix: base wide and keep your head over your hips; leaning lets them roll you."
+    },
+    {
+      "mistake": "Trying to yank the leg free",
+      "fix": "Fix: shove the hip first, then slide your leg out."
+    },
+    {
+      "mistake": "Crossfacing with the shoulder instead of the forearm",
+      "fix": "Fix: use your forearm or biceps across the jaw/neck carefully, with control."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Get onto your side",
+      "text": "Do not stay flat. Turn onto your side and hide your head under their shoulder."
+    },
+    {
+      "title": "Fight for the underhook",
+      "text": "Win the underhook before they crossface, so you can come up on top."
+    },
+    {
+      "title": "Keep your knee bent and in front",
+      "text": "If they free their leg, keep your knee in front of their hip to stop the knee cut."
+    }
+  ],
+  "related": [
+    {
+      "name": "Stack Pass",
+      "slug": "stack-pass",
+      "note": "A pressure pass from closed guard."
+    },
+    {
+      "name": "Knee Cut Pass",
+      "slug": "knee-cut-pass",
+      "note": "The follow-up when the smash opens the guard."
+    },
+    {
+      "name": "Over-Under Pass",
+      "slug": "over-under-pass",
+      "note": "Another heavy pressure pass."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "KK7tfu5AIFA",
+      "title": "Smash Pass",
+      "channel": "Absolute MMA St Kilda - Melbourne",
+      "focus": "Full technique",
+      "note": "Absolute MMA shows the smash pass.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "Bt1KHeeptq0",
+      "title": "GSP Smash Pass - Coach Zahabi",
+      "channel": "Tristar Gym",
+      "focus": "Coach breakdown",
+      "note": "Coach Zahabi at Tristar teaches the GSP smash pass.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "d7LX5rb9AuU",
+      "title": "Smash Pass:  2 entries and 2 finishes (Lachlan Giles)",
+      "channel": "Absolute MMA St Kilda - Melbourne",
+      "focus": "Variations",
+      "note": "Lachlan Giles shows two entries and two finishes for the smash pass.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

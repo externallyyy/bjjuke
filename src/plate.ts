@@ -149,7 +149,9 @@ export function initPlate(root: HTMLElement): void {
     if (!clip) return;
     if (nextTitle) nextTitle.textContent = `${clip.name.charAt(0).toUpperCase()}${clip.name.slice(1)} → ${clip.to ?? "next position"}`;
     if (nextMeta) {
-      const mover = clip.mover === "top" ? "your partner (top)" : clip.mover === "bottom" ? "you (bottom)" : "the moving player";
+      const you = data?.you ?? 1;
+      const moverIsYou = (clip.mover === "top" && you === 0) || (clip.mover === "bottom" && you === 1);
+      const mover = clip.mover ? `${moverIsYou ? "you" : "your partner"} (${clip.mover})` : "the moving player";
       nextMeta.textContent = `GrappleMap line ${clip.line} · moved by ${mover} · ${clip.last + 1} keyframes`;
     }
   }

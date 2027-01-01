@@ -1,0 +1,144 @@
+{
+  "slug": "over-under-pass",
+  "title": "Over-Under Pass",
+  "summary": "How to pass guard with the over-under pass: pinning one leg over your shoulder and the other under your arm, locking your hands and walking your hips around to side control.",
+  "category": "pass",
+  "categoryLabel": "Guard pass",
+  "startingPosition": {
+    "slug": "seated-guard",
+    "name": "Seated guard"
+  },
+  "gi": "both",
+  "level": {
+    "belt": "blue",
+    "label": "Intermediate"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "safety": {
+    "attacks": "A pressure pass across {partner}'s legs and hips. The risks are knee or hip strain from being bent, and neck pressure from a tight crossface.",
+    "canInjure": [
+      "Knees or hips if the legs are split too hard",
+      "Neck if the crossface is driven with force",
+      "Ribs if your own weight stacks onto a partner suddenly"
+    ],
+    "tap": "If your knee or hip is cranked or your neck is trapped, tap early. Do not sit up through a tight over-under lock.",
+    "release": "Ease off the shoulder pressure once you settle in side control, then release your grip and let {partner} turn back to guard slowly."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Split the legs and thread your arms",
+      "text": "From your partner's open guard, put one of their legs over your shoulder and the other under your arm. Keep your head low and your chest close to their hips."
+    },
+    {
+      "frame": null,
+      "title": "Lock your hands and keep your head tight",
+      "text": "Clasp your hands in front of your chest or lock a figure-four. Pull their legs tight to your body and keep your forehead close to their chest."
+    },
+    {
+      "frame": null,
+      "title": "Drive your shoulder into their chest and walk your hips",
+      "text": "Drive forward slightly so their shoulders go to the mat, then walk your legs around toward the side of the overhook leg."
+    },
+    {
+      "frame": null,
+      "title": "Settle into side control",
+      "text": "Once your hips clear their legs, keep their shoulder pinned and slide your knee in to side control. Keep your base wide."
+    },
+    {
+      "frame": null,
+      "title": "Ease off and release",
+      "text": "Ease the shoulder pressure and release the leg lock once side control is secure. If {you} are being passed, keep your knees to your chest and hip escape."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Head glued to the chest",
+      "text": "Keep your forehead pressed to {partner}'s chest so they cannot push your head away or sit up."
+    },
+    {
+      "title": "Walk your legs, not your arms",
+      "text": "The pass comes from small steps of your feet and hips. Do not try to twist them over with arm strength."
+    },
+    {
+      "title": "Lock hands before you drive",
+      "text": "Clasp tight before you put weight down. A loose lock lets them pull their leg out and recover guard."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Lifting your head",
+      "fix": "Fix: keep your head low and tight to their chest throughout the pass."
+    },
+    {
+      "mistake": "Standing tall before locking hands",
+      "fix": "Fix: lock your hands and settle your weight first, then walk around."
+    },
+    {
+      "mistake": "Turning toward the underhook leg",
+      "fix": "Fix: circle toward the side of the leg that is over your shoulder; going the other way lets them turn out."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Keep your knees to your chest",
+      "text": "Do not let {partner} split your legs. Pull your knees to your chest and keep your hips moving."
+    },
+    {
+      "title": "Grip their sleeves and back away",
+      "text": "Control their sleeves and scoot back so they cannot lock their hands around your legs."
+    },
+    {
+      "title": "Turn in and come to your hip",
+      "text": "If they start to walk around, turn toward them onto your hip and replace guard before they settle."
+    }
+  ],
+  "related": [
+    {
+      "name": "Double Under Pass",
+      "slug": "double-under-pass",
+      "note": "The same pressure idea when both legs are under your arms."
+    },
+    {
+      "name": "Stack Pass",
+      "slug": "stack-pass",
+      "note": "Another way to fold your partner's hips and pass."
+    },
+    {
+      "name": "Knee Cut Pass",
+      "slug": "knee-cut-pass",
+      "note": "A faster pass when the partner's knee is exposed."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "4hAY12ghrGk",
+      "title": "How to Pass With Over Under by Bernardo Faria",
+      "channel": "BJJ Fanatics",
+      "focus": "Full technique",
+      "note": "Bernardo Faria teaches how to pass with the over-under on BJJ Fanatics.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "4pXoTA-RNtk",
+      "title": "The Over Under Pass in Jiu Jitsu | Learn Pressure Passing From Andris Brunovskis",
+      "channel": "JonThomasBJJ Plus",
+      "focus": "Pressure details",
+      "note": "Andris Brunovskis and Jon Thomas cover the over-under pass in Jiu Jitsu.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "rljiPRwM1Oc",
+      "title": "The Over-Under Pass in No Gi by Bernardo Faria",
+      "channel": "Stephan Kesting",
+      "focus": "No-gi version",
+      "note": "Stephan Kesting shows Bernardo Faria's over-under pass in no-gi.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

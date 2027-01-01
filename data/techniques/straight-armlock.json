@@ -1,0 +1,152 @@
+{
+  "slug": "straight-armlock",
+  "title": "Straight Armlock",
+  "summary": "The straight armbar explained: elbow placement, wrist control, knee pinch and hip extension, plus how to apply it slowly and release safely on the tap.",
+  "category": "submission",
+  "categoryLabel": "Submission",
+  "startingPosition": {
+    "slug": "side-control",
+    "name": "Side control"
+  },
+  "gi": "both",
+  "level": {
+    "belt": "white",
+    "label": "Fundamental"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "attack": {
+    "name": "Straight armlock",
+    "targets": [
+      "Elbow joint",
+      "Shoulder"
+    ],
+    "mechanism": "Joint lock: the elbow sits over your hip or thigh as a fulcrum while you control the wrist and lift your hips to hyperextend the arm"
+  },
+  "safety": {
+    "attacks": "The elbow joint. The lock comes from your hips pushing the elbow while your hands control the wrist, so the arm can hyperextend fast.",
+    "canInjure": [
+      "Elbow ligaments",
+      "Shoulder joint",
+      "Wrist if you control the hand instead of the wrist"
+    ],
+    "tap": "Tap early — with your free hand, your foot or your voice — once the arm is straight. There is often little warning before the elbow is injured.",
+    "release": "Release at once and lower {partner}'s arm slowly when they tap. Do not drop the arm or twist it while letting go."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Control the wrist",
+      "text": "From side control, grab {partner}'s wrist or forearm with both hands and pin it to your chest. Keep their elbow close to your body."
+    },
+    {
+      "frame": null,
+      "title": "Place the elbow on your hip line",
+      "text": "Shift your hips so the back of {partner}'s elbow sits right on your hip or upper thigh. This is the fulcrum for the lock."
+    },
+    {
+      "frame": null,
+      "title": "Step your legs over and pinch",
+      "text": "Swing your far leg over their head and squeeze both knees together around their shoulder. Their arm is now trapped between your thighs."
+    },
+    {
+      "frame": null,
+      "title": "Lift your hips and keep the thumb up",
+      "text": "Keep their thumb pointing up, lean back slightly and lift your hips toward the ceiling. Extend slowly; stop at any tap or sign of discomfort."
+    },
+    {
+      "frame": null,
+      "title": "Release on the tap",
+      "text": "When {partner} taps, lower their arm slowly and open your legs. If {you} are caught, tap early before they lift their hips."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Elbow on the hip, not the wrist",
+      "text": "The lock works on the elbow, so the elbow must sit on your hip or thigh. If the joint is floating, there is no leverage."
+    },
+    {
+      "title": "Keep the wrist close to your chest",
+      "text": "Pulling the wrist to your chest stops them from sitting up and keeps the arm straight as you extend your hips."
+    },
+    {
+      "title": "Extend, do not jerk",
+      "text": "Lift your hips smoothly and steadily. A sudden jerk can tear the elbow before your partner has time to tap."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Finishing with arm strength",
+      "fix": "Fix: use your hips and your body. If you are pulling with your arms, the elbow is probably not on your hip."
+    },
+    {
+      "mistake": "Letting the arm bend",
+      "fix": "Fix: keep the wrist tight to your chest and squeeze your knees. A bent arm is not a straight armlock."
+    },
+    {
+      "mistake": "Knees loose",
+      "fix": "Fix: pinch your knees around their shoulder before lifting. Loose legs let them sit up and escape."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Clasp your hands",
+      "text": "Clasp your hands and hold them tight to your chest as soon as {partner} traps the arm."
+    },
+    {
+      "title": "Turn toward them and sit up",
+      "text": "Keep your elbow tight to your ribs and turn into {partner} before they can get their legs over your head."
+    },
+    {
+      "title": "Hide your arm",
+      "text": "Keep your elbows close to your body at all times. Do not leave your arm extended or floating away from your ribs."
+    }
+  ],
+  "related": [
+    {
+      "name": "Armbar from Closed Guard",
+      "slug": "armbar-from-closed-guard",
+      "note": "The classic armbar from guard with real 3D motion data."
+    },
+    {
+      "name": "Armbar from Side Control",
+      "slug": "armbar-from-side-control",
+      "note": "How to get into the position from side control."
+    },
+    {
+      "name": "Americana",
+      "slug": "americana",
+      "note": "A shoulder lock that attacks a bent arm."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "iPnQx-6RYpU",
+      "title": "Straight Armlock From Side Control: I Get Everyone With This!",
+      "channel": "Roger Gracie TV",
+      "focus": "Full technique",
+      "note": "Roger Gracie teaches his straight armlock from side control.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "O9oAE0MuJtI",
+      "title": "Straight Armbar -  From Side Control Position",
+      "channel": "Alliance Jiu Jitsu | Knoxville TN",
+      "focus": "Fundamentals",
+      "note": "Alliance Jiu Jitsu Knoxville shows the straight armbar from side control.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "aVsvvjq0DsU",
+      "title": "Every Way Possible Finishing The Straight Armbar From Side Control 🦾",
+      "channel": "Avant-Garde BJJ",
+      "focus": "Finishing details",
+      "note": "Avant-Garde BJJ covers every way to finish the straight armbar from side control.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

@@ -4,14 +4,23 @@
   "summary": "How to set up and finish the hip bump sweep from closed guard: numbered steps, key details, common mistakes, defences and safety notes.",
   "category": "sweep",
   "categoryLabel": "Sweep",
-  "startingPosition": { "slug": "closed-guard", "name": "Closed guard" },
+  "startingPosition": {
+    "slug": "closed-guard",
+    "name": "Closed guard"
+  },
   "gi": "both",
-  "level": { "belt": "white", "label": "Fundamental" },
+  "level": {
+    "belt": "white",
+    "label": "Fundamental"
+  },
   "reviewed": false,
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "safety": {
     "attacks": "Nothing is locked; the sweep bumps your partner off balance and lands you in mount. The risks are a knee in the face or being rolled back hard if your partner keeps their post.",
-    "canInjure": ["Head or face from a bump or knee", "Wrists if you post awkwardly"],
+    "canInjure": [
+      "Head or face from a bump or knee",
+      "Wrists if you post awkwardly"
+    ],
     "tap": "If the roll goes wrong and you land on a trapped arm or leg, tap early and reset. There is nothing to win in a scramble.",
     "release": "Settle into mount with controlled weight, keep your knees off their face and check your partner before you reset."
   },
@@ -22,17 +31,17 @@
       "text": "{you} sit up in closed guard and base one hand on the mat behind your hip. Be ready to post on the side you are sweeping toward."
     },
     {
-      "frame": null,
+      "frame": 0,
       "title": "Grip the sleeve and collar (or back of head)",
       "text": "Grab {partner}'s sleeve on the same side as the sweeping arm and take a collar grip with your other hand. Pull their posture slightly toward the side you are going to sweep."
     },
     {
-      "frame": null,
+      "frame": 2,
       "title": "Bump the hip and throw the knee across",
       "text": "Open your guard and swing your hips up and forward into their stomach, throwing the leg on the sweep side over their shoulder. Their arm is trapped between your leg and their head so they cannot post on that side."
     },
     {
-      "frame": null,
+      "frame": 3,
       "title": "Roll over the top",
       "text": "Keep pulling their sleeve down toward your hip and drive your shoulder and hips across to their far side. Follow them over with your chest on top until you land in mount."
     },
@@ -85,9 +94,21 @@
     }
   ],
   "related": [
-    { "name": "Scissor Sweep", "slug": "scissor-sweep", "note": "The two sweeps work together: they sit tall to stop the bump, which sets up the scissor." },
-    { "name": "Kimura", "slug": "kimura", "note": "If they post a hand to stop the sweep, the wrist is exposed for a kimura." },
-    { "name": "Guillotine Choke", "slug": "guillotine-choke", "note": "When they lean back to resist the bump, their head comes into guillotine range." }
+    {
+      "name": "Scissor Sweep",
+      "slug": "scissor-sweep",
+      "note": "The two sweeps work together: they sit tall to stop the bump, which sets up the scissor."
+    },
+    {
+      "name": "Kimura",
+      "slug": "kimura",
+      "note": "If they post a hand to stop the sweep, the wrist is exposed for a kimura."
+    },
+    {
+      "name": "Guillotine Choke",
+      "slug": "guillotine-choke",
+      "note": "When they lean back to resist the bump, their head comes into guillotine range."
+    }
   ],
   "videos": [
     {
@@ -116,7 +137,7 @@
     }
   ],
   "credits": {
-    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
-    "viewer": "No 3D viewer on this sheet yet — text and video only"
+    "motion": "GrappleMap (public domain, https://github.com/Eelis/GrappleMap) — transition “hip bump”, line 5708",
+    "viewer": "bjj3d (MIT OR Apache-2.0, https://github.com/matheusmota-dev-br/bjj3d) — vendored and restyled"
   }
 }

@@ -1,0 +1,153 @@
+{
+  "slug": "wrist-lock",
+  "title": "Wrist Lock",
+  "summary": "How to apply a basic wrist lock from closed guard: the grip on the hand, controlling the elbow and turning the wrist slowly, with strong safety warnings and mistakes.",
+  "category": "submission",
+  "categoryLabel": "Submission",
+  "startingPosition": {
+    "slug": "closed-guard",
+    "name": "Closed guard"
+  },
+  "gi": "both",
+  "level": {
+    "belt": "blue",
+    "label": "Intermediate"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "attack": {
+    "name": "Wrist lock",
+    "targets": [
+      "Wrist joint",
+      "Hand"
+    ],
+    "mechanism": "Joint lock: you isolate {partner}'s hand, pin their elbow and bend their wrist toward the thumb or pinky side to beyond its normal range"
+  },
+  "safety": {
+    "attacks": "The small joints of the wrist and hand. Wrist locks go on very quickly and can injure ligaments, bones or nerves before your partner realises.",
+    "canInjure": [
+      "Wrist ligaments",
+      "Carpal bones",
+      "Nerves in the hand",
+      "Elbow if the forearm is twisted"
+    ],
+    "tap": "Tap early — with your voice or your other hand — as soon as your wrist is isolated and starts to turn. Do not wait for pain.",
+    "release": "Release at once when {partner} taps. Let go of the hand and let them move their wrist gently. Do not shake or pull it."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Break posture and control the hand",
+      "text": "From closed guard, pull {partner} forward so their hand comes to your chest. Take a firm grip on the back of their hand with your thumb on one side and fingers on the other."
+    },
+    {
+      "frame": null,
+      "title": "Pin the elbow",
+      "text": "Use your other hand to hold their wrist or forearm and pin their elbow against your body. Their arm should be bent with the elbow down."
+    },
+    {
+      "frame": null,
+      "title": "Find the direction of least resistance",
+      "text": "Turn the hand slowly toward the thumb side (or the pinky side depending on the grip). Stop at the first resistance; the lock only needs a small turn."
+    },
+    {
+      "frame": null,
+      "title": "Use your body to finish",
+      "text": "Keep your elbow tight and turn your torso or forearm, not just your fingers. The wrist stays trapped between your two hands."
+    },
+    {
+      "frame": null,
+      "title": "Release on the tap",
+      "text": "When {partner} taps, open your hands and let their arm go. If {you} are caught, tap early — wrist locks can hurt for weeks."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Grip the hand, not the fingers",
+      "text": "Control the back of the hand and the wrist. Grabbing fingers lets them slip out and can break a finger instead."
+    },
+    {
+      "title": "Pin the elbow",
+      "text": "The lock works only when the elbow is pinned. Without elbow control, {partner} simply follows their hand and relieves the pressure."
+    },
+    {
+      "title": "Slow and small",
+      "text": "Wrist locks need very little movement. Turn the hand slowly and keep it to a small range so your partner has time to tap."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Cranking the wrist",
+      "fix": "Fix: apply it slowly with a small turn. If you have to force it, the grip is wrong."
+    },
+    {
+      "mistake": "Ignoring the elbow",
+      "fix": "Fix: pin their elbow before turning the wrist. A floating elbow lets them roll with the pressure."
+    },
+    {
+      "mistake": "Chasing the wrist lock",
+      "fix": "Fix: treat it as a bonus when the grip is clean. Do not give up position or safety to chase it."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Keep your elbows tight and hands closed",
+      "text": "Do not leave your hand dangling near {partner}'s chest. Keep your elbows tight and your hands in fists."
+    },
+    {
+      "title": "Pull your elbow back",
+      "text": "As soon as they grip your hand, pull your elbow back toward your hip to unpin it and straighten your arm."
+    },
+    {
+      "title": "Tap early",
+      "text": "If the wrist is isolated, tap as soon as it starts to turn rather than trying to fight out of it."
+    }
+  ],
+  "related": [
+    {
+      "name": "Kimura",
+      "slug": "kimura",
+      "note": "A shoulder lock that often chains with wrist locks."
+    },
+    {
+      "name": "Americana",
+      "slug": "americana",
+      "note": "A shoulder lock from the same hand-control grips."
+    },
+    {
+      "name": "Straight Armlock",
+      "slug": "straight-armlock",
+      "note": "Another joint lock that comes from controlling the wrist."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "jyJX58s0I4c",
+      "title": "37 Different Wrist Locks From Every Position by Pete The Greek",
+      "channel": "Bernardo Faria BJJ Fanatics",
+      "focus": "Full technique",
+      "note": "Pete the Greek shows 37 different wrist locks from every position on BJJ Fanatics.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "1jjOJqGnFes",
+      "title": "Five Efficient Wrist Locks From BJJ Closed Guard by Márcio \"Macarrão\" Stambowsky",
+      "channel": "Bernardo Faria BJJ Fanatics",
+      "focus": "From closed guard",
+      "note": "Macarrao Stambowsky covers five wrist locks from closed guard.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "I0MN4sIiXME",
+      "title": "Five Wristlocks that Really Work in BJJ",
+      "channel": "Stephan Kesting",
+      "focus": "Five variations",
+      "note": "Stephan Kesting shares five wrist locks that really work in BJJ.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

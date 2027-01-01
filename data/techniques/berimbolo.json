@@ -1,0 +1,144 @@
+{
+  "slug": "berimbolo",
+  "title": "Berimbolo",
+  "summary": "How to execute the berimbolo from De La Riva guard: controlling the far leg and sleeve, inverting underneath to take the back and coming up behind your partner.",
+  "category": "sweep",
+  "categoryLabel": "Sweep",
+  "startingPosition": {
+    "slug": "de-la-riva-guard",
+    "name": "De La Riva guard"
+  },
+  "gi": "both",
+  "level": {
+    "belt": "purple",
+    "label": "Advanced"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "safety": {
+    "attacks": "Nothing is locked. The risks are neck and shoulder strain from rolling over your head, and knees or ankles getting twisted while you invert.",
+    "canInjure": [
+      "Neck from rolling over the head instead of the shoulder",
+      "Shoulders from a hard inversion",
+      "Knees or ankles if the legs are twisted in the roll"
+    ],
+    "tap": "Tap early if your neck or knee gets twisted during the inversion, and reset rather than fighting to finish the roll.",
+    "release": "Once you have the back, release your grips and hooks slowly when {partner} taps or asks to reset. Keep their neck supported as you come off."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Set the De La Riva guard",
+      "text": "Hook your outer leg around {partner}'s far thigh, control their far ankle or trouser cuff with one hand and grip their near sleeve with the other."
+    },
+    {
+      "frame": null,
+      "title": "Load their weight onto your leg",
+      "text": "Pull your partner forward and onto the hook leg while keeping your shoulder off the mat. Their weight should rest on your De La Riva hook."
+    },
+    {
+      "frame": null,
+      "title": "Invert and roll over your shoulder",
+      "text": "Tuck your head and roll toward your shoulder underneath {partner}, pushing their far leg over your body. Keep your hips close to theirs so there is no space."
+    },
+    {
+      "frame": null,
+      "title": "Take the back as they roll",
+      "text": "Follow the roll and pull their far leg across until you come up behind them. Insert your hooks and secure the seatbelt."
+    },
+    {
+      "frame": null,
+      "title": "Settle and release",
+      "text": "Stabilise the back take with hooks and grips before releasing any slack. If {you} are inverted on, keep your hips low and back away to free your leg."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Roll over the shoulder, not the head",
+      "text": "Tuck your chin to your chest and roll over the top of your shoulder. Rolling on your head puts the neck at risk."
+    },
+    {
+      "title": "Keep the far leg controlled",
+      "text": "The far ankle or trouser grip stops {partner} from stepping away. Pull it across your body as you invert."
+    },
+    {
+      "title": "Hips tight, no space",
+      "text": "Keep your hips glued to {partner}'s hip through the roll. Space lets them sit down and block the back take."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Inverting late with space",
+      "fix": "Fix: start the roll only after you have loaded them onto your hook leg, and keep your hips tight."
+    },
+    {
+      "mistake": "Letting the De La Riva hook go early",
+      "fix": "Fix: keep the hook in place until the roll has taken you behind them."
+    },
+    {
+      "mistake": "Stopping halfway through the roll",
+      "fix": "Fix: commit to coming up behind them. Pausing on your shoulders lets them settle their weight on you."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Keep your weight back and strip the hook",
+      "text": "Do not lean forward onto {partner}'s De La Riva hook. Sit your weight back and use your hand to strip the hook off your thigh."
+    },
+    {
+      "title": "Step your far leg back",
+      "text": "As they invert, pull your far leg back and away so they cannot roll underneath it."
+    },
+    {
+      "title": "Sit down and crossface",
+      "text": "Drop your hip to the mat and crossface them before they can come up behind you."
+    }
+  ],
+  "related": [
+    {
+      "name": "Pendulum Sweep",
+      "slug": "pendulum-sweep",
+      "note": "A finishing sweep from closed guard that uses a similar hip angle."
+    },
+    {
+      "name": "Butterfly Sweep",
+      "slug": "butterfly-sweep",
+      "note": "A seated-guard sweep that also attacks the legs."
+    },
+    {
+      "name": "Hip Bump Sweep",
+      "slug": "hip-bump-sweep",
+      "note": "A sweep that uses the same hip movement out of guard."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "GpnoNw4j1m0",
+      "title": "Levi Jones-Leary Teaches His Favorite Berimbolo Sequence",
+      "channel": "FloGrappling",
+      "focus": "Full technique",
+      "note": "Levi Jones-Leary teaches his favourite berimbolo sequence for FloGrappling.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "PAf2iCezKzY",
+      "title": "Step by Step Guide to Learn The Berimbolo",
+      "channel": "JonThomasBJJ",
+      "focus": "Step by step",
+      "note": "Jon Thomas gives a step-by-step guide to learning the berimbolo.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "mv849Ez1W90",
+      "title": "How to Set up the Berimbolo from De La Riva",
+      "channel": "JonThomasBJJ Plus",
+      "focus": "Setup",
+      "note": "Jon Thomas shows how to set up the berimbolo from De La Riva guard.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

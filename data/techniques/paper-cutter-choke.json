@@ -1,0 +1,153 @@
+{
+  "slug": "paper-cutter-choke",
+  "title": "Paper Cutter Choke",
+  "summary": "How to set up and finish the paper cutter choke from side control: the two close collar grips, shoulder pressure and the squeeze that cuts across the neck, with safety notes.",
+  "category": "submission",
+  "categoryLabel": "Submission",
+  "startingPosition": {
+    "slug": "side-control",
+    "name": "Side control"
+  },
+  "gi": "gi",
+  "level": {
+    "belt": "blue",
+    "label": "Intermediate"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "attack": {
+    "name": "Paper cutter choke",
+    "targets": [
+      "Carotid arteries",
+      "Neck"
+    ],
+    "mechanism": "Blood choke: both hands grip the gi close together on one side of the neck while your shoulder and forearm cut across the other side, squeezing the collar into the neck"
+  },
+  "safety": {
+    "attacks": "The sides of the neck through the collar, tightened by shoulder pressure and your elbow. It is a blood choke that can arrive quickly once the grips are set.",
+    "canInjure": [
+      "Carotid arteries",
+      "Neck muscles",
+      "Fingers if they are trapped in the collar as you squeeze",
+      "Neck if the squeeze turns into a crank"
+    ],
+    "tap": "Tap early once both grips are set and your partner's shoulder drops. Do not wait to see if you can escape.",
+    "release": "Release at once when {partner} taps. Open both hands, lift your shoulder and let them turn to their side to breathe."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Take the first collar grip from side control",
+      "text": "From side control, slide your near hand palm-up deep behind {partner}'s neck. Keep your chest heavy on their upper body."
+    },
+    {
+      "frame": null,
+      "title": "Thread the second hand under the far arm",
+      "text": "Slide your other hand under their far arm and grip the same side of the collar, close to your first hand. Your hands sit together like a paper cutter."
+    },
+    {
+      "frame": null,
+      "title": "Keep shoulder pressure and block the hips",
+      "text": "Keep your shoulder on {partner}'s jaw or upper chest and use your legs to block their hip escape. Do not let them turn into you."
+    },
+    {
+      "frame": null,
+      "title": "Squeeze the elbows toward your ribs",
+      "text": "Drop your shoulder and pull both elbows toward your ribs while keeping the grips tight. The collar cuts across the neck from both sides."
+    },
+    {
+      "frame": null,
+      "title": "Release on the tap",
+      "text": "When {partner} taps, open your hands and lift your shoulder at once. If {you} are caught, tap early and keep your hands near your neck."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Hands close together",
+      "text": "Both grips should be next to each other on the same side of the collar. If your hands drift apart, the choke cuts nothing."
+    },
+    {
+      "title": "Use the shoulder, not just the arms",
+      "text": "The paper cutter is a squeeze between your shoulder and your hands. Drop your weight and pull your elbows in."
+    },
+    {
+      "title": "Block the hips first",
+      "text": "If {partner} can hip escape or turn into you, the grips loosen. Keep your legs wide and their hips pinned before squeezing."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Grips too far apart",
+      "fix": "Fix: slide the second hand in next to the first before squeezing. Think of a paper cutter blade, not a wide collar hold."
+    },
+    {
+      "mistake": "Squeezing before controlling the hips",
+      "fix": "Fix: sprawl or block the hip first, then pull the elbows in. Otherwise they escape while you squeeze."
+    },
+    {
+      "mistake": "Lifting your shoulder to adjust",
+      "fix": "Fix: keep your shoulder heavy and adjust your hands underneath you. Lifting gives them room to turn."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Keep your hands in front of your collar",
+      "text": "Do not let {partner} slide a hand behind your neck. Keep your hands near your collar and elbows tight."
+    },
+    {
+      "title": "Turn into them before both grips land",
+      "text": "As soon as you feel the first grip, turn toward {partner} and recover guard. The second grip is much harder to stop once you are flat."
+    },
+    {
+      "title": "Fight the second hand, not the first",
+      "text": "Use both hands to strip or pin the hand threading under your arm. Stopping the second grip breaks the choke."
+    }
+  ],
+  "related": [
+    {
+      "name": "Baseball Bat Choke",
+      "slug": "baseball-bat-choke",
+      "note": "A closely related two-lapel choke finished by circling to north-south."
+    },
+    {
+      "name": "Cross Collar Choke",
+      "slug": "cross-collar-choke",
+      "note": "The classic collar choke from mount."
+    },
+    {
+      "name": "Ezekiel Choke",
+      "slug": "ezekiel-choke",
+      "note": "Another gi choke that works from side control."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "T46fOa6N4eE",
+      "title": "Paper Cutter Choke by Jeff Glover",
+      "channel": "BJJ Fanatics",
+      "focus": "Full technique",
+      "note": "Jeff Glover teaches his paper cutter choke on BJJ Fanatics.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "gwqRwPsnNnQ",
+      "title": "Paper Cutter Choke + Counter Attack",
+      "channel": "Gracie Barra HQ - California",
+      "focus": "Counter and finish",
+      "note": "Gracie Barra HQ shows the paper cutter choke and a counter attack.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "sjrtjiA8hsc",
+      "title": "How to Make the Paper Cutter Choke Work",
+      "channel": "SBG PDX & Vancouver BJJ and MMA Videos",
+      "focus": "Troubleshooting",
+      "note": "SBG PDX explains how to make the paper cutter choke work.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

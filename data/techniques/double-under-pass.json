@@ -1,0 +1,144 @@
+{
+  "slug": "double-under-pass",
+  "title": "Double Under Pass",
+  "summary": "How to pass closed guard with the double-under pass: getting both arms under your partner's legs, locking your hands and stacking them while you walk around to side control.",
+  "category": "pass",
+  "categoryLabel": "Guard pass",
+  "startingPosition": {
+    "slug": "closed-guard",
+    "name": "Closed guard"
+  },
+  "gi": "both",
+  "level": {
+    "belt": "blue",
+    "label": "Intermediate"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "safety": {
+    "attacks": "A stack pass that folds {partner}'s hips over their head and puts pressure on the neck and spine. Use control, not speed.",
+    "canInjure": [
+      "Neck and spine from being stacked",
+      "Shoulders if the arms are trapped overhead",
+      "Ribs from sudden pressure"
+    ],
+    "tap": "If you feel your neck or spine compressed, tap early and say so. Do not try to sit up through a tight stack.",
+    "release": "When {partner} taps or you reach side control, lower their hips slowly to the mat before releasing your hands."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Open the guard and get both arms inside",
+      "text": "Stand or kneel tall, open {partner}'s closed guard and swim both arms under their thighs so your hands meet behind their hips."
+    },
+    {
+      "frame": null,
+      "title": "Lock your hands and lift the hips",
+      "text": "Clasp your hands behind their lower back and press your shoulders into their legs. Lift their hips off the mat and push their knees toward their face."
+    },
+    {
+      "frame": null,
+      "title": "Stack and walk your feet around",
+      "text": "Keep their hips folded over their shoulders and take small steps toward the side, bringing your hips past their legs."
+    },
+    {
+      "frame": null,
+      "title": "Settle in side control",
+      "text": "Once past the legs, keep their shoulder pinned and slide your knee into side control. Keep your base wide."
+    },
+    {
+      "frame": null,
+      "title": "Lower and release",
+      "text": "Lower {partner}'s hips slowly back to the mat and open your hands. If {you} are being stacked, tuck your chin and hold your own shins to stop the fold."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Lock hands before lifting",
+      "text": "Clasp your hands tight behind their hips before you lift. Loose hands let them slide their legs free."
+    },
+    {
+      "title": "Push the knees to the face",
+      "text": "Aim their knees toward their own eyes. That folds the hips and keeps them from sitting up."
+    },
+    {
+      "title": "Walk your hips, not your shoulders",
+      "text": "Small steps with your feet bring your hips past their legs; leaning with your arms alone will not pass."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Lifting without locking your hands",
+      "fix": "Fix: clasp tight before you stand or stack."
+    },
+    {
+      "mistake": "Dropping your head and letting them sit up",
+      "fix": "Fix: keep your head low and your shoulders pressing into their thighs."
+    },
+    {
+      "mistake": "Moving too fast into the stack",
+      "fix": "Fix: apply the stack gradually and watch for a tap. Speed is what causes neck injuries."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Keep your hips high and legs wide",
+      "text": "Do not let {partner} bring both arms inside. Keep your knees wide and your hips off the mat."
+    },
+    {
+      "title": "Grip their sleeves and push your hips back",
+      "text": "Control their sleeves and hip-escape away so they cannot lock their hands behind your back."
+    },
+    {
+      "title": "Curl your spine and look up",
+      "text": "If you are being lifted, tuck your chin and curl toward your knees to stop the stack."
+    }
+  ],
+  "related": [
+    {
+      "name": "Over-Under Pass",
+      "slug": "over-under-pass",
+      "note": "The same pressure pass with one leg over your shoulder."
+    },
+    {
+      "name": "Stack Pass",
+      "slug": "stack-pass",
+      "note": "A related pass that folds the hips with different grips."
+    },
+    {
+      "name": "Knee Cut Pass",
+      "slug": "knee-cut-pass",
+      "note": "A faster alternative when the legs are open."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "BuDGLXL8sGs",
+      "title": "BJJ Training - Double Under Pass to Crucifix by Marcelo Garcia",
+      "channel": "BJJ Fanatics",
+      "focus": "Full technique",
+      "note": "Marcelo Garcia teaches the double under pass on BJJ Fanatics.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "_XX0Rw-an-U",
+      "title": "Dima Murovani's UNSTOPPABLE Double Under Pass by Dima Murovanni",
+      "channel": "BJJ Fanatics",
+      "focus": "Finish detail",
+      "note": "Dima Murovani breaks down his double under pass on BJJ Fanatics.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "r5NG8rTywek",
+      "title": "Fixing Your “Double Under” Guard Pass: Avoid These Mistakes (No Gi BJJ/Jiu-Jitsu/Judo)",
+      "channel": "Brian Glick",
+      "focus": "Common mistakes",
+      "note": "Brian Glick fixes common double-under pass mistakes.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

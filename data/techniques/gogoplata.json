@@ -1,0 +1,153 @@
+{
+  "slug": "gogoplata",
+  "title": "Gogoplata",
+  "summary": "How to set up and finish the gogoplata from guard: getting the shin across the throat, locking the foot and pressing the head down, with clear safety warnings and mistakes.",
+  "category": "submission",
+  "categoryLabel": "Submission",
+  "startingPosition": {
+    "slug": "closed-guard",
+    "name": "Closed guard"
+  },
+  "gi": "nogi",
+  "level": {
+    "belt": "purple",
+    "label": "Advanced"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "attack": {
+    "name": "Gogoplata",
+    "targets": [
+      "Trachea",
+      "Neck"
+    ],
+    "mechanism": "Air and blood choke: your shin presses across the front and side of the neck while your hand/other leg pulls the head down, trapping it against your shin"
+  },
+  "safety": {
+    "attacks": "The throat and one side of the neck. Your shin presses into the windpipe and the side of the neck, so this is a painful, high-risk choke for the throat.",
+    "canInjure": [
+      "Trachea (windpipe)",
+      "Neck muscles and ligaments",
+      "Knee or hip of the leg locking the shin",
+      "Jaw if the shin slips up"
+    ],
+    "tap": "Tap early and clearly, with a hand or your voice, as soon as the shin crosses your throat. Do not wait for it to go tight.",
+    "release": "Release at once when {partner} taps. Take your shin off the throat, lower your leg and let them sit up and breathe. Check their throat feels normal before continuing."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Break posture and control the head",
+      "text": "From guard, grip behind {partner}'s head or use an overhook to pull their posture down. Their head must stay low and close to your chest."
+    },
+    {
+      "frame": null,
+      "title": "Bring your shin across the throat",
+      "text": "Open your guard and bring one shin up across the front of {partner}'s throat. Keep their head trapped with your hand or other leg so they cannot pull back."
+    },
+    {
+      "frame": null,
+      "title": "Lock the foot behind the other knee",
+      "text": "Grab your own foot with your hand or tuck it behind the back of your other knee to lock the shin in place across the throat."
+    },
+    {
+      "frame": null,
+      "title": "Press the head down and pull the shin in",
+      "text": "Use your free hand and the other leg to press {partner}'s head down into your shin. Pull your heel toward your buttock to tighten the shin on the neck."
+    },
+    {
+      "frame": null,
+      "title": "Release on the tap",
+      "text": "When {partner} taps, release the shin from the throat immediately and lower your legs. If {you} are caught, tap early — the throat is vulnerable."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Head control first",
+      "text": "The gogoplata fails if {partner} can posture up. Keep their head pulled down with an overhook or hand before you bring the shin across."
+    },
+    {
+      "title": "Shin across the side of the neck",
+      "text": "The shin should sit across the side and front of the neck, not just under the chin. Adjust before you pull tight."
+    },
+    {
+      "title": "Use the hamstring, not the ankle",
+      "text": "The finish comes from pulling your heel toward your buttock with your hamstring and pressing the head down. Do not crank your foot."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Losing head control",
+      "fix": "Fix: keep an overhook or hand behind the head while you bring the shin up. If they posture, reset the head control before trying again."
+    },
+    {
+      "mistake": "Pushing the shin into the chin",
+      "fix": "Fix: adjust the shin lower onto the side of the neck before squeezing. Under the chin only hurts the jaw and does not choke."
+    },
+    {
+      "mistake": "Trying to finish with the arms",
+      "fix": "Fix: use your hamstring and your other leg to press the head. Pulling with your arms alone rarely finishes and burns your grip."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Posture up early",
+      "text": "Keep your head up and your hands on {partner}'s hips or chest. Do not let them pull your head down or bring a shin up."
+    },
+    {
+      "title": "Keep your chin tucked and shoulder inside",
+      "text": "Tuck your chin and keep your shoulder tight to prevent the shin sliding across the throat. Turn your head away from the shin."
+    },
+    {
+      "title": "Stand up to clear the leg",
+      "text": "If the shin is not locked yet, stand up, straighten your back and clear your head before they can lock the foot."
+    }
+  ],
+  "related": [
+    {
+      "name": "Triangle Choke",
+      "slug": "triangle-choke",
+      "note": "The classic guard choke using the legs."
+    },
+    {
+      "name": "Omoplata",
+      "slug": "omoplata",
+      "note": "The shoulder lock that uses the same shin-across-the-back position."
+    },
+    {
+      "name": "Peruvian Necktie",
+      "slug": "peruvian-necktie",
+      "note": "Another neck attack with a shin/leg across the neck."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "PsYSobSqBgI",
+      "title": "Gogoplata CHOKE | Setups and 4 WAYS to finish",
+      "channel": "Energia Martial Arts",
+      "focus": "Setups and finishes",
+      "note": "Energia Martial Arts shows the gogoplata setups and four ways to finish.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "wn39-wrfsbs",
+      "title": "Gogoplata From Rubber Guard by Eddie Bravo's Black Belt Brandon Mccaghren",
+      "channel": "Bernardo Faria BJJ Fanatics",
+      "focus": "From rubber guard",
+      "note": "Brandon Mccaghren teaches the gogoplata from rubber guard on BJJ Fanatics.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "64JLURgRd_0",
+      "title": "Gogoplata from mount - mechanics and finishes.",
+      "channel": "Elements Grappling Academy",
+      "focus": "From mount",
+      "note": "Elements Grappling Academy covers gogoplata mechanics and finishes from mount.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

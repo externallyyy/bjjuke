@@ -1,0 +1,153 @@
+{
+  "slug": "toe-hold",
+  "title": "Toe Hold",
+  "summary": "How to finish the toe hold: gripping the toes, controlling the heel and leg, and rotating the foot slowly, with safety notes and common mistakes.",
+  "category": "submission",
+  "categoryLabel": "Submission",
+  "startingPosition": {
+    "slug": "fifty-fifty-guard",
+    "name": "Fifty-fifty guard"
+  },
+  "gi": "both",
+  "level": {
+    "belt": "blue",
+    "label": "Intermediate"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "attack": {
+    "name": "Toe hold",
+    "targets": [
+      "Ankle",
+      "Toes and foot",
+      "Knee ligaments"
+    ],
+    "mechanism": "Rotational joint lock: you grip and twist the forefoot like a steering wheel while the heel is controlled, torqueing the ankle and knee"
+  },
+  "safety": {
+    "attacks": "The ankle, the toes and the knee. Twisting the foot can injure the ankle ligaments and pass torque up to the knee, especially if the leg is trapped.",
+    "canInjure": [
+      "Ankle ligaments",
+      "Toe ligaments and bones",
+      "Knee ligaments if the leg is pinned"
+    ],
+    "tap": "Tap early as soon as your foot is gripped and starts to turn. The toe hold can go from pressure to injury very quickly.",
+    "release": "Release at once when {partner} taps. Let go of the foot and let them move their ankle gently. Do not twist it back."
+  },
+  "steps": [
+    {
+      "frame": 0,
+      "title": "Isolate the foot",
+      "text": "From a leg entanglement, trap {partner}'s foot so their knee is bent and their leg is pinned between your legs or under your body."
+    },
+    {
+      "frame": null,
+      "title": "Grip the toes",
+      "text": "Cup the ball of their foot and grip their toes tightly with your four fingers over the top and your thumb on the outside. Pull their toes into your palm, not just your fingers."
+    },
+    {
+      "frame": null,
+      "title": "Control the heel and leg",
+      "text": "Wrap your other arm around their heel or ankle, or pin their leg with your thighs, so they cannot pull the foot free."
+    },
+    {
+      "frame": 4,
+      "title": "Rotate the foot like a steering wheel",
+      "text": "Turn their forefoot slowly by rotating your wrist and elbow while using your body to add force. The twist goes through the ankle and knee."
+    },
+    {
+      "frame": null,
+      "title": "Release on the tap",
+      "text": "When {partner} taps, stop turning and let go immediately. If {you} are caught, tap early — the foot is small and gets hurt fast."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Grip the toes, not the arch",
+      "text": "Your fingers wrap over the toes with their foot pulled into your palm. You need control of the forefoot to twist the ankle."
+    },
+    {
+      "title": "Pin the leg first",
+      "text": "The toe hold is much stronger when the knee is trapped. Use your legs or your other arm to pin their leg."
+    },
+    {
+      "title": "Turn slowly",
+      "text": "A toe hold needs only a small rotation. Apply it slowly so your partner has time to tap before the ankle is hurt."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Only turning with the fingers",
+      "fix": "Fix: use your wrist and forearm to rotate the foot. A hand-only twist is weak and slows the tap."
+    },
+    {
+      "mistake": "No control of the leg",
+      "fix": "Fix: pin the leg with your thighs or trap the heel before turning. Free legs can roll out."
+    },
+    {
+      "mistake": "Ripping the twist",
+      "fix": "Fix: apply slowly and steadily. Toe holds are a high-injury-rate submission when applied fast."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Hide your foot",
+      "text": "Keep your foot hidden between your legs or under your body and do not let them isolate it."
+    },
+    {
+      "title": "Straighten your leg",
+      "text": "As soon as they grip your foot, straighten your leg and pull your knee back so they cannot pin the leg."
+    },
+    {
+      "title": "Tap early",
+      "text": "If the grip is set and they start to turn, tap before the ankle is compromised."
+    }
+  ],
+  "related": [
+    {
+      "name": "Straight Ankle Lock",
+      "slug": "straight-ankle-lock",
+      "note": "The straight foot lock from the same control."
+    },
+    {
+      "name": "Kneebar",
+      "slug": "kneebar",
+      "note": "Another leg lock that attacks the knee."
+    },
+    {
+      "name": "Inside Heel Hook",
+      "slug": "inside-heel-hook",
+      "note": "A rotational lock from the same leg entanglements."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "I0l6lFwxrO8",
+      "title": "How To Foot Lock (Toe Hold) Your Opponent From The North South by Josh Barnett",
+      "channel": "Bernardo Faria BJJ Fanatics",
+      "focus": "From north-south",
+      "note": "Josh Barnett teaches the toe hold from north-south on BJJ Fanatics.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "J46XupR3ybc",
+      "title": "How To Do The Perfect Toe Hold by John Danaher",
+      "channel": "Bernardo Faria BJJ Fanatics",
+      "focus": "Full technique",
+      "note": "John Danaher breaks down the perfect toe hold.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "8FsV3LjJqsU",
+      "title": "The TOE HOLD Explained | 6 Brutal BJJ Leg Lock Variations!",
+      "channel": "Energia Martial Arts",
+      "focus": "Variations",
+      "note": "Energia Martial Arts explains the toe hold and six variations.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "GrappleMap (public domain, https://github.com/Eelis/GrappleMap) — transition “uncountered”, line 4174",
+    "viewer": "bjj3d (MIT OR Apache-2.0, https://github.com/matheusmota-dev-br/bjj3d) — vendored and restyled"
+  }
+}

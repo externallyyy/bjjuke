@@ -1,0 +1,154 @@
+{
+  "slug": "inside-heel-hook",
+  "title": "Inside Heel Hook",
+  "summary": "How to set up and finish the inside heel hook from a leg entanglement: hiding your own heel, controlling theirs and rotating your hips, with serious leg-lock safety notes.",
+  "category": "submission",
+  "categoryLabel": "Submission",
+  "startingPosition": {
+    "slug": "fifty-fifty-guard",
+    "name": "Fifty-fifty guard"
+  },
+  "gi": "nogi",
+  "level": {
+    "belt": "blue",
+    "label": "Intermediate"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "attack": {
+    "name": "Inside heel hook",
+    "targets": [
+      "Knee ligaments",
+      "Ankle",
+      "Foot"
+    ],
+    "mechanism": "Rotational joint lock: with their leg controlled and your knee inside theirs, you turn their heel across to torque the ankle and knee ligaments"
+  },
+  "safety": {
+    "attacks": "The knee ligaments (ACL, MCL and others) and the ankle. The damage is often silent — the knee can tear before your partner feels much pain.",
+    "canInjure": [
+      "ACL and MCL knee ligaments",
+      "Meniscus",
+      "Ankle ligaments",
+      "Foot and lower-leg bones"
+    ],
+    "tap": "Tap early and clearly — with your hand, your voice or by slapping — as soon as your heel is controlled and your partner starts to turn. Do not try to spin out late.",
+    "release": "Release at once when {partner} taps. Stop rotating, let go of the heel and let them straighten and move their leg slowly. Do not apply this fast in training."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Establish the leg entanglement with inside position",
+      "text": "From 50-50 or ashi, trap {partner}'s leg and get your knee inside theirs (their knee points away from you). Keep your own heel hidden and close to your hip."
+    },
+    {
+      "frame": null,
+      "title": "Control their heel",
+      "text": "Bring your shin or ankle over their foot and secure their heel against your ribs or hip. Their toes should point away from their free leg."
+    },
+    {
+      "frame": null,
+      "title": "Pin the knee",
+      "text": "Keep their knee pinned between your thighs or knees so they cannot rotate their leg to relieve the pressure. Squeeze your knees together."
+    },
+    {
+      "frame": null,
+      "title": "Turn your whole body to torque",
+      "text": "Rotate your hips and shoulders together to turn their heel across. The twist travels through the ankle into the knee ligaments. Stop at any tap."
+    },
+    {
+      "frame": null,
+      "title": "Release on the tap",
+      "text": "When {partner} taps, stop turning immediately and let the heel go. If {you} are caught, tap early — do not wait for the pain, because it may not come before the injury."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Inside knee position",
+      "text": "Your knee must be inside theirs for the inside heel hook. If your knee is outside, you are in the outside heel hook instead."
+    },
+    {
+      "title": "Hide your own heel",
+      "text": "Keep your heel tucked toward your hip and never let {partner} expose and control it. The first person to control a heel usually wins the exchange."
+    },
+    {
+      "title": "Turn with your body, not your arms",
+      "text": "The finish comes from rotating your hips and shoulders like a steering wheel. Pulling with your arms alone has little torque."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Exposing your own heel",
+      "fix": "Fix: keep your heel hidden close to your hip and your foot turned away. If they grab your heel, let go and deal with your own leg first."
+    },
+    {
+      "mistake": "Attacking without pinning the knee",
+      "fix": "Fix: squeeze your knees around their knee before turning. A free knee lets them spin out."
+    },
+    {
+      "mistake": "Ripping the rotation",
+      "fix": "Fix: in training, apply this slowly and carefully. A fast inside heel hook can tear a knee before anyone can tap."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Tap early",
+      "text": "The most important defence is an early tap. Tap as soon as your heel is captured and the rotation starts."
+    },
+    {
+      "title": "Hide your heel and straighten your leg",
+      "text": "Keep your heel tucked toward your hip and try to straighten your leg before they can lock the position."
+    },
+    {
+      "title": "Turn your knee out early",
+      "text": "Do not let them get inside position. Turn your knee outward and clear your leg before the entanglement is set."
+    }
+  ],
+  "related": [
+    {
+      "name": "Outside Heel Hook",
+      "slug": "outside-heel-hook",
+      "note": "The heel hook from the outside position."
+    },
+    {
+      "name": "Toe Hold",
+      "slug": "toe-hold",
+      "note": "Another foot lock that twists the ankle and knee."
+    },
+    {
+      "name": "Fifty-fifty Guard",
+      "slug": "fifty-fifty-guard",
+      "note": "The neutral leg entanglement both players can attack from."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "w-W0ug7Edag",
+      "title": "Inside Heel Hook: Setup and Safety (Lachlan Giles)",
+      "channel": "Absolute MMA St Kilda - Melbourne",
+      "focus": "Setup and safety",
+      "note": "Lachlan Giles covers the inside heel hook setup and how to train it safely.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "Twkyo0A09Q8",
+      "title": "How to Properly Finish an Inside Heel Hook by Dan Manasoui",
+      "channel": "BJJ Fanatics",
+      "focus": "Finish detail",
+      "note": "Dan Manasoui shows how to properly finish an inside heel hook.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "hNTsYUShvLU",
+      "title": "BJJ: How To Do A Basic Heel Hook | Evolve University",
+      "channel": "Evolve Mixed Martial Arts",
+      "focus": "Fundamentals",
+      "note": "Evolve University teaches the basic heel hook mechanics.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

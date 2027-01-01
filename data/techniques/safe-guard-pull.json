@@ -1,0 +1,144 @@
+{
+  "slug": "safe-guard-pull",
+  "title": "Safe Guard Pull",
+  "summary": "How to pull guard safely: getting grips, sitting down close to your partner with your hips under you instead of jumping into them, and recovering guard without getting stacked.",
+  "category": "takedown",
+  "categoryLabel": "Guard pull",
+  "startingPosition": {
+    "slug": "standing",
+    "name": "Standing"
+  },
+  "gi": "both",
+  "level": {
+    "belt": "white",
+    "label": "Fundamental"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "safety": {
+    "attacks": "Pulling guard can mean landing on your tailbone or getting lifted and dropped if you jump into your partner. Sit down close to them instead.",
+    "canInjure": [
+      "Tailbone or lower back from sitting down hard",
+      "Head or neck if {partner} lifts and drops you",
+      "Knees if your feet get caught under {partner}"
+    ],
+    "tap": "If {partner} lifts you off the mat, tap early or hook a leg and sit down before they can drop you.",
+    "release": "Once you are down, let {partner} settle and do not crank their posture. If {you} are standing, lower {partner} gently when they pull guard."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Get your grips first",
+      "text": "Take a grip on {partner}'s sleeve or trouser leg and a collar or head grip before you sit. Grips stop you landing flat and give you control."
+    },
+    {
+      "frame": null,
+      "title": "Step close and sit down",
+      "text": "Put one foot between or beside {partner}'s feet, bend your knees and sit your hips down close to them. Do not jump; put your butt on the mat near their knees."
+    },
+    {
+      "frame": null,
+      "title": "Keep a hook or foot ready",
+      "text": "As you sit, place one foot on {partner}'s hip or thigh and swing your other leg to close guard or set an open guard."
+    },
+    {
+      "frame": null,
+      "title": "Break their posture or angle off",
+      "text": "If they stay kneeling or standing, pull them down with your grips or angle out into De La Riva or a knee shield so they cannot stack you."
+    },
+    {
+      "frame": null,
+      "title": "Settle into guard",
+      "text": "Close your guard or establish your open guard with your hips angled, keep your grips tight and start working."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Sit, do not jump",
+      "text": "Sitting down close to {partner}'s feet is far safer than jumping into their arms. Keep your hips close to the mat."
+    },
+    {
+      "title": "Grips before guard",
+      "text": "Pull guard with at least one grip already set. Grips break their posture and stop the stack."
+    },
+    {
+      "title": "Keep your tailbone off the mat",
+      "text": "Sit on your hip with your back rounded and your chest up. Landing flat on your back invites the stack."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Jumping into your partner",
+      "fix": "Fix: sit down close to them; never jump into a partner's arms."
+    },
+    {
+      "mistake": "Pulling guard without any grips",
+      "fix": "Fix: get sleeve and collar control first, then sit."
+    },
+    {
+      "mistake": "Sitting straight back",
+      "fix": "Fix: sit your hip down and angle to one side, keeping your chest up."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Sprawl and circle away",
+      "text": "As {partner} sits, kick your leg back and circle away so they cannot close guard."
+    },
+    {
+      "title": "Take the back as they sit",
+      "text": "If they sit without grips, circle behind them and take the back."
+    },
+    {
+      "title": "Lift carefully only if safe",
+      "text": "If you do lift, do not drop {partner}; support their back and bring them down under control."
+    }
+  ],
+  "related": [
+    {
+      "name": "Scissor Sweep",
+      "slug": "scissor-sweep",
+      "note": "The first sweep to use from closed guard."
+    },
+    {
+      "name": "Butterfly Sweep",
+      "slug": "butterfly-sweep",
+      "note": "A sweep if you prefer open guard."
+    },
+    {
+      "name": "Collar Drag",
+      "slug": "collar-drag",
+      "note": "A takedown off the same collar grip if you stay standing."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "H2udU0rEE4o",
+      "title": "A Simple and Easy Way to Pull Guard in BJJ",
+      "channel": "Stephan Kesting",
+      "focus": "Simple method",
+      "note": "Stephan Kesting shows a simple and safe way to pull guard.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "oWuEFFo-tWM",
+      "title": "PULL GUARD Quick and Easy! (EVERY White Belt Should Know This)",
+      "channel": "Keenan Cornelius",
+      "focus": "Quick guide",
+      "note": "Keenan Cornelius explains how to pull guard quickly and easily.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "JDJYWBbzspQ",
+      "title": "BJJ for Beginners: How To Properly Pull Guard in Brazilian Jiu Jitsu (2020 Tutorial)",
+      "channel": "Alliance Jiu Jitsu | Knoxville TN",
+      "focus": "Beginner tutorial",
+      "note": "Alliance Jiu-Jitsu shows how to properly pull guard.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

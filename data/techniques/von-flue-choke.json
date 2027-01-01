@@ -1,0 +1,153 @@
+{
+  "slug": "von-flue-choke",
+  "title": "Von Flue Choke",
+  "summary": "How to turn a failed guillotine into a von Flue choke: passing to side control, keeping the shoulder on the neck and squeezing, with safety and common mistakes.",
+  "category": "submission",
+  "categoryLabel": "Submission",
+  "startingPosition": {
+    "slug": "side-control",
+    "name": "Side control"
+  },
+  "gi": "both",
+  "level": {
+    "belt": "blue",
+    "label": "Intermediate"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "attack": {
+    "name": "Von Flue choke",
+    "targets": [
+      "Carotid arteries",
+      "Neck"
+    ],
+    "mechanism": "Blood choke: {partner}'s own shoulder and your shoulder/arm trap their neck from both sides while you sprawl and drive your weight into the side of the neck"
+  },
+  "safety": {
+    "attacks": "The side of the neck. Your shoulder drives into {partner}'s neck while their own shoulder blocks the other side, and your weight does the work.",
+    "canInjure": [
+      "Carotid arteries",
+      "Neck muscles",
+      "Neck if you drive down with a jerk",
+      "Their trapped arm if you twist it"
+    ],
+    "tap": "Tap early — with your hand or voice — once {partner} has passed to side control, your shoulder is trapped and your neck is pinned. It can put you to sleep quickly.",
+    "release": "Release at once when {partner} taps. Lift your shoulder, free their arm and let them turn onto their side to breathe."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Do not pull your head out",
+      "text": "When {partner} locks a guillotine from bottom, keep your head to the side of your trapped arm and do not pull straight back. Pulling back tightens the guillotine."
+    },
+    {
+      "frame": null,
+      "title": "Pass your hips to side control",
+      "text": "Keep your trapped arm inside and walk your hips around into side control. Your shoulder settles onto their neck as you pass."
+    },
+    {
+      "frame": null,
+      "title": "Keep the shoulder heavy",
+      "text": "Do not free your head just yet. Keep your shoulder pressed into the side of their neck and block their hips with your body."
+    },
+    {
+      "frame": null,
+      "title": "Lock your hands and sprawl",
+      "text": "Clasp your hands around their body or grip your own wrist, tuck your elbow and sprawl your legs. Drive your shoulder down across the neck to finish."
+    },
+    {
+      "frame": null,
+      "title": "Release on the tap",
+      "text": "When {partner} taps, lift your shoulder and free your arm at once. If {you} are caught in a guillotine, tap early rather than holding on."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Pass first, then squeeze",
+      "text": "The von Flue only works once you have moved to side control and your shoulder is on the neck. Trying it from inside the guillotine does nothing."
+    },
+    {
+      "title": "Keep your head low and to the side",
+      "text": "Moving your head to the side of your trapped arm creates room to pass. Pulling straight back only tightens the guillotine."
+    },
+    {
+      "title": "Block their hips",
+      "text": "Use your legs to pin {partner}'s hips so they cannot roll or recompose guard while you settle your shoulder."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Pulling your head straight out",
+      "fix": "Fix: turn your head to the side and move your hips around instead. Pulling back tightens the guillotine."
+    },
+    {
+      "mistake": "Squeezing before the shoulder is on the neck",
+      "fix": "Fix: pass fully to side control first. The choke is a shoulder-and-weight technique, not an arm squeeze."
+    },
+    {
+      "mistake": "Letting the opponent recompose guard",
+      "fix": "Fix: block their hips with your legs and keep your chest low. If they recover guard, restart your pass."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Let go of the guillotine early",
+      "text": "If {partner} starts to pass, release the guillotine and recover your guard or turn away. Holding on gives them the von Flue."
+    },
+    {
+      "title": "Keep your hips active",
+      "text": "Do not let {partner} settle side control. Shrimp your hips and turn in before their shoulder lands on your neck."
+    },
+    {
+      "title": "Protect your neck and frame",
+      "text": "Keep your chin tucked and frame at their shoulder to stop the pressure. Tap early if the shoulder sinks in."
+    }
+  ],
+  "related": [
+    {
+      "name": "Guillotine Choke",
+      "slug": "guillotine-choke",
+      "note": "The choke the von Flue counters."
+    },
+    {
+      "name": "Anaconda Choke",
+      "slug": "anaconda-choke",
+      "note": "Another front headlock choke that punishes a trapped arm."
+    },
+    {
+      "name": "Side Control Escape",
+      "slug": "side-control-escape",
+      "note": "How to get out before the shoulder settles."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "aKbF3RXfUZE",
+      "title": "The Von Flue Choke   The Guillotine Antidote",
+      "channel": "The Grappling Academy",
+      "focus": "Full technique",
+      "note": "The Grappling Academy explains the von Flue choke as the guillotine antidote.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "LkgswsS78cs",
+      "title": "Master the Von Flue Choke by Using Less Muscle",
+      "channel": "Chewjitsu",
+      "focus": "Finish detail",
+      "note": "Chewjitsu shows how to finish the von Flue using less muscle.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "8-spDes3hnE",
+      "title": "Von Flue Choke by James Clingerman",
+      "channel": "Bernardo Faria BJJ Fanatics",
+      "focus": "Full technique",
+      "note": "James Clingerman teaches the von Flue choke on BJJ Fanatics.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

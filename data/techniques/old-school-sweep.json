@@ -1,0 +1,144 @@
+{
+  "slug": "old-school-sweep",
+  "title": "Old-School Sweep",
+  "summary": "How to finish the old-school sweep from half guard: sinking the underhook, controlling the far leg, rolling under toward the back and coming up on top.",
+  "category": "sweep",
+  "categoryLabel": "Sweep",
+  "startingPosition": {
+    "slug": "half-guard",
+    "name": "Half guard"
+  },
+  "gi": "gi",
+  "level": {
+    "belt": "blue",
+    "label": "Intermediate"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "safety": {
+    "attacks": "Nothing is locked. The risks are a hard roll onto your head or shoulder and knees colliding as you roll under your partner.",
+    "canInjure": [
+      "Neck or shoulder from rolling without tucking the chin",
+      "Knees if they collide during the roll",
+      "Head bump if you come up too close"
+    ],
+    "tap": "If your neck is cranking in the roll or a knee gets pinned, tap early and reset. Never fight through a head-first roll.",
+    "release": "Come up slowly under control, release the grip on the far leg and check {partner} is comfortable before resetting."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Lock the half guard and stay on your side",
+      "text": "Trap {partner}'s near leg between yours and lie on your right side facing them, keeping your head under their chin and your hip close."
+    },
+    {
+      "frame": null,
+      "title": "Pummel for the underhook and grab the far leg",
+      "text": "Swim your top arm under their armpit for an underhook. With your bottom arm reach across and grab their far ankle or pant leg."
+    },
+    {
+      "frame": null,
+      "title": "Roll under toward the back",
+      "text": "Tuck your head and roll your shoulders under {partner} in the direction of your underhook while pulling their far leg across. The roll takes you behind them."
+    },
+    {
+      "frame": null,
+      "title": "Come up on top with their leg trapped",
+      "text": "As you come out of the roll, drive onto your knees or feet with their far leg lifted and your chest behind their hip."
+    },
+    {
+      "frame": null,
+      "title": "Settle and release",
+      "text": "Take the sweep to top position, side control or the back, then release the leg grip. If {you} are caught rolling, tuck your chin and roll onto your shoulder."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Underhook high and close",
+      "text": "The underhook must reach their far lat, not just their armpit. The higher it is, the easier it is to steer them as you roll."
+    },
+    {
+      "title": "Keep your head tucked",
+      "text": "Tuck your chin and roll over your shoulder, not your head. Your shoulder takes the weight on the roll."
+    },
+    {
+      "title": "Pull the far leg as you roll",
+      "text": "The far-leg grip is what stops {partner} from posting. Pull it across your body during the roll and keep it lifted as you come up."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Lying flat on your back",
+      "fix": "Fix: stay on your side with your hip tight to {partner}'s knee. Flat on your back, the underhook has no power."
+    },
+    {
+      "mistake": "Rolling without the far-leg grip",
+      "fix": "Fix: reach the far ankle before you roll. Without it, they post a knee and flatten you."
+    },
+    {
+      "mistake": "Rolling onto the back of your head",
+      "fix": "Fix: tuck your chin toward your chest and roll over your shoulder."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Crossface and whizzer",
+      "text": "Crossface {partner}'s head away and thread a whizzer over their underhook to flatten them before they can roll."
+    },
+    {
+      "title": "Keep your far leg back",
+      "text": "Do not let them grab your far ankle. Stretch the far leg back and keep your base wide."
+    },
+    {
+      "title": "Sprawl your hips back",
+      "text": "If they start to roll under, kick your far leg free and drop your hips back so their roll has no support."
+    }
+  ],
+  "related": [
+    {
+      "name": "Scissor Sweep",
+      "slug": "scissor-sweep",
+      "note": "A basic sweep from closed guard to pair with half-guard attacks."
+    },
+    {
+      "name": "Hip Bump Sweep",
+      "slug": "hip-bump-sweep",
+      "note": "Another sweep that uses a roll out of a guard."
+    },
+    {
+      "name": "Waiter Sweep",
+      "slug": "waiter-sweep",
+      "note": "A related half-guard sweep that uses an ankle hook."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "jPwRgJsletk",
+      "title": "Whip Up to Old School Sweep | Lockdown Half Guard",
+      "channel": "Brandon Mccaghren",
+      "focus": "Full technique",
+      "note": "Brandon Mccaghren shows the whizzer-to-old-school sweep from lockdown half guard.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "w7_EirgxUTQ",
+      "title": "Old School Sweep by Azamat Hamzathanov",
+      "channel": "BJJ Fanatics",
+      "focus": "Step by step",
+      "note": "Azamat Hamzathanov teaches the old-school sweep on BJJ Fanatics.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "jUW0Su-8ysA",
+      "title": "The Ultimate Half Guard Trilemma Series! The Old School Sweep!",
+      "channel": "BJJ Fanatics Black Belt Ryan Scialoia",
+      "focus": "Series",
+      "note": "Ryan Scialoia shows the old-school sweep as part of a half-guard series.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}

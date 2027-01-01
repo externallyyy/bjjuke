@@ -17,7 +17,9 @@ const graph = buildGraph(parse(text));
 const solver = new ContactSolver(JSON.parse(readFileSync(join(root, "data/body/capsules.json"), "utf8")));
 
 interface MappingEntry {
-  grapplemap: { line: number; transition: string; from: string; to: string };
+  grapplemap: { line: number; transition: string; from: string | null; to: string | null };
+  /** Which GrappleMap player is "you" (0|1). Defaults to the top/bottom mover property; set it when GrappleMap has the role backwards. */
+  you?: 0 | 1;
   confidence: "confirmed" | "unconfirmed";
   coverage: "setup" | "full" | "partial";
   checked: string;
@@ -71,7 +73,7 @@ for (const [slug, entry] of Object.entries(mapping.entries)) {
   const kind = submissionKind(block.tags, fromTags, toTags);
   // GrappleMap properties name the player who demonstrates the move: top = player 0, bottom = player 1.
   // "You" in our site is that player, so amber stays on the person learning the move.
-  const you: 0 | 1 = block.properties.includes("bottom") ? 1 : block.properties.includes("top") ? 0 : 1;
+  const you: 0 | 1 = entry.you ?? (block.properties.includes("bottom") ? 1 : block.properties.includes("top") ? 0 : 1);
 
   // "Where can I go from here?": every GrappleMap transition that leaves the end position.
   // Shipped inside the same small file (raw community data, labelled as such on the page).

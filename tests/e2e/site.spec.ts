@@ -269,11 +269,12 @@ test.describe("desktop", () => {
     // combine with gi and 3D filters, then add a category with no 3D and reset
     await page.locator('select[name="gi"]').selectOption("gi");
     await page.locator('input[name="threeD"]').check();
-    // gi means "can train in gi" (gi or both), so gi + 3D is pendulum and butterfly sweep
-    await expect(page.locator("[data-library-count]")).toHaveText(new RegExp(`Showing 2 of ${total} sheets`));
+    // gi means "can train in gi" (gi or both); the three 3D sweeps are gi or both
+    await expect(page.locator("[data-library-count]")).toHaveText(new RegExp(`Showing 3 of ${total} sheets`));
     const gi3d = await page.locator("[data-lib-row]:visible").allTextContents();
-    expect(gi3d.join(" ")).toContain("Pendulum Sweep");
-    expect(gi3d.join(" ")).toContain("Butterfly Sweep");
+    for (const name of ["Pendulum Sweep", "Butterfly Sweep", "Hip Bump Sweep"]) {
+      expect(gi3d.join(" ")).toContain(name);
+    }
     await page.locator('select[name="category"]').selectOption("takedown");
     await expect(page.locator("[data-library-empty]")).toBeVisible();
     await expect(page.locator("[data-library-count]")).toHaveText(`Showing 0 of ${total} sheets`);
@@ -288,8 +289,8 @@ test.describe("desktop", () => {
     await expect(page.locator("[data-lib-row]:visible")).toContainText("Kimura");
     await page.goto("library/?threeD=1");
     await expect(page.locator('input[name="threeD"]')).toBeChecked();
-    await expect(page.locator("[data-library-count]")).toHaveText(new RegExp(`Showing 5 of ${total} sheets`));
-    await expect(page.locator("[data-lib-row]:visible")).toHaveCount(5);
+    await expect(page.locator("[data-library-count]")).toHaveText(new RegExp(`Showing 10 of ${total} sheets`));
+    await expect(page.locator("[data-lib-row]:visible")).toHaveCount(10);
     const threeDNames = await page.locator("[data-lib-row]:visible .lib-row__name").allTextContents();
     expect(threeDNames).toContain("Armbar from Closed Guard");
     expect(threeDNames).toContain("Triangle Choke");

@@ -1,0 +1,144 @@
+{
+  "slug": "seoi-nage",
+  "title": "Seoi Nage",
+  "summary": "How to throw with seoi-nage (shoulder throw): turning under your partner's arm with a deep elbow grip, loading them on your back and rotating to throw.",
+  "category": "takedown",
+  "categoryLabel": "Takedown",
+  "startingPosition": {
+    "slug": "standing",
+    "name": "Standing"
+  },
+  "gi": "gi",
+  "level": {
+    "belt": "blue",
+    "label": "Intermediate"
+  },
+  "reviewed": false,
+  "updated": "2026-12-31",
+  "safety": {
+    "attacks": "A shoulder throw. The risks are a hard forward fall for {partner} and shoulder or neck strain on the thrower.",
+    "canInjure": [
+      "Neck, shoulder or collarbone from a hard fall",
+      "Thrower's shoulder and lower back from lifting",
+      "Knees if you drop with bad form"
+    ],
+    "tap": "If your arm or neck is trapped during the turn, tap early. Learn breakfalls before drilling throws.",
+    "release": "Release the sleeve and collar once {partner} has landed, and make sure they can breathe and sit up before continuing."
+  },
+  "steps": [
+    {
+      "frame": null,
+      "title": "Grip the sleeve and collar",
+      "text": "Control {partner}'s right sleeve with your left hand and take a collar grip with your right while moving around their grip."
+    },
+    {
+      "frame": null,
+      "title": "Pull and turn under the arm",
+      "text": "Pull the sleeve high and forward, pivot your back toward {partner} and step your right foot between their legs so your right arm goes under their armpit."
+    },
+    {
+      "frame": null,
+      "title": "Load them onto your back",
+      "text": "Bend your knees, drop your hips below theirs and squeeze their upper arm tight against your chest. Their weight should rest on your back."
+    },
+    {
+      "frame": null,
+      "title": "Rotate and throw",
+      "text": "Drive your hips up and forward, turn your shoulders to look over the sleeve side and throw {partner} over your back onto the mat."
+    },
+    {
+      "frame": null,
+      "title": "Settle and release",
+      "text": "Follow your weight over to top position, keep your balance and release the grips."
+    }
+  ],
+  "keyDetails": [
+    {
+      "title": "Elbow tight to their armpit",
+      "text": "Their arm has to be clamped against your chest so they cannot step around or post."
+    },
+    {
+      "title": "Hips lower than theirs",
+      "text": "Drop your hips beneath {partner}'s centre before you turn. Standing tall makes the throw impossible."
+    },
+    {
+      "title": "Look over the sleeve side",
+      "text": "Turn your head and shoulders toward the sleeve grip to finish the rotation and keep their arm trapped."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Staying upright",
+      "fix": "Fix: bend your knees and lower your hips before the turn."
+    },
+    {
+      "mistake": "Leaving space under their arm",
+      "fix": "Fix: clamp their elbow into your chest so they cannot circle out."
+    },
+    {
+      "mistake": "Trying to lift with your back",
+      "fix": "Fix: load them on your hips by dropping under their centre; the legs do the work."
+    }
+  ],
+  "defences": [
+    {
+      "title": "Sprawl and push their hips down",
+      "text": "As they turn under, push your weight down on their back and step back to avoid going over."
+    },
+    {
+      "title": "Keep your elbow free from their grip",
+      "text": "Do not let them clamp your arm. Pull your elbow back to your ribs and circle away."
+    },
+    {
+      "title": "Step around the entrance",
+      "text": "If they turn, circle around them so you stay behind rather than being loaded on their back."
+    }
+  ],
+  "related": [
+    {
+      "name": "Uchi Mata",
+      "slug": "uchi-mata",
+      "note": "Another throw off the same sleeve and collar grips."
+    },
+    {
+      "name": "Osoto Gari",
+      "slug": "osoto-gari",
+      "note": "A backward throw that pairs with seoi nage."
+    },
+    {
+      "name": "Tomoe Nage",
+      "slug": "tomoe-nage",
+      "note": "A sacrifice throw when they defend the forward turn."
+    }
+  ],
+  "videos": [
+    {
+      "youtubeId": "Au1M9JSXRw8",
+      "title": "Ippon seoi nage tips",
+      "channel": "Shintaro Higashi",
+      "focus": "Ippon form",
+      "note": "Shintaro Higashi shares tips for ippon seoi nage.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "j7iONzoFFDY",
+      "title": "Drop seoi nage explained",
+      "channel": "Shintaro Higashi",
+      "focus": "Drop version",
+      "note": "Shintaro Higashi explains the drop seoi nage.",
+      "checked": "2026-12-31"
+    },
+    {
+      "youtubeId": "NLf9l_snaj0",
+      "title": "Impress Your Judo Friends With Standing Seoi Nage",
+      "channel": "Shintaro Higashi",
+      "focus": "Standing version",
+      "note": "Shintaro Higashi shows the standing seoi nage.",
+      "checked": "2026-12-31"
+    }
+  ],
+  "credits": {
+    "motion": "No GrappleMap motion matched yet — written from the reference videos below",
+    "viewer": "No 3D viewer on this sheet yet — text and video only"
+  }
+}
