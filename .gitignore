@@ -31,3 +31,6 @@ coverage/
 .impeccable/config.local.json
 /library/
 /start-here/
+/guards/
+/positions/
+/map/

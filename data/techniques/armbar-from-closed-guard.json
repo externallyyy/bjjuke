@@ -4,19 +4,30 @@
   "summary": "Set up and finish the armbar from closed guard: real 3D motion data for the setup, numbered steps, key details, common mistakes, defences and safety.",
   "category": "submission",
   "categoryLabel": "Submission",
-  "startingPosition": { "slug": "closed-guard", "name": "Closed guard" },
+  "startingPosition": {
+    "slug": "closed-guard",
+    "name": "Closed guard"
+  },
   "gi": "both",
-  "level": { "belt": "white", "label": "Fundamental" },
+  "level": {
+    "belt": "white",
+    "label": "Fundamental"
+  },
   "reviewed": false,
   "updated": "2026-12-26",
   "attack": {
     "name": "Armbar",
-    "targets": ["Elbow joint"],
+    "targets": [
+      "Elbow joint"
+    ],
     "mechanism": "Hyperextension of the elbow"
   },
   "safety": {
     "attacks": "The elbow joint. The arm is trapped with the elbow held in place while the forearm is straightened past its normal range of motion (hyperextension).",
-    "canInjure": ["Elbow ligaments", "Elbow joint capsule"],
+    "canInjure": [
+      "Elbow ligaments",
+      "Elbow joint capsule"
+    ],
     "tap": "Tap early, before the arm is straight, with your hand or your voice. Once the elbow is locked straight there is no safe room left to wait for the pain.",
     "release": "Release immediately when your partner taps or says tap. In training, lower the arm slowly; never let it drop or crank it on the way down."
   },
@@ -29,7 +40,7 @@
     {
       "frame": 2,
       "title": "Control one arm and turn your hips",
-      "text": "Grip one of {partner}'s arms — wrist or sleeve — and pull it across. Turn your hips to one side and lift your leg on that side up toward their shoulder, climbing your feet up the arm. The grip keeps the arm where you want it; your legs do the climbing."
+      "text": "Grip one of {partner}'s arms \u2014 wrist or sleeve \u2014 and pull it across. Turn your hips to one side and lift your leg on that side up toward their shoulder, climbing your feet up the arm. The grip keeps the arm where you want it; your legs do the climbing."
     },
     {
       "frame": 4,
@@ -38,8 +49,8 @@
     },
     {
       "frame": 6,
-      "title": "Locked position — this is where the 3D ends",
-      "text": "The arm is trapped against your chest and hips, your leg across the back of {partner}'s head, their wrist pinned to your chest. Their elbow is still bent here: the motion data stops at the locked position, not the finish. The next two steps are written only — they are not in the 3D data."
+      "title": "Locked position \u2014 this is where the 3D ends",
+      "text": "The arm is trapped against your chest and hips, your leg across the back of {partner}'s head, their wrist pinned to your chest. Their elbow is still bent here: the motion data stops at the locked position, not the finish. The next two steps are written only \u2014 they are not in the 3D data."
     },
     {
       "frame": null,
@@ -48,14 +59,14 @@
     },
     {
       "frame": null,
-      "title": "The tap ends it — release at once",
+      "title": "The tap ends it \u2014 release at once",
       "text": "When {partner} taps or says tap, lower their arm gently and let go immediately. If {you} are the one caught, tap before the elbow straightens; fighting a locked arm is how elbows get injured."
     }
   ],
   "keyDetails": [
     {
       "title": "Control the arm before you open your guard",
-      "text": "Hold a wrist or sleeve first and keep {partner} broken down. If they stay tall with both arms tucked, the armbar is not there — look for a triangle or a sweep instead."
+      "text": "Hold a wrist or sleeve first and keep {partner} broken down. If they stay tall with both arms tucked, the armbar is not there \u2014 look for a triangle or a sweep instead."
     },
     {
       "title": "The hips finish, not the arms",
@@ -99,18 +110,18 @@
     },
     {
       "title": "Turn the arm and slide the elbow out",
-      "text": "If the arm is locked, rotate your thumb up and back to ease the pressure and drop your elbow toward the mat, then pull the elbow out and come up on top — often called the hitchhiker escape. If the arm is already straight, tap instead of fighting it."
+      "text": "If the arm is locked, rotate your thumb up and back to ease the pressure and drop your elbow toward the mat, then pull the elbow out and come up on top \u2014 often called the hitchhiker escape. If the arm is already straight, tap instead of fighting it."
     }
   ],
   "related": [
     {
       "name": "Triangle choke",
-      "slug": "triangle-from-closed-guard",
+      "slug": "triangle-choke",
       "note": "When your partner hides the arm and tries to sit up, the triangle is often there instead."
     },
     {
       "name": "Omoplata",
-      "slug": "omoplata-from-closed-guard",
+      "slug": "omoplata",
       "note": "If they pull the elbow out and turn away, the omoplata is the natural follow-up."
     },
     {
@@ -151,7 +162,7 @@
     }
   ],
   "credits": {
-    "motion": "GrappleMap (public domain, https://github.com/Eelis/GrappleMap) — transition “arm lock”, line 5658",
-    "viewer": "bjj3d (MIT OR Apache-2.0, https://github.com/matheusmota-dev-br/bjj3d) — vendored and restyled"
+    "motion": "GrappleMap (public domain, https://github.com/Eelis/GrappleMap) \u2014 transition \u201carm lock\u201d, line 5658",
+    "viewer": "bjj3d (MIT OR Apache-2.0, https://github.com/matheusmota-dev-br/bjj3d) \u2014 vendored and restyled"
   }
 }

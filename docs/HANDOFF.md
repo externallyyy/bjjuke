@@ -1,6 +1,6 @@
 # Handoff — BJJ reference site
 
-_Last updated: 2026-12-31 (Phase 3 in progress: all 72 technique sheets written, 11 with real GrappleMap 3D)_
+_Last updated: 2026-12-31 (Phase 3 built: 72 technique sheets, 11 with real GrappleMap 3D, 19 guard pages, 9 position pages, position map + raw GrappleMap explorer)_
 
 ## Live site
 
@@ -8,14 +8,15 @@ _Last updated: 2026-12-31 (Phase 3 in progress: all 72 technique sheets written,
 - **Repo:** https://github.com/externallyyy/bjjuke (public, `main`)
 - **Pages:** GitHub Actions (`Deploy to GitHub Pages`, `.github/workflows/pages.yml`), build type
   `workflow`. Pushes to `main` build and deploy home, `/start-here/`, `/library/`, 72 technique
-  sheets and `/data/search-index.json`.
+  sheets, `/guards/`, `/positions/`, `/map/` and the data indexes.
 - **Auth note:** the `gh` CLI token needed the `workflow` scope to push the workflow file
   (`gh auth refresh -s workflow`); it now has `gist, read:org, repo, workflow`.
-- **Generated HTML is not tracked:** `/index.html`, `/techniques/`, `/library/`,
-  `/start-here/`, `/public/sitemap.xml`, `/public/robots.txt`, `/public/data/` are built by
-  `scripts/build-pages.ts` / `scripts/build-3d-data.ts` and git-ignored.
+- **Generated HTML is not tracked:** `/index.html`, `/techniques/`, `/library/`, `/start-here/`,
+  `/guards/`, `/positions/`, `/map/`, `/public/sitemap.xml`, `/public/robots.txt`,
+  `/public/data/` are built by `scripts/build-pages.ts` / `scripts/build-3d-data.ts` and
+  git-ignored.
 
-## What works now (Phase 2 live; Phase 3 techniques done, guards/positions/map pending)
+## What works now (Phase 3 built and checked; live deploy after push)
 
 - **Home** (`/bjjuke/`) — live 3D armbar plate as hero, hero search form (GET `/library/?q=`),
   links to Start here + Library, "How this stays honest", "On the sheet now" lists all 72
@@ -45,15 +46,25 @@ _Last updated: 2026-12-31 (Phase 3 in progress: all 72 technique sheets written,
   `frame:null` and are labelled written only. Butterfly step 2 was broadened to say the clip
   shows the no-gi double-under version; armbar stops at the locked position with no fabricated
   finish. Text-only sheets still never fake 3D.
-- **Header/footer** — brand + nav (Start here, Library) + theme toggle (icon-only on phones,
-  `aria-label`); footer links + draft disclaimer.
+- **Guards** (`/guards/`, `/guards/<slug>/`) and **Positions** (`/positions/`, `/positions/<slug>/`)
+  — all 19 guards and 9 positions from `data/nodes.ts`: what it is for, goals for both roles,
+  key points, technique sheets starting there plus curated related sheets, connected nodes,
+  draft/not-coach-reviewed note. Every page links back to the library and map.
+- **Position map** (`/map/`) — static sections for positions, guards and their connections,
+  plus a lazy-loaded "all motion data" explorer over `/data/grapplemap-index.json` (all 601
+  GrappleMap positions + 1,485 transitions with search and kind filter), clearly labelled raw
+  community data. No large inline payload; no-JS fallback note.
+- **Header/footer** — brand + nav (Start here, Library, Map) + theme toggle (icon-only on
+  phones, `aria-label`); footer links to Guards, Positions, Position map, GitHub, GrappleMap,
+  bjj3d + draft disclaimer.
 - **Data pipeline:** `data/techniques/*.json` (zod schema in `data/schema.ts`) →
   `scripts/build-3d-data.ts` (GrappleMap → small per-technique JSON) + `scripts/build-pages.ts`
-  (home, start-here, library, 72 technique pages, search index, sitemap 75 URLs, robots) →
-  `vite build`. `scripts/render-assets.ts` regenerates committed poster + OG cards.
-- **Checks:** `pnpm typecheck` clean; `pnpm test` 14/14; `pnpm test:e2e` 14 passed / 14 skipped
+  (home, start-here, library, 72 technique pages, guards/positions indexes + 28 node pages,
+  map, search index, GrappleMap raw index, sitemap 106 URLs, robots) → `vite build`.
+  `scripts/render-assets.ts` regenerates committed poster + OG cards.
+- **Checks:** `pnpm typecheck` clean; `pnpm test` 16/16; `pnpm test:e2e` 14 passed / 14 skipped
   (desktop + phone, 3D and text-only, library, start-here, reduced motion, no-WebGL);
-  `pnpm check-links` OK (214 videos by oEmbed, 296 link targets × 75 pages); `pnpm coverage`
+  `pnpm check-links` OK (214 videos by oEmbed, 327 link targets × 106 pages); `pnpm coverage`
   reports 71/99 counted items with text, 71 with videos, 11 with 3D, 0 reviewed (catalog has
   100 items; the script excludes the `submission-defences` summary row from totals).
 - **CI:** push to `main` runs typecheck → Playwright → unit tests → e2e → build → link check →
@@ -76,17 +87,15 @@ pnpm preview --port 4173 --strictPort    # http://127.0.0.1:4173/bjjuke/
 `/tmp/opencode/oembed-p3.json`); GrappleMap captures via `scratch/bjj3d/cap-frames.mjs` or
 `cap-many.mjs` against bjj3d preview on 4174.
 
-## Next: finish Phase 3
+## Next: finish docs, verify live, polish
 
-1. Guards pages (19): what each is for, goals for top and bottom, links to attacks/passes
-   (catalog list in `data/catalog.json`, SPEC §5).
-2. Positions pages (9): same structure.
-3. Position map: explorable graph of positions connecting techniques, plus an "all motion data"
-   explorer for every GrappleMap entry, clearly labelled raw community data.
-4. Screenshots 390/1440, critique, fix; publish; verify live; commit + push.
-5. Optional: more confirmed real GrappleMap 3D mappings where genuine motion exists. Never
+1. Commit + push this guards/positions/map batch; check CI and live `/guards/`, `/positions/`,
+   `/map/`.
+2. Optional: more confirmed real GrappleMap 3D mappings where genuine motion exists. Never
    fabricate or stretch a clip; many gi techniques have no GrappleMap data, so most sheets stay
    text + video honestly.
+3. Phase 4+ items in `docs/TASKS.md`: exercises, watch/read/listen, glossary, quiz, progress,
+   about page; then accessibility/performance/quotes passes and Impeccable finish.
 
 ## Open items carried over
 
@@ -95,6 +104,6 @@ pnpm preview --port 4173 --strictPort    # http://127.0.0.1:4173/bjjuke/
   the Impeccable doctor line.
 - Optional polish noted earlier: favicon cobalt arc low contrast on indigo; home phone hero sits
   below the fold.
-- Existing records' `related` slugs may point at guards not yet built (e.g.
-  fifty-fifty-guard, lockdown, turtle-escape, side-control-escape). Add those pages in Phase 3
-  or fix references before final launch.
+- Technique related slugs now link to built technique sheets and known guard/position nodes;
+  invalid armbar related slugs (`triangle-from-closed-guard`, `omoplata-from-closed-guard`) were
+  corrected to `triangle-choke` and `omoplata`.

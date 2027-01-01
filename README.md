@@ -8,11 +8,13 @@ A free Brazilian Jiu-Jitsu reference: real 3D from GrappleMap motion data where 
 
 ## What is built so far
 
-Phases 1 and 2 are live, and Phase 3 now has all 72 catalog technique sheets written (11 with real 3D motion, 61 text and video only). Guard pages, position pages and the position map are still to come.
+Phases 1 and 2 are live. Phase 3 is now built: all 72 catalog technique sheets (11 with real 3D motion, 61 text and video only), 19 guard pages, 9 position pages, and a position map with an explorer over raw GrappleMap motion data. Everything is still draft and not yet coach-reviewed.
 
 - **Home** — a live 3D armbar plate you can spin and scrub, a search box that submits to the library, and what the site promises about real data.
 - **Start here** (`/start-here/`) — what BJJ is, a short sourced history, gi vs no-gi, how a round works, positions and rules, belts and stripes, etiquette, hygiene, tapping and safety, first-class kit, choosing a gym and a first-three-months roadmap linking the technique sheets.
 - **Technique library** (`/library/`) — all 72 sheets with filters for category, starting position, gi/no-gi, level and "has 3D motion", plus client-side search over a small prebuilt index (`/data/search-index.json`).
+- **Guards and positions** (`/guards/`, `/positions/`) — 19 guard pages and 9 position pages: what each is for, goals for both roles, key points, technique sheets starting there or related, and connected positions/guards.
+- **Position map** (`/map/`) — static links between positions and guards, plus a lazy-loaded searchable explorer of all 601 GrappleMap positions and 1,485 transitions, clearly labelled raw community data.
 - **72 technique sheets** (`/techniques/<slug>/`), covering every catalog technique (all chokes, arm/shoulder locks, leg locks, sweeps, passes, escapes, takedowns):
   - **11 with real GrappleMap 3D** — armbar from closed guard, triangle choke, pendulum sweep, butterfly sweep, knee cut pass, rear naked choke, arm-triangle choke, arm-in guillotine, toe hold, hip bump sweep and double leg takedown. Each plays real public GrappleMap motion through a vendored, restyled copy of [bjj3d](https://github.com/matheusmota-dev-br/bjj3d):
     - drag to rotate, pinch or scroll to zoom, camera presets (Auto, Drag, Side, Top, your eyes, partner's eyes)
@@ -26,7 +28,7 @@ Phases 1 and 2 are live, and Phase 3 now has all 72 catalog technique sheets wri
   - `reviewed` is `false` on every record; every sheet carries a "not yet coach-reviewed" note.
   - Without WebGL the 3D page shows a real still render of the plate, the steps and the safety block, and hides the 3D controls. With reduced motion the plate loads paused. Text-only sheets never include a viewer.
 
-The planned catalog has 100 items (9 positions, 19 guards and 72 technique sheets); all 72 technique sheets are written, while guard/position pages and the position map are not built yet. Coverage lives in [docs/COVERAGE.md](docs/COVERAGE.md) and the full checklist in [docs/TASKS.md](docs/TASKS.md).
+The catalog has 100 items (9 positions, 19 guards and 72 technique sheets); all are covered now (technique sheets plus guard/position pages and the position map). Coverage lives in [docs/COVERAGE.md](docs/COVERAGE.md) and the full checklist in [docs/TASKS.md](docs/TASKS.md).
 
 ## Run it locally
 
@@ -63,7 +65,7 @@ data/
   body/capsules.json        collision capsules for the contact solver (from bjj3d)
 scripts/
   build-3d-data.ts          GrappleMap → small per-technique JSON in public/data/3d/
-  build-pages.ts            records → home, start-here, library, techniques/<slug>/, search index, sitemap
+  build-pages.ts            records → home, start-here, library, techniques/<slug>/, guards/, positions/, map/, indexes, sitemap
   validate-data.ts          schema + mapping + frame checks
   render-assets.ts          renders still poster + OG cards from the real viewer (needs preview running)
   check-links.ts            link + video audit
@@ -81,7 +83,7 @@ public/                     fonts licences, favicon, rendered stills and OG card
 docs/                       SPEC, TASKS, HANDOFF, DECISIONS, COVERAGE
 ```
 
-Generated and git-ignored: `index.html`, `start-here/`, `library/`, `techniques/`, `public/data/`, `public/sitemap.xml`, `public/robots.txt`, `dist/`.
+Generated and git-ignored: `index.html`, `start-here/`, `library/`, `techniques/`, `guards/`, `positions/`, `map/`, `public/data/`, `public/sitemap.xml`, `public/robots.txt`, `dist/`.
 
 ## Add or edit a technique
 

@@ -228,3 +228,25 @@ per technique (plus index/sitemap) instead of bjj3d's single 4.47 MB `graph.json
 - **Verification at this step:** typecheck clean, `pnpm test` 14/14, `pnpm build` OK,
   `pnpm check-links` OK (214 videos, 296 link targets, 75 pages), `pnpm coverage` 71 counted
   items with text / 71 videos / 11 3D / 0 reviewed; e2e updated for 11 3D rows and re-run.
+
+
+## Phase 3 guards, positions and position map (2026-12-31)
+
+- **Node content lives in `data/nodes.ts`** (28 typed records: 19 guards, 9 positions), with a
+  summary, goals for both roles, key points, related nodes and curated related technique slugs.
+  Pages are generated at `/guards/<slug>/` and `/positions/<slug>/`; technique sheets starting
+  at that node are computed from `startingPosition.slug` so they never drift. A unit test checks
+  all 28 catalog nodes exist, links resolve and no node links to itself.
+- **Positions with roles:** positions use "Top"/"Bottom" goals except standing, which uses
+  "You"/"Partner"; guard pages use "Bottom"/"Top". All wording is a draft, not coach-reviewed.
+- **Position map at `/map/`** is server-rendered cards grouped into positions and guards with
+  links to each node and related nodes, so it works without JavaScript. The "all motion data"
+  explorer lazy-loads `public/data/grapplemap-index.json` (601 positions + 1,485 transitions,
+  built from `data/grapplemap/GrappleMap.txt` at build time, ~320 KB) and filters client-side by
+  query and kind. It is labelled raw community data, not checked lessons; list capped at 200
+  displayed rows with a refine prompt and full count.
+- **Navigation:** header adds a third compact link `Map` beside Start here and Library (fits a
+  360 px phone); footer links Guards, Positions and Position map. Vite inputs include all
+  generated guard/position/map HTML entries so links are emitted in the build.
+- **Related links:** technique related lists now also resolve known guard/position slugs to
+  their pages; the two invalid armbar slugs were corrected to `triangle-choke` and `omoplata`.

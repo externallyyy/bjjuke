@@ -7,6 +7,8 @@ import { join } from "node:path";
 import { BELTS, CATEGORIES, techniqueSchema, type Technique } from "../data/schema.ts";
 import { escapeHtml, renderText, youtubeWatchUrl } from "../src/lib/text.ts";
 import { searchTextFor, type SearchItem } from "../src/lib/search.ts";
+import { NODES, type NodeRecord } from "../data/nodes.ts";
+import { buildGraph, parse } from "@bjj3d/grapplemap";
 
 const root = new URL("..", import.meta.url).pathname;
 const base = (process.env.BASE_PATH ?? "/bjjuke/").replace(/\/?$/, "/");
@@ -40,6 +42,10 @@ const techniques: Technique[] = readdirSync(join(root, "data/techniques"))
   .sort()
   .map((f) => techniqueSchema.parse(JSON.parse(readFileSync(join(root, "data/techniques", f), "utf8"))));
 const bySlug = new Map(techniques.map((t) => [t.slug, t]));
+const nodesBySlug = new Map(NODES.map((n) => [n.slug, n]));
+const nodeHref = (n: NodeRecord) => `${base}${n.kind === "guard" ? "guards" : "positions"}/${n.slug}/`;
+const nodeKindLabel = (n: NodeRecord) => (n.kind === "guard" ? "Guard" : "Position");
+const techniquesStartingAt = (slug: string) => techniques.filter((t) => t.startingPosition.slug === slug);
 
 const mapping = JSON.parse(readFileSync(join(root, "data/mapping.json"), "utf8")) as {
   entries: Record<string, { coverage: string; viewerNote?: string; confidence: string }>;
@@ -109,6 +115,7 @@ function header(): string {
     <nav class="topnav" aria-label="Main">
       <a href="${base}start-here/">Start here</a>
       <a href="${base}library/">Library</a>
+      <a href="${base}map/">Map</a>
     </nav>
     <button class="themebtn" type="button" data-theme-toggle aria-pressed="false" aria-label="Toggle dark theme">
       <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
@@ -127,6 +134,9 @@ function footer(): string {
       <p>Free Brazilian Jiu-Jitsu reference. No account, no ads, no invented data.</p>
     </div>
     <ul class="foot__links">
+      <li><a href="${base}guards/">Guards</a></li>
+      <li><a href="${base}positions/">Positions</a></li>
+      <li><a href="${base}map/">Position map</a></li>
       <li><a href="https://github.com/externallyyy/bjjuke" rel="noopener">Source on GitHub</a></li>
       <li><a href="https://github.com/Eelis/GrappleMap" rel="noopener">GrappleMap (public domain)</a></li>
       <li><a href="https://github.com/matheusmota-dev-br/bjj3d" rel="noopener">bjj3d viewer (MIT OR Apache-2.0)</a></li>
@@ -375,9 +385,14 @@ function techniquePage(t: Technique): string {
   const related = t.related
     .map((r) => {
       const target = bySlug.get(r.slug);
-      const name = target ? `<a class="related__name" href="${base}techniques/${r.slug}/">${escapeHtml(target.title)}</a>` : `<span class="related__name">${escapeHtml(r.name)}</span>`;
-      const status = target ? "" : `<span class="related__status">Not built yet</span>`;
-      return `<li class="related__row${target ? "" : " related__row--planned"}">${name}<span class="related__note">${renderText(r.note)}</span>${status}</li>`;
+      const node = target ? undefined : nodesBySlug.get(r.slug);
+      const name = target
+        ? `<a class="related__name" href="${base}techniques/${r.slug}/">${escapeHtml(target.title)}</a>`
+        : node
+          ? `<a class="related__name" href="${nodeHref(node)}">${escapeHtml(node.name)}</a>`
+          : `<span class="related__name">${escapeHtml(r.name)}</span>`;
+      const status = target ? "" : node ? `<span class="related__status">${nodeKindLabel(node)}</span>` : `<span class="related__status">Not built yet</span>`;
+      return `<li class="related__row${target || node ? "" : " related__row--planned"}">${name}<span class="related__note">${renderText(r.note)}</span>${status}</li>`;
     })
     .join("\n        ");
 
@@ -910,6 +925,219 @@ function startHerePage(): string {
   });
 }
 
+// ---------------------------------------------------------------- nodes + position map
+
+function techniqueMiniList(list: Technique[]): string {
+  if (!list.length) return "";
+  return `<ul class="related">
+        ${list
+          .map(
+            (t) =>
+              `<li class="related__row"><a class="related__name" href="${base}techniques/${t.slug}/">${escapeHtml(t.title)}</a><span class="related__note">${escapeHtml(t.summary)}</span>${frame3d(t.slug) ? `<span class="related__status">Real 3D</span>` : ""}</li>`,
+          )
+          .join("\n        ")}
+      </ul>`;
+}
+
+function nodePage(n: NodeRecord): string {
+  const starting = techniquesStartingAt(n.slug);
+  const extra = n.relatedTechniques
+    .map((slug) => bySlug.get(slug))
+    .filter((t): t is Technique => Boolean(t) && !starting.some((s) => s.slug === t!.slug));
+  const relatedNodes = n.related.map((slug) => nodesBySlug.get(slug)).filter((x): x is NodeRecord => Boolean(x));
+  const body = `<main id="main" class="page page--node">
+<section class="pagehead">
+  <div class="pagehead__inner">
+    <p class="hero__line">BJJuke · ${nodeKindLabel(n)}</p>
+    <h1>${escapeHtml(n.name)}</h1>
+    <p class="pagehead__lede">${escapeHtml(n.summary)}</p>
+    <p class="node-meta"><span class="tag">${escapeHtml(giLabel(n.gi))}</span> <span class="tag tag--draft">Draft · not yet coach-reviewed</span></p>
+  </div>
+</section>
+<div class="weave" aria-hidden="true"></div>
+<article class="sheet sheet--node">
+  <aside class="draft" aria-label="Review status">
+    <p class="draft__flag"><span class="draft__dot" aria-hidden="true"></span>Draft ${nodeKindLabel(n).toLowerCase()} note · not yet coach-reviewed</p>
+    <p>This is a plain-language study note, not a substitute for a qualified instructor. Check the details with your coach before drilling.</p>
+  </aside>
+
+  <section class="block" aria-labelledby="goals-title">
+    <header class="block__head"><h2 id="goals-title">Goals from each side</h2></header>
+    <ul class="ledger node-goals">
+      ${n.goals.map((g) => `<li class="ledger__row"><h3 class="ledger__term">${escapeHtml(g.role)}</h3><p class="ledger__text">${renderText(g.text)}</p></li>`).join("\n      ")}
+    </ul>
+  </section>
+
+  <section class="block" aria-labelledby="points-title">
+    <header class="block__head"><h2 id="points-title">Key points</h2></header>
+    <ul class="node-points">
+      ${n.keyPoints.map((p) => `<li>${renderText(p)}</li>`).join("\n      ")}
+    </ul>
+  </section>
+
+  <section class="block" aria-labelledby="starts-title">
+    <header class="block__head">
+      <h2 id="starts-title">Technique sheets starting here</h2>
+      <p class="block__sub">Sheets whose starting position is written as ${escapeHtml(n.name)}.${starting.length ? "" : " None yet."}</p>
+    </header>
+    ${techniqueMiniList(starting) || `<p>No technique sheet starts from ${escapeHtml(n.name)} yet. Related sheets are listed below.</p>`}
+  </section>
+
+  ${
+    extra.length
+      ? `<section class="block" aria-labelledby="alongside-title">
+    <header class="block__head"><h2 id="alongside-title">Sheets to read alongside</h2></header>
+    ${techniqueMiniList(extra)}
+  </section>`
+      : ""
+  }
+
+  <section class="block" aria-labelledby="connected-title">
+    <header class="block__head"><h2 id="connected-title">Connected positions and guards</h2></header>
+    <ul class="related">
+      ${relatedNodes
+        .map(
+          (r) =>
+            `<li class="related__row"><a class="related__name" href="${nodeHref(r)}">${escapeHtml(r.name)}</a><span class="related__note">${escapeHtml(r.summary)}</span><span class="related__status">${nodeKindLabel(r)}</span></li>`,
+        )
+        .join("\n      ")}
+    </ul>
+  </section>
+
+  <section class="block block--credits" aria-labelledby="node-credits-title">
+    <h2 id="node-credits-title">Notes &amp; status</h2>
+    <p class="credits__review">Draft ${nodeKindLabel(n).toLowerCase()} note · <strong>not coach-reviewed</strong> · updated ${updated}</p>
+    <p><a href="${base}map/">See every position and guard on the position map</a>.</p>
+  </section>
+</article>
+</main>`;
+  return page({
+    title: `${n.name} — BJJ ${nodeKindLabel(n).toLowerCase()} | BJJuke`,
+    description: `${n.summary} Goals, key points and technique sheets for ${n.name}. Draft, not yet coach-reviewed.`,
+    canonical: `${SITE}${n.kind === "guard" ? "guards" : "positions"}/${n.slug}/`,
+    scripts: [],
+    bodyClass: "page-node",
+    body,
+  });
+}
+
+function nodeIndexPage(kind: NodeRecord["kind"]): string {
+  const list = NODES.filter((n) => n.kind === kind);
+  const isGuard = kind === "guard";
+  const title = isGuard ? "Guards" : "Positions";
+  const lede = isGuard
+    ? "What each guard is trying to do, the goals for the guard player and the passer, and the technique sheets that start there. Draft notes, not yet coach-reviewed."
+    : "What each position is for, the goals for the player on top and underneath, and the technique sheets that start there. Draft notes, not yet coach-reviewed.";
+  return page({
+    title: `${title} — BJJ ${isGuard ? "guards" : "positions"} and their goals | BJJuke`,
+    description: lede,
+    canonical: `${SITE}${isGuard ? "guards" : "positions"}/`,
+    scripts: [],
+    bodyClass: "page-index",
+    body: `<main id="main" class="page page--index">
+<section class="pagehead">
+  <div class="pagehead__inner">
+    <p class="hero__line">BJJuke · ${title}</p>
+    <h1>${title}</h1>
+    <p class="pagehead__lede">${escapeHtml(lede)}</p>
+  </div>
+</section>
+<div class="weave" aria-hidden="true"></div>
+<div class="libbody">
+  <ul class="nodegrid">
+    ${list
+      .map((n) => {
+        const starts = techniquesStartingAt(n.slug).length;
+        return `<li><a class="nodecard" href="${nodeHref(n)}">
+      <p class="nodecard__kind">${nodeKindLabel(n)} · ${escapeHtml(giLabel(n.gi))}</p>
+      <h2 class="nodecard__name">${escapeHtml(n.name)}</h2>
+      <p class="nodecard__summary">${escapeHtml(n.summary)}</p>
+      <p class="nodecard__meta">${starts === 0 ? "No sheets start here yet" : `${starts} technique sheet${starts === 1 ? "" : "s"} start here`}</p>
+    </a></li>`;
+      })
+      .join("\n    ")}
+  </ul>
+  <p class="mapback"><a href="${base}map/">Open the position map →</a></p>
+</div>
+</main>`,
+  });
+}
+
+function mapPage(): string {
+  const g = buildGraph(parse(readFileSync(join(root, "data/grapplemap/GrappleMap.txt"), "utf8")));
+  const sections = (["position", "guard"] as const)
+    .map((kind) => {
+      const list = NODES.filter((n) => n.kind === kind);
+      return `<section class="block" aria-labelledby="map-${kind}s-title">
+    <header class="block__head">
+      <h2 id="map-${kind}s-title">${kind === "position" ? "Positions" : "Guards"}</h2>
+      <p class="block__sub">${kind === "position" ? "Where the match can be. Follow a connection to see the position or guard it leads to." : "Guards are positions played from underneath or at distance. Follow a connection to see where it links."}</p>
+    </header>
+    <div class="mapwrap">
+      <ul class="mapgraph">
+        ${list
+          .map((n) => {
+            const rel = n.related.map((s) => nodesBySlug.get(s)).filter((x): x is NodeRecord => Boolean(x));
+            return `<li class="mapnode">
+          <a class="mapnode__name" href="${nodeHref(n)}">${escapeHtml(n.name)}</a>
+          <p class="mapnode__summary">${escapeHtml(n.summary)}</p>
+          <p class="mapnode__links"><span>Connects to:</span> ${rel.map((r) => `<a href="${nodeHref(r)}">${escapeHtml(r.name)}</a>`).join(" · ")}</p>
+        </li>`;
+          })
+          .join("\n        ")}
+      </ul>
+    </div>
+  </section>`;
+    })
+    .join("\n  ");
+
+  const body = `<main id="main" class="page page--map">
+<section class="pagehead">
+  <div class="pagehead__inner">
+    <p class="hero__line">BJJuke · Position map</p>
+    <h1>Position map</h1>
+    <p class="pagehead__lede">How BJJ positions and guards connect, with links to the technique sheets that start there. Below it, browse every raw GrappleMap entry without pretending it is a checked lesson.</p>
+  </div>
+</section>
+<div class="weave" aria-hidden="true"></div>
+<article class="sheet sheet--map">
+  <aside class="draft" aria-label="Review status">
+    <p class="draft__flag"><span class="draft__dot" aria-hidden="true"></span>Draft map · not yet coach-reviewed</p>
+    <p>Connections are study signposts, not a complete game tree. Every position and guard is one possible route.</p>
+  </aside>
+  ${sections}
+  <section class="block" id="raw-data" aria-labelledby="raw-title">
+    <header class="block__head">
+      <h2 id="raw-title">All motion data</h2>
+      <p class="block__sub">Every GrappleMap position (${g.positions.length}) and transition (${g.transitions.length}), searchable. Raw community motion data, labelled honestly — not a checked lesson and not all of it is jiu-jitsu technique.</p>
+    </header>
+    <form class="libfilters mapfilters" data-map-form data-index-url="${base}data/grapplemap-index.json" role="search" aria-label="Search raw GrappleMap motion data">
+      <label class="filt filt--grow"><span>Search raw data</span><input name="q" type="search" data-map-q placeholder="Search: mount, sweep, armbar…" autocomplete="off"></label>
+      <label class="filt"><span>Type</span><select name="kind" data-map-kind>
+        <option value="">All entries</option>
+        <option value="position">Positions (${g.positions.length})</option>
+        <option value="transition">Transitions (${g.transitions.length})</option>
+      </select></label>
+      <button class="btn libfilters__reset" type="reset">Clear filters</button>
+    </form>
+    <p class="libcount" data-map-count role="status" aria-live="polite">Loading raw GrappleMap entries…</p>
+    <ul class="liblist maprows" data-map-list></ul>
+    <p class="lib-empty" data-map-empty hidden>No raw entry matches that yet. Try a simpler word.</p>
+    <noscript><p>The raw explorer needs JavaScript to search ${g.positions.length + g.transitions.length} entries. You can read the <a href="https://github.com/Eelis/GrappleMap" rel="noopener">GrappleMap source data</a> directly.</p></noscript>
+    <p class="plate__fine">Raw GrappleMap community data (public domain), shown for exploration. It is not a curriculum and names are not edited into lessons.</p>
+  </section>
+</article>
+</main>`;
+  return page({
+    title: "Position map — BJJ positions, guards and raw GrappleMap motion | BJJuke",
+    description: "An accessible map of BJJ positions and guards and how they connect, plus a searchable explorer of every raw GrappleMap motion entry.",
+    canonical: `${SITE}map/`,
+    scripts: ["/src/map.ts"],
+    bodyClass: "page-map",
+    body,
+  });
+}
+
 // ---------------------------------------------------------------- utils + write
 
 function cap(s: string): string {
@@ -931,12 +1159,45 @@ for (const t of techniques) {
   mkdirSync(dir, { recursive: true });
   writeFileSync(join(dir, "index.html"), techniquePage(t));
 }
+for (const kind of ["guard", "position"] as const) {
+  const dir = join(root, kind === "guard" ? "guards" : "positions");
+  mkdirSync(dir, { recursive: true });
+  writeFileSync(join(dir, "index.html"), nodeIndexPage(kind));
+}
+for (const n of NODES) {
+  const dir = join(root, n.kind === "guard" ? "guards" : "positions", n.slug);
+  mkdirSync(dir, { recursive: true });
+  writeFileSync(join(dir, "index.html"), nodePage(n));
+}
+mkdirSync(join(root, "map"), { recursive: true });
+writeFileSync(join(root, "map", "index.html"), mapPage());
+{
+  const g = buildGraph(parse(readFileSync(join(root, "data/grapplemap/GrappleMap.txt"), "utf8")));
+  const entries = [
+    ...g.positions.map((p) => ({ kind: "position" as const, line: p.line, name: p.name, from: null, to: null, tags: p.tags, properties: p.properties })),
+    ...g.transitions.map((t) => ({
+      kind: "transition" as const,
+      line: t.block.line,
+      name: t.block.name,
+      from: t.from === null ? null : g.positions[t.from].name,
+      to: t.to === null ? null : g.positions[t.to].name,
+      tags: t.block.tags,
+      properties: t.block.properties,
+    })),
+  ];
+  writeFileSync(join(root, "public/data/grapplemap-index.json"), JSON.stringify({ entries }));
+}
 
 const urls = [
   `  <url><loc>${SITE}</loc><lastmod>${updated}</lastmod><priority>1.0</priority></url>`,
   `  <url><loc>${SITE}start-here/</loc><lastmod>${updated}</lastmod><priority>0.9</priority></url>`,
   `  <url><loc>${SITE}library/</loc><lastmod>${updated}</lastmod><priority>0.9</priority></url>`,
   ...techniques.map((t) => `  <url><loc>${SITE}techniques/${t.slug}/</loc><lastmod>${t.updated}</lastmod><priority>0.8</priority></url>`),
+  `  <url><loc>${SITE}guards/</loc><lastmod>${updated}</lastmod><priority>0.8</priority></url>`,
+  ...NODES.filter((n) => n.kind === "guard").map((n) => `  <url><loc>${SITE}guards/${n.slug}/</loc><lastmod>${updated}</lastmod><priority>0.7</priority></url>`),
+  `  <url><loc>${SITE}positions/</loc><lastmod>${updated}</lastmod><priority>0.8</priority></url>`,
+  ...NODES.filter((n) => n.kind === "position").map((n) => `  <url><loc>${SITE}positions/${n.slug}/</loc><lastmod>${updated}</lastmod><priority>0.7</priority></url>`),
+  `  <url><loc>${SITE}map/</loc><lastmod>${updated}</lastmod><priority>0.8</priority></url>`,
 ].join("\n");
 writeFileSync(
   join(root, "public/sitemap.xml"),
@@ -944,5 +1205,5 @@ writeFileSync(
 );
 writeFileSync(join(root, "public/robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\n`);
 console.log(
-  `Pages: index.html, start-here/index.html, library/index.html, ${techniques.map((t) => `techniques/${t.slug}/index.html`).join(", ")} (+ sitemap.xml, robots.txt, search-index.json)`,
+  `Pages: index.html, start-here/, library/, ${techniques.length} techniques, ${NODES.length} guards/positions, map/ (+ sitemap.xml, robots.txt, search-index.json, grapplemap-index.json)`,
 );

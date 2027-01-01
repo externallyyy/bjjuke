@@ -86,12 +86,12 @@ verifiable step. Rules and full requirements live in `docs/SPEC.md` (copy of `PR
       links, safety fields, 3D mapping only where confirmed); 11 have real GrappleMap 3D
       while 61 stay text + video honestly; all `reviewed:false`
 - [x] `docs/COVERAGE.md` generated from data
-- [ ] Guards pages (what it's for, goals for top/bottom, links to attacks and passes)
-- [ ] Positions pages (same structure)
-- [ ] Position map: explorable graph of positions + "all motion data" explorer for every
+- [x] Guards pages (what it's for, goals for top/bottom, links to attacks and passes)
+- [x] Positions pages (same structure)
+- [x] Position map: explorable graph of positions + "all motion data" explorer for every
       GrappleMap entry, clearly labelled raw community data
-- [ ] Screenshots at 390/1440, critique, fix (Phase 3 pages)
-- [x] Phase 3 techniques published live (72 sheets, 11 with 3D); guards/positions/map still pending
+- [x] Screenshots at 390/1440, critique, fix (Phase 3 pages)
+- [x] Phase 3 built and verified (72 sheets, 11 with 3D, 19 guards, 9 positions, map + explorer); publish checked after push
 - [x] Commit and push
 
 ## Phase 4 — Exercises, watch/read/listen, glossary, quiz, progress

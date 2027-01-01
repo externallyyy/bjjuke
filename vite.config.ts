@@ -10,15 +10,17 @@ const root = import.meta.dirname;
 const input: Record<string, string> = {};
 const home = resolve(root, "index.html");
 if (existsSync(home)) input.home = home;
-for (const name of ["start-here", "library"]) {
+for (const name of ["start-here", "library", "map", "guards", "positions"]) {
   const file = resolve(root, name, "index.html");
   if (existsSync(file)) input[name] = file;
 }
-const techniquesDir = resolve(root, "techniques");
-if (existsSync(techniquesDir)) {
-  for (const slug of readdirSync(techniquesDir)) {
-    const file = resolve(techniquesDir, slug, "index.html");
-    if (existsSync(file)) input[`technique-${slug}`] = file;
+for (const group of ["techniques", "guards", "positions"]) {
+  const dir = resolve(root, group);
+  if (!existsSync(dir)) continue;
+  const prefix = group === "techniques" ? "technique" : group === "guards" ? "guard" : "position";
+  for (const slug of readdirSync(dir)) {
+    const file = resolve(dir, slug, "index.html");
+    if (existsSync(file)) input[`${prefix}-${slug}`] = file;
   }
 }
 
